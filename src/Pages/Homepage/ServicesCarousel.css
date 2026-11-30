@@ -1,0 +1,916 @@
+/* ==========================================
+   01. MAIN SECTION
+========================================== */
+
+.tsc-section {
+  --tsc-blue: #38bdf8;
+  --tsc-text: #ffffff;
+  --tsc-muted: #a3b5cc;
+
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  padding: clamp(55px, 6vw, 100px) 24px;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      ellipse at 10% 15%,
+      rgba(0, 115, 200, 0.15),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 90% 85%,
+      rgba(0, 160, 230, 0.1),
+      transparent 35%
+    ),
+    linear-gradient(
+      135deg,
+      #061120,
+      #0b1e35,
+      #071426
+    );
+
+  font-family: "Inter", sans-serif;
+}
+
+.tsc-section,
+.tsc-section * {
+  box-sizing: border-box;
+}
+
+.tsc-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+
+/* ==========================================
+   02. SECTION HEADING
+========================================== */
+
+.tsc-heading {
+  max-width: 850px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.tsc-eyebrow {
+  display: inline-block;
+  margin-bottom: 16px;
+  padding: 8px 17px;
+
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  border-radius: 50px;
+  background: rgba(56, 189, 248, 0.07);
+
+  color: #7dd3fc;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.tsc-heading h2 {
+  margin: 0 0 18px;
+  color: #ffffff;
+  font-size: clamp(27px, 3.3vw, 48px);
+  font-weight: 750;
+  line-height: 1.2;
+  letter-spacing: -1.2px;
+}
+
+.tsc-heading h2 span {
+  background: linear-gradient(
+    90deg,
+    #7dd3fc,
+    #38bdf8,
+    #60a5fa
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.tsc-heading p {
+  max-width: 680px;
+  margin: 0 auto;
+  color: var(--tsc-muted);
+  font-size: clamp(14px, 1.2vw, 16px);
+  line-height: 1.8;
+}
+
+
+/* ==========================================
+   03. CAROUSEL WRAPPER & TRACK
+========================================== */
+
+.tsc-carousel {
+  position: relative;
+  padding: 0 55px;
+}
+
+.tsc-track {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  gap: 20px;
+
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+
+.tsc-track::-webkit-scrollbar {
+  display: none;
+}
+
+
+/* ==========================================
+   04. PREMIUM SERVICE CARDS
+========================================== */
+
+.tsc-card {
+  flex: 0 0 calc((100% - 40px) / 3);
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  border: 1px solid rgba(148, 190, 230, 0.17);
+  border-radius: 20px;
+  overflow: hidden;
+
+  background: linear-gradient(
+    145deg,
+    #102740,
+    #0c1d31
+  );
+
+  scroll-snap-align: start;
+
+  transition:
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.tsc-card:hover {
+  border-color: rgba(56, 189, 248, 0.65);
+
+  box-shadow:
+    inset 0 0 25px rgba(56, 189, 248, 0.04);
+}
+
+
+/* ==========================================
+   05. TECHNOLOGY VISUAL AREA
+========================================== */
+
+.tsc-visual {
+  position: relative;
+  isolation: isolate;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: clamp(165px, 15vw, 220px);
+  overflow: hidden;
+
+  border-bottom: 1px solid rgba(125, 211, 252, 0.13);
+}
+
+.tsc-cyber-visual {
+  background:
+    radial-gradient(
+      circle at center,
+      #10496b,
+      #091c32 72%
+    );
+}
+
+.tsc-cloud-visual {
+  background:
+    radial-gradient(
+      circle at center,
+      #164d86,
+      #0a1c35 72%
+    );
+}
+
+/* Technology Grid Pattern */
+
+.tsc-visual::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  background-image:
+    linear-gradient(
+      rgba(125, 211, 252, 0.07) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(125, 211, 252, 0.07) 1px,
+      transparent 1px
+    );
+
+  background-size: 26px 26px;
+  mask-image: radial-gradient(
+    ellipse at center,
+    black,
+    transparent 90%
+  );
+}
+
+
+/* ==========================================
+   06. CARD NUMBER & ORBIT EFFECTS
+========================================== */
+
+.tsc-card-number {
+  position: absolute;
+  top: 15px;
+  right: 18px;
+
+  color: rgba(186, 230, 253, 0.55);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.tsc-orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  border: 1px solid rgba(125, 211, 252, 0.2);
+  border-radius: 50%;
+
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.tsc-orbit-one {
+  width: 110px;
+  height: 110px;
+}
+
+.tsc-orbit-two {
+  width: 145px;
+  height: 145px;
+  border-style: dashed;
+}
+
+.tsc-orbit-three {
+  width: 185px;
+  height: 185px;
+  opacity: 0.5;
+}
+
+
+/* ==========================================
+   07. SERVICE ICON
+========================================== */
+
+.tsc-icon {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 85px;
+  height: 85px;
+
+  border: 1px solid rgba(125, 211, 252, 0.4);
+  border-radius: 22px;
+
+  color: #7dd3fc;
+  background: rgba(56, 189, 248, 0.09);
+
+  box-shadow:
+    0 0 35px rgba(56, 189, 248, 0.16),
+    inset 0 0 18px rgba(56, 189, 248, 0.08);
+
+  transition: transform 0.4s ease;
+}
+
+.tsc-icon svg {
+  width: 47px;
+  height: 47px;
+}
+
+.tsc-card:hover .tsc-icon {
+  transform: scale(1.1) translateY(-3px);
+}
+
+
+/* ==========================================
+   08. SERVICE CONTENT
+========================================== */
+
+.tsc-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1;
+
+  padding: clamp(18px, 2vw, 27px);
+}
+
+.tsc-category {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  margin-bottom: 15px;
+
+  color: #7dd3fc;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+}
+
+.tsc-category-dot {
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+  background: #38bdf8;
+
+  box-shadow: 0 0 10px #38bdf8;
+}
+
+.tsc-content h3 {
+  margin: 0 0 13px;
+
+  color: #ffffff;
+  font-size: clamp(19px, 1.6vw, 24px);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.4px;
+}
+
+.tsc-content p {
+  margin: 0 0 25px;
+
+  color: #a3b5cc;
+  font-size: 13.5px;
+  line-height: 1.8;
+}
+
+
+/* ==========================================
+   09. EXPLORE SERVICES BUTTON
+========================================== */
+
+.tsc-explore {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  width: 100%;
+  margin-top: auto;
+  padding: 13px 16px;
+
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  border-radius: 9px;
+
+  background: rgba(56, 189, 248, 0.06);
+  color: #e0f2fe;
+
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+.tsc-explore svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+
+  transition: transform 0.3s ease;
+}
+
+.tsc-explore:hover {
+  border-color: #38bdf8;
+  background: #38bdf8;
+  color: #061120;
+}
+
+.tsc-explore:hover svg {
+  transform: translateX(3px);
+}
+
+
+/* ==========================================
+   10. LEFT & RIGHT NAVIGATION ARROWS
+========================================== */
+
+.tsc-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 5;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 43px;
+  height: 43px;
+
+  transform: translateY(-50%);
+
+  border: 1px solid rgba(125, 211, 252, 0.3);
+  border-radius: 50%;
+
+  background: #102740;
+  color: #ffffff;
+
+  font-size: 16px;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.tsc-prev {
+  left: 0;
+}
+
+.tsc-next {
+  right: 0;
+}
+
+.tsc-arrow:hover {
+  background: #38bdf8;
+  border-color: #38bdf8;
+  color: #061120;
+
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
+}
+
+
+/* ==========================================
+   11. PAGINATION DOTS
+========================================== */
+
+.tsc-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  margin-top: 32px;
+}
+
+.tsc-dot {
+  position: relative;
+  width: 13px;
+  height: 26px;
+  padding: 0;
+  flex-shrink: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transition: width 0.3s ease;
+}
+
+.tsc-dot::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 10px;
+  height: 6px;
+  border-radius: 20px;
+  background: #39536b;
+}
+
+.tsc-dot.tsc-active {
+  width: 30px;
+}
+
+.tsc-dot.tsc-active::after {
+  background: #38bdf8;
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.4);
+}
+
+.tsc-pause {
+  width: 28px;
+  height: 28px;
+
+  border: 1px solid #39536b;
+  border-radius: 50%;
+
+  background: transparent;
+  color: #7dd3fc;
+  cursor: pointer;
+}
+
+.tsc-section button:focus-visible,
+.tsc-section a:focus-visible {
+  outline: 2px solid #7dd3fc;
+  outline-offset: -3px;
+}
+
+
+/* ==========================================
+   12. TABLET RESPONSIVE — 768px TO 1023px
+========================================== */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .tsc-card {
+    flex-basis: calc((100% - 20px) / 2);
+  }
+
+  .tsc-carousel {
+    padding-inline: 48px;
+  }
+
+  .tsc-heading {
+    margin-bottom: 35px;
+  }
+
+  .tsc-arrow {
+    width: 37px;
+    height: 37px;
+  }
+}
+
+
+/* ==========================================
+   13. MOBILE RESPONSIVE — BELOW 768px
+========================================== */
+
+@media (max-width: 767px) {
+  .tsc-section {
+    padding: 55px 14px;
+  }
+
+  .tsc-heading {
+    margin-bottom: 30px;
+  }
+
+  .tsc-heading h2 {
+    font-size: clamp(26px, 6vw, 36px);
+    letter-spacing: -0.7px;
+  }
+
+  .tsc-heading p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .tsc-eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.4px;
+    padding: 8px 12px;
+  }
+
+  .tsc-carousel {
+    padding-inline: 35px;
+  }
+
+  .tsc-card {
+    flex-basis: 100%;
+    border-radius: 15px;
+  }
+
+  .tsc-track {
+    gap: 15px;
+  }
+
+  .tsc-arrow {
+    width: 29px;
+    height: 34px;
+    font-size: 12px;
+  }
+
+  .tsc-visual {
+    height: 165px;
+  }
+
+  .tsc-content {
+    padding: 20px;
+  }
+
+  .tsc-content h3 {
+    font-size: 20px;
+  }
+
+  .tsc-content p {
+    font-size: 13px;
+  }
+
+  .tsc-pagination {
+    margin-top: 22px;
+    gap: 6px;
+  }
+}
+
+
+/* ==========================================
+   14. SMALL MOBILE — 320px TO 375px
+========================================== */
+
+@media (max-width: 375px) {
+  .tsc-section {
+    padding-inline: 8px;
+  }
+
+  .tsc-carousel {
+    padding-inline: 29px;
+  }
+
+  .tsc-arrow {
+    width: 24px;
+    height: 30px;
+  }
+
+  .tsc-content {
+    padding: 16px;
+  }
+
+  .tsc-content h3 {
+    font-size: 18px;
+  }
+
+  .tsc-content p {
+    font-size: 12px;
+  }
+
+  .tsc-visual {
+    height: 145px;
+  }
+
+  .tsc-explore {
+    padding: 12px;
+    font-size: 11px;
+  }
+}
+
+
+/* ==========================================
+   15. LARGE DESKTOP & PROJECTOR DISPLAY
+========================================== */
+
+@media (min-width: 1920px) {
+  .tsc-container {
+    max-width: 1650px;
+  }
+
+  .tsc-visual {
+    height: 240px;
+  }
+
+  .tsc-content {
+    padding: 32px;
+  }
+
+  .tsc-content h3 {
+    font-size: 26px;
+  }
+
+  .tsc-content p {
+    font-size: 16px;
+  }
+}
+
+
+/* ==========================================
+   16. REDUCED MOTION ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .tsc-section *,
+  .tsc-section *::before,
+  .tsc-section *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+/* ==========================================
+   CONTINUOUS INFINITE CAROUSEL MOVEMENT
+========================================== */
+
+.tsc-track {
+  scroll-snap-type: none;
+  scroll-behavior: auto;
+}
+
+.tsc-card {
+  scroll-snap-align: none;
+}
+/* ==========================================
+   SERVICE CARD — REALISTIC IMAGE DESIGN
+========================================== */
+
+.tsc-visual {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  height: clamp(180px, 16vw, 250px);
+  overflow: hidden;
+  background: #0b1e35;
+}
+
+/* Remove Existing Grid Illustration */
+
+.tsc-visual::before {
+  display: none;
+}
+
+
+/* ==========================================
+   SERVICE IMAGE STYLING
+========================================== */
+
+.tsc-service-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  user-select: none;
+
+  transition: transform 0.6s ease;
+}
+
+.tsc-card:hover .tsc-service-image {
+  transform: scale(1.07);
+}
+
+
+/* ==========================================
+   PROFESSIONAL IMAGE OVERLAY
+========================================== */
+
+.tsc-image-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+
+  background: linear-gradient(
+    180deg,
+    rgba(5, 15, 30, 0.25) 0%,
+    transparent 35%,
+    rgba(5, 15, 30, 0.15) 55%,
+    rgba(5, 15, 30, 0.85) 100%
+  );
+}
+
+
+/* ==========================================
+   CARD NUMBER BADGE
+========================================== */
+
+.tsc-card-number {
+  position: absolute;
+  z-index: 2;
+  top: 14px;
+  right: 14px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 35px;
+  height: 35px;
+
+  background: rgba(5, 15, 30, 0.55);
+  backdrop-filter: blur(8px);
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 8px;
+
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+/* ==========================================
+   IMAGE CATEGORY LABEL
+========================================== */
+
+.tsc-image-category {
+  position: absolute;
+  z-index: 2;
+  bottom: 14px;
+  left: 16px;
+
+  padding: 7px 12px;
+
+  background: rgba(8, 24, 42, 0.65);
+  backdrop-filter: blur(8px);
+
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 6px;
+
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Avoid Duplicate Category Text */
+
+.tsc-content .tsc-category {
+  display: none;
+}
+
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .tsc-visual {
+    height: 190px;
+  }
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 767px) {
+  .tsc-visual {
+    height: 190px;
+  }
+
+  .tsc-image-category {
+    font-size: 9px;
+    bottom: 12px;
+    left: 12px;
+  }
+
+  .tsc-card-number {
+    width: 30px;
+    height: 30px;
+    font-size: 11px;
+  }
+}
+
+
+/* ==========================================
+   SMALL MOBILE — 320px TO 375px
+========================================== */
+
+@media (max-width: 375px) {
+  .tsc-visual {
+    height: 160px;
+  }
+}
+
+
+/* ==========================================
+   LARGE DESKTOP & PROJECTOR
+========================================== */
+
+@media (min-width: 1920px) {
+  .tsc-visual {
+    height: 270px;
+  }
+}
+
+
+/* ==========================================
+   CONTINUOUS INFINITE CAROUSEL
+========================================== */
+
+.tsc-track {
+  scroll-snap-type: none;
+  scroll-behavior: auto;
+}
+
+.tsc-card {
+  scroll-snap-align: none;
+}
+
+
+/* ==========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .tsc-service-image {
+    transition: none;
+  }
+}

@@ -1,0 +1,894 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
+/* ==========================================
+   TENIT TECHNOLOGY
+   PREMIUM TECHNOLOGY PARTNERS
+========================================== */
+
+.tech-partners {
+  --partner-blue: #3457b5;
+  --partner-purple: #7045b5;
+  --partner-coral: #b26391;
+
+  position: relative;
+  isolation: isolate;
+
+  width: 100%;
+  padding: clamp(40px, 4.5vw, 75px) 0;
+
+  overflow: hidden;
+
+  font-family: "Plus Jakarta Sans", sans-serif;
+
+  background:
+    radial-gradient(
+      ellipse at 0% 0%,
+      rgba(132, 157, 226, 0.24),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 100% 100%,
+      rgba(196, 147, 213, 0.23),
+      transparent 50%
+    ),
+    linear-gradient(
+      120deg,
+      #dce3f0 0%,
+      #e7e0ef 48%,
+      #dfd4ec 100%
+    );
+}
+
+/* SCOPED RESET */
+
+.tech-partners,
+.tech-partners *,
+.tech-partners *::before,
+.tech-partners *::after {
+  box-sizing: border-box;
+}
+
+.tech-partners h2,
+.tech-partners p {
+  margin: 0;
+}
+
+/* ==========================================
+   MAIN CONTAINER
+========================================== */
+
+.tech-partners-container {
+  position: relative;
+
+  width: 92%;
+  max-width: 1450px;
+  min-width: 0;
+
+  margin: 0 auto;
+}
+
+/* ==========================================
+   DECORATIVE BACKGROUND GLOW
+========================================== */
+
+.tech-partners-glow {
+  position: absolute;
+
+  z-index: -1;
+
+  width: 450px;
+  height: 450px;
+
+  border-radius: 50%;
+
+  filter: blur(90px);
+  opacity: 0.35;
+
+  pointer-events: none;
+}
+
+.tech-partners-glow.glow-left {
+  top: -280px;
+  left: -180px;
+
+  background: #819fe9;
+}
+
+.tech-partners-glow.glow-right {
+  bottom: -300px;
+  right: -150px;
+
+  background: #b38bd8;
+}
+
+/* ==========================================
+   SECTION HEADER
+========================================== */
+
+.tech-partners-header {
+  max-width: 950px;
+
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+.tech-partners-label {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  margin-bottom: 16px;
+
+  color: #6943a7;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  line-height: 1.5;
+  letter-spacing: 1.8px;
+}
+
+.tech-partners-label > span {
+  width: 30px;
+  height: 2px;
+
+  flex-shrink: 0;
+
+  border-radius: 10px;
+
+  background: linear-gradient(
+    90deg,
+    #3457b5,
+    #7045b5,
+    #b26391
+  );
+}
+
+/* ==========================================
+   MAIN HEADING
+========================================== */
+
+.tech-partners .tech-partners-header h2 {
+  color: #242238;
+
+  font-size: clamp(29px, 3.3vw, 49px);
+  font-weight: 800;
+
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+
+  overflow-wrap: break-word;
+}
+
+.tech-partners-header h2 > span {
+  display: block;
+
+  margin-top: 4px;
+
+  color: #7045b5;
+
+  background: linear-gradient(
+    100deg,
+    #3457b5,
+    #7045b5 50%,
+    #ae5688
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* DESCRIPTION */
+
+.tech-partners .tech-partners-header p {
+  max-width: 760px;
+
+  margin: 15px auto 0;
+
+  color: #5b536b;
+
+  font-size: clamp(13px, 1.15vw, 16px);
+  font-weight: 500;
+
+  line-height: 1.8;
+}
+
+/* ==========================================
+   BUSINESS CATEGORIES
+========================================== */
+
+.tech-partners-categories {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+
+  gap: 12px;
+
+  margin: 24px auto 32px;
+}
+
+.tech-category {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  padding: 9px 15px;
+
+  border: 1px solid;
+  border-radius: 30px;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  line-height: 1.5;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.tech-category svg {
+  flex-shrink: 0;
+}
+
+/* NETWORK CATEGORY */
+
+.tech-category.category-network {
+  color: #3457a4;
+
+  background: linear-gradient(
+    135deg,
+    #dce7fa,
+    #c7d7f1
+  );
+
+  border-color: #a7bde4;
+}
+
+/* SOFTWARE CATEGORY */
+
+.tech-category.category-software {
+  color: #7045a5;
+
+  background: linear-gradient(
+    135deg,
+    #e9def6,
+    #d8c7ee
+  );
+
+  border-color: #bca5df;
+}
+
+/* SECURITY CATEGORY */
+
+.tech-category.category-security {
+  color: #984e78;
+
+  background: linear-gradient(
+    135deg,
+    #f0dfe9,
+    #e3c8db
+  );
+
+  border-color: #d2a8c2;
+}
+
+/* ==========================================
+   CAROUSEL MAIN WRAPPER
+========================================== */
+
+.tech-partners-carousel {
+  --visible-logos: 5;
+  --logo-gap: 16px;
+
+  position: relative;
+
+  width: 100%;
+  min-width: 0;
+}
+
+/* ==========================================
+   CAROUSEL VIEWPORT
+========================================== */
+
+.tech-partners-viewport {
+  position: relative;
+
+  width: 100%;
+
+  padding: 12px 0 18px;
+
+  overflow: hidden;
+
+  mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    #000 2%,
+    #000 98%,
+    transparent 100%
+  );
+
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    #000 2%,
+    #000 98%,
+    transparent 100%
+  );
+}
+
+/* ==========================================
+   HORIZONTAL MOVING TRACK
+========================================== */
+
+.tech-partners-track {
+  display: flex;
+
+  align-items: stretch;
+
+  gap: var(--logo-gap);
+
+  width: 100%;
+
+  transform: translate3d(
+    calc(
+      -1 * var(--slide-position) *
+      ((100% + var(--logo-gap)) / var(--visible-logos))
+    ),
+    0,
+    0
+  );
+
+  will-change: transform;
+}
+
+/* SMOOTH SLIDING ANIMATION */
+
+.tech-partners-track.is-animated {
+  transition:
+    transform 600ms cubic-bezier(0.45, 0, 0.25, 1);
+}
+
+/* ==========================================
+   PREMIUM PARTNER LOGO CARDS
+========================================== */
+
+.tech-partner-card {
+  position: relative;
+  isolation: isolate;
+
+  flex: 0 0 calc(
+    (100% - (var(--visible-logos) - 1) * var(--logo-gap))
+    / var(--visible-logos)
+  );
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  min-width: 0;
+  height: 108px;
+
+  padding: 18px 22px;
+
+  overflow: hidden;
+
+  border: 1px solid transparent;
+  border-radius: 15px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f5f3fa,
+      #e9e4f3
+    ) padding-box,
+
+    linear-gradient(
+      120deg,
+      #b2c4eb,
+      #c2addf,
+      #d6b4cd
+    ) border-box;
+
+  box-shadow:
+    0 5px 15px rgba(64, 45, 100, 0.08);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* CARD BOTTOM ACCENT */
+
+.tech-partner-card::after {
+  content: "";
+
+  position: absolute;
+
+  bottom: 0;
+  left: 20%;
+
+  width: 60%;
+  height: 2px;
+
+  border-radius: 10px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #8c70c8,
+    transparent
+  );
+
+  opacity: 0;
+
+  transition: opacity 0.3s ease;
+}
+
+/* ==========================================
+   PARTNER LOGO IMAGE
+========================================== */
+
+.tech-partner-logo {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 100%;
+
+  min-width: 0;
+}
+
+.tech-partner-logo img {
+  display: block;
+
+  width: 100%;
+  max-width: 175px;
+
+  height: 55px;
+
+  object-fit: contain;
+  object-position: center;
+
+  user-select: none;
+
+  transition:
+    transform 0.4s ease;
+}
+
+/* ==========================================
+   PREMIUM HOVER EFFECTS
+========================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .tech-category:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+      0 5px 15px rgba(75, 50, 125, 0.12);
+  }
+
+  .tech-partner-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #9876c7;
+
+    box-shadow:
+      0 12px 26px rgba(75, 50, 125, 0.17);
+  }
+
+  .tech-partner-card:hover .tech-partner-logo img {
+    transform: scale(1.08);
+  }
+
+  .tech-partner-card:hover::after {
+    opacity: 1;
+  }
+}
+
+/* ==========================================
+   CAROUSEL CONTROLS
+========================================== */
+
+.tech-partners-controls {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 13px;
+
+  margin-top: 5px;
+}
+
+/* CONTROL BUTTONS */
+
+.tech-control-btn {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 35px;
+  height: 35px;
+
+  padding: 0;
+
+  flex-shrink: 0;
+
+  color: #6245a5;
+
+  background: linear-gradient(
+    135deg,
+    #e4def4,
+    #d4c7ec
+  );
+
+  border: 1px solid #b9a8da;
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.tech-control-btn:hover {
+  color: #ffffff;
+
+  background: linear-gradient(
+    135deg,
+    #3457b5,
+    #7045b5
+  );
+
+  border-color: #7045b5;
+
+  box-shadow:
+    0 5px 12px rgba(80, 48, 140, 0.2);
+}
+
+.tech-control-btn:active {
+  transform: scale(0.94);
+}
+
+.tech-control-btn:focus-visible {
+  outline: 2px solid #6340a9;
+  outline-offset: 4px;
+}
+
+/* PLAY / PAUSE BUTTON */
+
+.tech-play-btn {
+  width: 30px;
+  height: 30px;
+
+  margin-left: 2px;
+}
+
+/* ==========================================
+   ACTIVE SLIDE INDICATORS
+========================================== */
+
+.tech-partners-indicators {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+}
+
+.tech-indicator {
+  display: block;
+
+  width: 6px;
+  height: 6px;
+
+  border-radius: 20px;
+
+  background: #b3a3d1;
+
+  transition:
+    width 0.3s ease,
+    background 0.3s ease;
+}
+
+.tech-indicator.active {
+  width: 23px;
+
+  background: linear-gradient(
+    90deg,
+    #3457b5,
+    #7045b5,
+    #ad608e
+  );
+}
+
+/* ==========================================
+   BOTTOM GRADIENT LINE
+========================================== */
+
+.tech-partners-bottom-line {
+  width: min(90%, 700px);
+  height: 1px;
+
+  margin: 30px auto 0;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(105, 67, 167, 0.35),
+    transparent
+  );
+}
+
+/* ==========================================
+   LARGE DESKTOP — 1440px AND ABOVE
+========================================== */
+
+@media (min-width: 1440px) {
+
+  .tech-partners-carousel {
+    --visible-logos: 6;
+    --logo-gap: 18px;
+  }
+
+  .tech-partner-card {
+    height: 115px;
+  }
+
+  .tech-partner-logo img {
+    max-width: 185px;
+    height: 60px;
+  }
+}
+
+/* ==========================================
+   FULL HD / 2K / 4K
+========================================== */
+
+@media (min-width: 1920px) {
+
+  .tech-partners-container {
+    max-width: 1650px;
+  }
+
+  .tech-partners-carousel {
+    --logo-gap: 22px;
+  }
+
+  .tech-partner-card {
+    height: 125px;
+  }
+
+  .tech-partner-logo img {
+    max-width: 200px;
+    height: 65px;
+  }
+}
+
+/* ==========================================
+   COMPACT LAPTOP
+========================================== */
+
+@media (min-width: 1024px)
+and (max-width: 1279px) {
+
+  .tech-partners-carousel {
+    --visible-logos: 4;
+    --logo-gap: 14px;
+  }
+
+  .tech-partner-card {
+    height: 100px;
+    padding: 16px 20px;
+  }
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1023px) {
+
+  .tech-partners {
+    padding: 45px 0;
+  }
+
+  .tech-partners-container {
+    width: 92%;
+  }
+
+  .tech-partners-carousel {
+    --visible-logos: 3;
+    --logo-gap: 13px;
+  }
+
+  .tech-partner-card {
+    height: 95px;
+
+    padding: 15px 20px;
+
+    border-radius: 13px;
+  }
+
+  .tech-partner-logo img {
+    height: 50px;
+    max-width: 160px;
+  }
+}
+
+/* ==========================================
+   MOBILE — BELOW 768px
+========================================== */
+
+@media (max-width: 767px) {
+
+  .tech-partners {
+    padding: 35px 0;
+  }
+
+  .tech-partners-label {
+    gap: 8px;
+
+    margin-bottom: 12px;
+
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .tech-partners-label > span {
+    width: 20px;
+  }
+
+  .tech-partners .tech-partners-header h2 {
+    font-size: clamp(25px, 6.5vw, 34px);
+    line-height: 1.3;
+  }
+
+  .tech-partners .tech-partners-header p {
+    margin-top: 12px;
+
+    font-size: 13px;
+    line-height: 1.75;
+  }
+
+  /* CATEGORY SIZE */
+
+  .tech-partners-categories {
+    gap: 7px;
+
+    margin: 20px auto 22px;
+  }
+
+  .tech-category {
+    gap: 6px;
+
+    padding: 7px 10px;
+
+    font-size: 10px;
+  }
+
+  .tech-category svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  /* MOBILE CAROUSEL */
+
+  .tech-partners-carousel {
+    --visible-logos: 2;
+    --logo-gap: 10px;
+  }
+
+  .tech-partner-card {
+    height: 85px;
+
+    padding: 13px 16px;
+
+    border-radius: 11px;
+  }
+
+  .tech-partner-logo img {
+    height: 43px;
+
+    max-width: 145px;
+  }
+
+  /* MOBILE CONTROLS */
+
+  .tech-partners-controls {
+    gap: 10px;
+
+    margin-top: 0;
+  }
+
+  .tech-control-btn {
+    width: 32px;
+    height: 32px;
+  }
+
+  .tech-play-btn {
+    width: 28px;
+    height: 28px;
+  }
+
+  .tech-partners-bottom-line {
+    margin-top: 22px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE — 320px TO 375px
+========================================== */
+
+@media (max-width: 375px) {
+
+  .tech-partners-container {
+    width: 94%;
+  }
+
+  .tech-partners .tech-partners-header h2 {
+    font-size: 24px;
+  }
+
+  .tech-partners-carousel {
+    --logo-gap: 8px;
+  }
+
+  .tech-partner-card {
+    height: 75px;
+
+    padding: 10px 12px;
+
+    border-radius: 10px;
+  }
+
+  .tech-partner-logo img {
+    height: 38px;
+  }
+
+  .tech-category {
+    font-size: 9px;
+  }
+}
+
+/* ==========================================
+   ACCESSIBILITY — REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .tech-partners *,
+  .tech-partners *::before,
+  .tech-partners *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .tech-partner-card:hover,
+  .tech-partner-card:hover img,
+  .tech-category:hover,
+  .tech-control-btn:active {
+    transform: none;
+  }
+}

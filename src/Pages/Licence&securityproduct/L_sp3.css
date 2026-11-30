@@ -1,0 +1,640 @@
+/* ==========================================
+   TENIT TECHNOLOGY
+   L_SP3 — SECURITY PRODUCTS
+========================================== */
+
+.lsp3 {
+  --lsp3-heading: #f6f8fc;
+  --lsp3-text: #ced6e6;
+  --lsp3-muted: #aab5cb;
+  --lsp3-accent: #8fa6ff;
+  --lsp3-accent-soft: #bdaef4;
+  --lsp3-border: rgba(255, 255, 255, 0.12);
+
+  position: relative;
+  isolation: isolate;
+
+  width: 100%;
+  padding: clamp(36px, 4vw, 72px) 5%;
+
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: var(--lsp3-heading);
+
+  background:
+    radial-gradient(
+      ellipse at 0% 0%,
+      rgba(108, 126, 255, 0.18),
+      transparent 42%
+    ),
+    radial-gradient(
+      ellipse at 100% 15%,
+      rgba(153, 121, 219, 0.17),
+      transparent 42%
+    ),
+    linear-gradient(
+      135deg,
+      #101826 0%,
+      #182537 42%,
+      #1e2136 100%
+    );
+}
+
+/* ==========================================
+   SCOPED RESET
+========================================== */
+
+.lsp3,
+.lsp3 *,
+.lsp3 *::before,
+.lsp3 *::after {
+  box-sizing: border-box;
+}
+
+.lsp3 :is(h2, h3, h4, p) {
+  margin: 0;
+}
+
+.lsp3 img {
+  display: block;
+  max-width: 100%;
+}
+
+.lsp3 svg {
+  flex-shrink: 0;
+}
+
+/* ==========================================
+   CONTAINER
+========================================== */
+
+.lsp3-container {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  min-width: 0;
+}
+
+/* ==========================================
+   COMMON HEADING
+========================================== */
+
+.lsp3-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-bottom: 14px;
+
+  color: var(--lsp3-accent-soft);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  line-height: 1.6;
+}
+
+.lsp3-eyebrow > span {
+  width: 28px;
+  height: 2px;
+
+  background: currentColor;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.lsp3-eyebrow-center {
+  justify-content: center;
+}
+
+.lsp3-section-heading {
+  max-width: 820px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.lsp3-section-heading > h3 {
+  color: #f7f9fd;
+  font-size: clamp(28px, 2.6vw, 40px);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+}
+
+.lsp3-section-heading > p {
+  margin: 12px auto 0;
+  max-width: 720px;
+
+  color: var(--lsp3-text);
+  font-size: clamp(14px, 1.05vw, 16px);
+  line-height: 1.8;
+}
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.lsp3-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 28px;
+
+  margin-bottom: clamp(38px, 4vw, 56px);
+}
+
+.lsp3-hero-content {
+  max-width: 980px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.lsp3-hero-content > h2 {
+  color: #f8fbff;
+  font-size: clamp(34px, 4.2vw, 58px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.045em;
+}
+
+.lsp3-hero-content > h2 > span {
+  display: block;
+  margin-top: 6px;
+
+  background: linear-gradient(
+    100deg,
+    #dfe6ff 0%,
+    #b8c8ff 45%,
+    #cab8f6 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.lsp3-description {
+  max-width: 900px;
+  margin: 18px auto 0;
+
+  color: var(--lsp3-text);
+  font-size: clamp(14px, 1.08vw, 16px);
+  line-height: 1.9;
+}
+
+.lsp3-highlight-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+
+  margin-top: 24px;
+}
+
+.lsp3-highlight-list > div {
+  padding: 10px 14px;
+
+  color: #e5ebfb;
+  font-size: 12px;
+  font-weight: 600;
+
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--lsp3-border);
+  border-radius: 999px;
+}
+
+.lsp3-hero-visual {
+  position: relative;
+  overflow: hidden;
+
+  width: 100%;
+  aspect-ratio: 16 / 8;
+
+  border-radius: 24px;
+  border: 1px solid rgba(193, 203, 255, 0.12);
+
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(138, 157, 255, 0.16),
+      transparent 60%
+    ),
+    #162133;
+
+  box-shadow:
+    0 18px 40px rgba(7, 12, 22, 0.22);
+}
+
+.lsp3-hero-visual > img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.6s ease;
+}
+
+/* ==========================================
+   CAPABILITIES
+========================================== */
+
+.lsp3-capabilities {
+  margin-top: clamp(10px, 2vw, 20px);
+}
+
+.lsp3-capability-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+
+  margin-top: clamp(24px, 3vw, 36px);
+}
+
+.lsp3-capability-card {
+  min-width: 0;
+  padding: 22px 20px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.06),
+      rgba(255, 255, 255, 0.03)
+    );
+
+  border: 1px solid var(--lsp3-border);
+  border-radius: 18px;
+
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.lsp3-capability-icon {
+  display: grid;
+  place-items: center;
+
+  width: 54px;
+  height: 54px;
+
+  margin-bottom: 16px;
+
+  color: #d5e0ff;
+
+  background: linear-gradient(
+    145deg,
+    rgba(143, 166, 255, 0.20),
+    rgba(189, 174, 244, 0.12)
+  );
+
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  border-radius: 14px;
+}
+
+.lsp3-capability-card > h4 {
+  color: #f5f8fd;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.lsp3-capability-card > p {
+  margin-top: 10px;
+
+  color: var(--lsp3-text);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   PARTNERS
+========================================== */
+
+.lsp3-partners {
+  margin-top: clamp(42px, 5vw, 62px);
+}
+
+.lsp3-partners-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+
+  margin-top: clamp(24px, 3vw, 36px);
+}
+
+.lsp3-partner-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 92px;
+  min-width: 0;
+
+  padding: 16px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.05),
+      rgba(255, 255, 255, 0.02)
+    );
+
+  border: 1px solid var(--lsp3-border);
+  border-radius: 18px;
+}
+
+.lsp3-partner-item > img {
+  width: 100%;
+  max-width: 150px;
+  height: 42px;
+
+  object-fit: contain;
+
+  filter: brightness(1.02);
+  transition: transform 0.3s ease;
+}
+
+/* ==========================================
+   BENEFITS
+========================================== */
+
+.lsp3-benefits {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 0.9fr)
+    minmax(0, 1.1fr);
+  gap: clamp(24px, 4vw, 46px);
+
+  margin-top: clamp(46px, 5vw, 68px);
+  padding: clamp(24px, 3vw, 36px);
+
+  background:
+    radial-gradient(
+      ellipse at 100% 0%,
+      rgba(184, 172, 246, 0.14),
+      transparent 42%
+    ),
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.06),
+      rgba(255, 255, 255, 0.03)
+    );
+
+  border: 1px solid var(--lsp3-border);
+  border-radius: 24px;
+}
+
+.lsp3-benefits-left {
+  align-self: start;
+}
+
+.lsp3-benefits-left > h3 {
+  color: #f8faff;
+  font-size: clamp(28px, 2.8vw, 42px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+
+.lsp3-benefits-left > p {
+  margin-top: 14px;
+
+  color: var(--lsp3-text);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.lsp3-benefits-right {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.lsp3-benefit-item {
+  min-width: 0;
+  padding: 18px 18px 20px;
+
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 18px;
+}
+
+.lsp3-benefit-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  margin-bottom: 14px;
+}
+
+.lsp3-benefit-number {
+  color: var(--lsp3-accent-soft);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.lsp3-benefit-icon {
+  display: grid;
+  place-items: center;
+
+  width: 42px;
+  height: 42px;
+
+  color: #e6ecff;
+  background: rgba(143, 166, 255, 0.12);
+
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  border-radius: 12px;
+}
+
+.lsp3-benefit-item > h4 {
+  color: #f7faff;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.lsp3-benefit-item > p {
+  margin-top: 8px;
+
+  color: var(--lsp3-text);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   HOVER
+========================================== */
+
+@media (hover: hover) and (pointer: fine) {
+  .lsp3-hero-visual:hover > img {
+    transform: scale(1.03);
+  }
+
+  .lsp3-partner-item:hover > img {
+    transform: translateY(-3px);
+  }
+}
+
+/* ==========================================
+   LARGE DESKTOP
+========================================== */
+
+@media (min-width: 1920px) {
+  .lsp3-container {
+    max-width: 1600px;
+  }
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1023px) {
+  .lsp3-capability-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lsp3-partners-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lsp3-benefits {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 767px) {
+  .lsp3 {
+    padding: 32px 5%;
+  }
+
+  .lsp3-hero {
+    gap: 22px;
+    margin-bottom: 34px;
+  }
+
+  .lsp3-hero-content > h2 {
+    font-size: clamp(30px, 7.2vw, 42px);
+  }
+
+  .lsp3-description {
+    margin-top: 14px;
+    font-size: 14px;
+    line-height: 1.85;
+  }
+
+  .lsp3-highlight-list {
+    gap: 10px;
+    margin-top: 18px;
+  }
+
+  .lsp3-highlight-list > div {
+    font-size: 11px;
+    padding: 9px 12px;
+  }
+
+  .lsp3-hero-visual {
+    aspect-ratio: 4 / 3;
+    border-radius: 18px;
+  }
+
+  .lsp3-section-heading > h3 {
+    font-size: clamp(24px, 6vw, 30px);
+  }
+
+  .lsp3-section-heading > p {
+    font-size: 13px;
+    line-height: 1.75;
+  }
+
+  .lsp3-capability-grid,
+  .lsp3-partners-grid,
+  .lsp3-benefits-right {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lsp3-capability-card {
+    padding: 18px 16px;
+  }
+
+  .lsp3-capability-card > h4 {
+    font-size: 18px;
+  }
+
+  .lsp3-capability-card > p {
+    font-size: 13px;
+  }
+
+  .lsp3-partner-item {
+    min-height: 78px;
+  }
+
+  .lsp3-partner-item > img {
+    max-width: 135px;
+    height: 36px;
+  }
+
+  .lsp3-benefits {
+    margin-top: 38px;
+    padding: 20px 16px;
+    border-radius: 18px;
+  }
+
+  .lsp3-benefits-left > h3 {
+    font-size: clamp(24px, 6vw, 30px);
+  }
+
+  .lsp3-benefits-left > p {
+    font-size: 14px;
+  }
+
+  .lsp3-benefit-item {
+    padding: 16px;
+  }
+
+  .lsp3-benefit-item > h4 {
+    font-size: 16px;
+  }
+
+  .lsp3-benefit-item > p {
+    font-size: 13px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 375px) {
+  .lsp3 {
+    padding-inline: 4%;
+  }
+
+  .lsp3-hero-content > h2 {
+    font-size: 29px;
+  }
+
+  .lsp3-benefits {
+    padding: 18px 14px;
+  }
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .lsp3 *,
+  .lsp3 *::before,
+  .lsp3 *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .lsp3-hero-visual:hover > img,
+  .lsp3-partner-item:hover > img {
+    transform: none;
+  }
+}

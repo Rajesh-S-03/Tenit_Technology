@@ -1,0 +1,2076 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
+/* ==========================================
+   TENIT — CYBERSECURITY COMPARISON
+========================================== */
+
+.cyber-section {
+  --cyber-blue: #1746e8;
+  --cyber-purple: #7045e8;
+  --cyber-lavender: #c5b2ff;
+  --cyber-coral: #e9899f;
+  --cyber-danger: #ff7868;
+  --cyber-success: #69e9a1;
+
+  position: relative;
+  isolation: isolate;
+
+  width: 100%;
+  padding: clamp(45px, 5vw, 90px) 0;
+
+  overflow: hidden;
+
+  font-family: "Plus Jakarta Sans", sans-serif;
+
+  background:
+    radial-gradient(
+      ellipse at 0% 0%,
+      rgba(179, 145, 255, 0.55),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 100% 50%,
+      rgba(169, 137, 255, 0.42),
+      transparent 45%
+    ),
+    linear-gradient(
+      165deg,
+      #171a3e 0%,
+      #25265f 30%,
+      #6b589f 58%,
+      #c5b3ed 85%,
+      #ded3f4 100%
+    );
+}
+
+/* ==========================================
+   SCOPED RESET
+========================================== */
+
+.cyber-section,
+.cyber-section *,
+.cyber-section *::before,
+.cyber-section *::after {
+  box-sizing: border-box;
+}
+
+.cyber-section h2,
+.cyber-section h3,
+.cyber-section h4,
+.cyber-section p,
+.cyber-section ul {
+  margin: 0;
+}
+
+.cyber-container {
+  position: relative;
+
+  width: 100%;
+  max-width: 1800px;
+  min-width: 0;
+
+  margin: 0 auto;
+  padding-inline: 3%;
+}
+
+/* ==========================================
+   DECORATIVE BACKGROUND
+========================================== */
+
+.cyber-decoration {
+  position: absolute;
+
+  width: 900px;
+  height: 600px;
+
+  z-index: -1;
+
+  border-radius: 50%;
+  pointer-events: none;
+
+  background: repeating-radial-gradient(
+    circle,
+    transparent 0,
+    transparent 23px,
+    rgba(222, 204, 255, 0.12) 24px,
+    transparent 25px
+  );
+}
+
+.cyber-decoration-one {
+  top: -650px;
+  left: -350px;
+
+  box-shadow: 0 0 90px rgba(186, 155, 255, 0.25);
+}
+
+.cyber-decoration-two {
+  right: -350px;
+  bottom: -450px;
+}
+
+/* ==========================================
+   SECTION HEADER
+========================================== */
+
+.cyber-header {
+  width: 100%;
+  max-width: 1450px;
+
+  margin: 0 auto 35px;
+
+  text-align: center;
+}
+
+.cyber-brand-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 20px;
+
+  margin-bottom: 20px;
+
+  color: #f8f5ff;
+
+  font-size: clamp(18px, 2vw, 28px);
+  font-weight: 700;
+
+  line-height: 1.5;
+}
+
+.cyber-brand-label > span {
+  width: clamp(25px, 5vw, 85px);
+  height: 1px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #c5b2ff,
+    transparent
+  );
+}
+
+/* ==========================================
+   CYBERSECURITY BADGE
+========================================== */
+
+.cyber-badge {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  margin-bottom: 20px;
+  padding: 10px 24px;
+
+  color: #ffffff;
+
+  font-size: clamp(13px, 1.4vw, 18px);
+  font-weight: 700;
+
+  border: 2px solid transparent;
+  border-radius: 50px;
+
+  background:
+    linear-gradient(
+      130deg,
+      #494481,
+      #67429c
+    ) padding-box,
+    linear-gradient(
+      110deg,
+      #a0b7ff,
+      #d7b8ff,
+      #e9a7ce
+    ) border-box;
+
+  box-shadow:
+    inset 0 0 10px rgba(210, 177, 255, 0.2),
+    0 5px 24px rgba(155, 107, 255, 0.25);
+}
+
+.cyber-badge svg {
+  flex-shrink: 0;
+  color: #e6d7ff;
+}
+
+/* ==========================================
+   MAIN HEADING
+========================================== */
+
+.cyber-section .cyber-header h2 {
+  color: #faf7ff;
+
+  font-size: clamp(29px, 3.3vw, 58px);
+  font-weight: 800;
+
+  line-height: 1.23;
+  letter-spacing: -0.035em;
+
+  overflow-wrap: break-word;
+}
+
+.cyber-header h2 > span {
+  color: #e2b9ff;
+
+  background: linear-gradient(
+    90deg,
+    #bac7ff,
+    #d8afff 50%,
+    #f5b3d5
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.cyber-section .cyber-header p {
+  max-width: 1050px;
+
+  margin: 16px auto 0;
+
+  color: #e4dff3;
+
+  font-size: clamp(14px, 1.35vw, 20px);
+  font-weight: 500;
+
+  line-height: 1.8;
+}
+
+/* ==========================================
+   BEFORE & AFTER GRID
+========================================== */
+
+.cyber-comparison-grid {
+  position: relative;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr);
+
+  align-items: stretch;
+
+  gap: clamp(22px, 2.5vw, 40px);
+}
+
+/* ==========================================
+   COMMON COMPARISON CARD
+========================================== */
+
+.cyber-card {
+  position: relative;
+  isolation: isolate;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.45fr)
+    minmax(0, 0.85fr);
+
+  grid-template-rows: 1fr auto;
+
+  align-items: start;
+
+  column-gap: clamp(12px, 1.6vw, 26px);
+  row-gap: 26px;
+
+  width: 100%;
+  min-width: 0;
+
+  min-height: clamp(360px, 31vw, 390px);
+
+  padding: clamp(20px, 2.3vw, 38px);
+
+  border: 2px solid transparent;
+  border-radius: 23px;
+
+  overflow: hidden;
+
+  transition:
+    border-color 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+/* ==========================================
+   BEFORE CARD
+========================================== */
+
+.cyber-before {
+  background: #38212d;
+
+  border-color: #e6a29d;
+
+  box-shadow:
+    0 15px 35px rgba(55, 24, 58, 0.25),
+    0 0 20px rgba(236, 107, 107, 0.22);
+}
+
+/* ==========================================
+   AFTER CARD
+========================================== */
+
+.cyber-after {
+  background: #172b48;
+
+  border-color: #b9d5ff;
+
+  box-shadow:
+    0 15px 35px rgba(30, 31, 80, 0.25),
+    0 0 20px rgba(112, 169, 255, 0.23);
+}
+
+/* ==========================================
+   ACTUAL CUSTOMER IMAGE
+   IMPORTED THROUGH JSX
+========================================== */
+
+.cyber-customer-image {
+  position: absolute;
+
+  inset: 0;
+
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  max-width: none;
+
+  object-fit: cover;
+  object-position: center;
+
+  z-index: -3;
+
+  pointer-events: none;
+
+  transition:
+    transform 0.65s ease,
+    filter 0.4s ease;
+}
+
+/* BEFORE CUSTOMER IMAGE POSITION */
+
+.cyber-before-image {
+  object-position: 63% center;
+
+  filter:
+    brightness(0.9)
+    saturate(0.9);
+}
+
+/* AFTER CUSTOMER IMAGE POSITION */
+
+.cyber-after-image {
+  object-position: 65% center;
+
+  filter:
+    brightness(1.05)
+    saturate(1.05);
+}
+
+/* ==========================================
+   IMAGE GRADIENT OVERLAY
+========================================== */
+
+.cyber-card-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  z-index: -2;
+
+  pointer-events: none;
+}
+
+.cyber-before .cyber-card-overlay {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(37, 18, 30, 0.94) 0%,
+      rgba(42, 21, 32, 0.74) 25%,
+      rgba(42, 21, 32, 0.22) 55%,
+      rgba(42, 21, 32, 0.08) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(76, 26, 37, 0.72),
+      transparent 48%
+    );
+}
+
+.cyber-after .cyber-card-overlay {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(13, 24, 51, 0.94) 0%,
+      rgba(19, 34, 65, 0.72) 25%,
+      rgba(24, 47, 88, 0.19) 55%,
+      rgba(24, 47, 88, 0.06) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(29, 37, 98, 0.68),
+      transparent 48%
+    );
+}
+
+/* ==========================================
+   PREMIUM IMAGE HOVER
+========================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .cyber-card:hover .cyber-customer-image {
+    transform: scale(1.045);
+  }
+
+  .cyber-before:hover {
+    border-color: #ff9a88;
+
+    box-shadow:
+      0 18px 40px rgba(88, 25, 50, 0.3),
+      0 0 28px rgba(255, 104, 104, 0.28);
+  }
+
+  .cyber-after:hover {
+    border-color: #96e4ff;
+
+    box-shadow:
+      0 18px 40px rgba(31, 45, 114, 0.3),
+      0 0 28px rgba(100, 174, 255, 0.3);
+  }
+
+}
+
+/* ==========================================
+   CARD CONTENT
+========================================== */
+
+.cyber-card-content {
+  position: relative;
+
+  grid-column: 1;
+  grid-row: 1;
+
+  z-index: 3;
+
+  width: 100%;
+  min-width: 0;
+}
+
+/* BEFORE / AFTER LABEL */
+
+.cyber-status {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  min-height: 35px;
+
+  margin-bottom: 17px;
+  padding: 7px 20px;
+
+  border: 1px solid transparent;
+  border-radius: 11px;
+
+  color: #ffffff;
+
+  font-size: clamp(13px, 1.15vw, 17px);
+  font-weight: 800;
+
+  line-height: 1.4;
+  letter-spacing: 0.6px;
+}
+
+.cyber-status-before {
+  background: linear-gradient(
+    120deg,
+    #963b43,
+    #c65b51
+  );
+
+  border-color: rgba(255, 155, 155, 0.35);
+}
+
+.cyber-status-after {
+  background: linear-gradient(
+    120deg,
+    #405bc6,
+    #aa7de9
+  );
+
+  border-color: rgba(188, 177, 255, 0.4);
+}
+
+/* ==========================================
+   COMPARISON HEADINGS
+========================================== */
+
+.cyber-section .cyber-card h3 {
+  color: #faf7ff;
+
+  font-size: clamp(23px, 2.15vw, 38px);
+  font-weight: 800;
+
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+
+  overflow-wrap: break-word;
+
+  text-shadow:
+    0 3px 14px rgba(0, 0, 0, 0.35);
+}
+
+/* ==========================================
+   FEATURE LIST
+========================================== */
+
+.cyber-section .cyber-feature-list {
+  display: flex;
+  flex-direction: column;
+
+  gap: 15px;
+
+  margin-top: 22px;
+  padding: 0;
+
+  list-style: none;
+}
+
+.cyber-feature-list li {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 10px;
+
+  color: #f1ebf4;
+
+  font-size: clamp(12px, 0.95vw, 15px);
+  font-weight: 500;
+
+  line-height: 1.65;
+}
+
+.cyber-feature-list li span {
+  min-width: 0;
+  max-width: 260px;
+}
+
+.cyber-feature-list li svg {
+  width: 23px;
+  height: 23px;
+
+  flex-shrink: 0;
+
+  margin-top: 1px;
+}
+
+.cyber-before .cyber-feature-list li svg {
+  color: #ff9084;
+
+  fill: rgba(255, 101, 93, 0.18);
+}
+
+.cyber-after .cyber-feature-list li svg {
+  color: #81edac;
+
+  fill: rgba(73, 218, 138, 0.15);
+}
+
+/* ==========================================
+   FLOATING NOTIFICATION STACK
+========================================== */
+
+.cyber-alert-stack {
+  position: relative;
+
+  grid-column: 2;
+  grid-row: 1;
+
+  z-index: 4;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 17px;
+
+  width: 100%;
+  min-width: 0;
+
+  margin-top: 14px;
+
+  pointer-events: none;
+}
+
+/* ==========================================
+   NOTIFICATION CARD
+========================================== */
+
+.cyber-alert {
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  width: 100%;
+  min-width: 0;
+
+  padding: 13px 11px;
+
+  border: 1px solid;
+  border-radius: 12px;
+
+  backdrop-filter: blur(10px);
+
+  animation: cyberFloat 5s ease-in-out infinite;
+}
+
+.cyber-alert:nth-child(2) {
+  animation-delay: 0.8s;
+}
+
+.cyber-alert:nth-child(3) {
+  animation-delay: 1.6s;
+}
+
+/* BEFORE NOTIFICATION */
+
+.cyber-alert.danger-alert {
+  color: #ffe9e6;
+
+  background: linear-gradient(
+    135deg,
+    rgba(118, 48, 65, 0.85),
+    rgba(57, 30, 47, 0.93)
+  );
+
+  border-color: rgba(255, 150, 150, 0.45);
+
+  box-shadow:
+    0 7px 18px rgba(20, 9, 19, 0.25),
+    inset 0 0 10px rgba(255, 100, 100, 0.07);
+}
+
+/* AFTER NOTIFICATION */
+
+.cyber-alert.secure-alert {
+  color: #e7f5ff;
+
+  background: linear-gradient(
+    135deg,
+    rgba(42, 80, 126, 0.83),
+    rgba(18, 39, 70, 0.94)
+  );
+
+  border-color: rgba(148, 207, 255, 0.45);
+
+  box-shadow:
+    0 7px 18px rgba(12, 23, 49, 0.25),
+    inset 0 0 10px rgba(120, 190, 255, 0.08);
+}
+
+/* NOTIFICATION ICON */
+
+.cyber-alert-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 34px;
+  height: 34px;
+
+  flex-shrink: 0;
+
+  border-radius: 9px;
+}
+
+.danger-alert .cyber-alert-icon {
+  color: #ffb1aa;
+
+  background: rgba(255, 101, 93, 0.15);
+}
+
+.secure-alert .cyber-alert-icon {
+  color: #b1dcff;
+
+  background: rgba(109, 182, 255, 0.15);
+}
+
+/* NOTIFICATION TEXT */
+
+.cyber-alert-text {
+  flex: 1;
+  min-width: 0;
+
+  padding-right: 3px;
+}
+
+.cyber-alert-text strong {
+  display: block;
+
+  color: inherit;
+
+  font-size: clamp(10px, 0.9vw, 14px);
+  font-weight: 800;
+
+  line-height: 1.45;
+
+  overflow-wrap: anywhere;
+}
+
+.cyber-alert-text small {
+  display: block;
+
+  margin-top: 4px;
+
+  color: inherit;
+
+  font-size: clamp(9px, 0.75vw, 12px);
+
+  line-height: 1.5;
+
+  overflow-wrap: anywhere;
+}
+
+.cyber-alert-text .cyber-loss {
+  color: #ff9388;
+
+  font-size: clamp(12px, 1.1vw, 17px);
+  font-weight: 800;
+}
+
+/* ==========================================
+   ANIMATED ALERT DOT
+========================================== */
+
+.cyber-alert-dot {
+  position: absolute;
+
+  top: 6px;
+  right: 6px;
+
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+
+  animation: cyberPulse 2s ease-in-out infinite;
+}
+
+.danger-alert .cyber-alert-dot {
+  background: #ff7168;
+
+  box-shadow: 0 0 10px #ff7168;
+}
+
+.secure-alert .cyber-alert-dot {
+  background: #70e9a0;
+
+  box-shadow: 0 0 10px #70e9a0;
+}
+
+/* ==========================================
+   MONEY LOSS WIDGET
+========================================== */
+
+.cyber-money-widget {
+  position: relative;
+
+  grid-column: 1 / -1;
+  grid-row: 2;
+
+  justify-self: end;
+  align-self: end;
+
+  z-index: 5;
+
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  width: min(100%, 350px);
+
+  padding: 15px;
+
+  color: #ffe9e4;
+
+  border: 1px solid rgba(255, 151, 146, 0.55);
+  border-radius: 14px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(119, 49, 61, 0.9),
+    rgba(57, 27, 45, 0.94)
+  );
+
+  box-shadow:
+    0 10px 25px rgba(27, 11, 22, 0.3),
+    0 0 15px rgba(255, 105, 105, 0.12);
+
+  backdrop-filter: blur(14px);
+}
+
+.cyber-money-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 55px;
+  height: 55px;
+
+  flex-shrink: 0;
+
+  color: #ffb2a7;
+
+  border: 1px solid rgba(255, 150, 150, 0.25);
+  border-radius: 50%;
+
+  background: rgba(255, 117, 101, 0.14);
+}
+
+.cyber-money-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.cyber-money-content strong {
+  display: block;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  line-height: 1.5;
+}
+
+/* ==========================================
+   MONEY DRAIN ANIMATION
+========================================== */
+
+.cyber-progress-track {
+  width: 100%;
+  height: 14px;
+
+  margin: 10px 0;
+
+  overflow: hidden;
+
+  border-radius: 30px;
+
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.cyber-progress-fill {
+  width: 62%;
+  height: 100%;
+
+  border-radius: 30px;
+
+  background: repeating-linear-gradient(
+    90deg,
+    #ff796a 0px,
+    #ff796a 9px,
+    #d74844 9px,
+    #d74844 11px
+  );
+
+  box-shadow: 0 0 12px rgba(255, 104, 92, 0.4);
+
+  animation:
+    cyberMoneyDrain 5s ease-in-out infinite;
+}
+
+.cyber-money-amount {
+  color: #ff8879;
+
+  font-size: clamp(16px, 1.4vw, 22px);
+  font-weight: 800;
+
+  text-align: right;
+
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================
+   PREMIUM SECURITY SHIELD
+========================================== */
+
+.cyber-shield-visual {
+  position: absolute;
+
+  top: 22px;
+  left: 51%;
+
+  z-index: -1;
+
+  width: clamp(95px, 12vw, 190px);
+
+  opacity: 0.85;
+
+  pointer-events: none;
+
+  filter:
+    drop-shadow(0 0 8px #73b9ff)
+    drop-shadow(0 0 18px rgba(125, 143, 255, 0.45));
+
+  animation:
+    cyberShieldFloat 6s ease-in-out infinite;
+}
+
+.cyber-shield-svg {
+  display: block;
+
+  width: 100%;
+  height: auto;
+}
+
+/* ==========================================
+   SUCCESS WIDGET
+========================================== */
+
+.cyber-success-widget {
+  position: relative;
+
+  grid-column: 1 / -1;
+  grid-row: 2;
+
+  justify-self: end;
+  align-self: end;
+
+  z-index: 5;
+
+  display: flex;
+  align-items: center;
+
+  gap: 13px;
+
+  width: min(100%, 350px);
+
+  padding: 17px;
+
+  color: #eefaff;
+
+  background: linear-gradient(
+    135deg,
+    rgba(39, 100, 105, 0.88),
+    rgba(24, 48, 79, 0.95)
+  );
+
+  border: 1px solid rgba(115, 231, 191, 0.5);
+  border-radius: 14px;
+
+  box-shadow:
+    0 10px 25px rgba(12, 28, 53, 0.3),
+    inset 0 -3px 12px rgba(77, 233, 160, 0.13);
+
+  backdrop-filter: blur(14px);
+}
+
+.cyber-success-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 53px;
+  height: 53px;
+
+  flex-shrink: 0;
+
+  color: #164d37;
+
+  background: linear-gradient(
+    135deg,
+    #a3f4b4,
+    #4bdc90
+  );
+
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 16px rgba(89, 229, 146, 0.35);
+}
+
+.cyber-success-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.cyber-success-text strong {
+  display: block;
+
+  font-size: clamp(13px, 1.2vw, 17px);
+  font-weight: 800;
+
+  line-height: 1.5;
+}
+
+.cyber-success-text small {
+  display: block;
+
+  margin-top: 5px;
+
+  color: #c7e8e9;
+
+  font-size: 11px;
+
+  line-height: 1.6;
+}
+
+.cyber-success-shield {
+  flex-shrink: 0;
+
+  color: #82ecb0;
+}
+
+/* ==========================================
+   CENTER TRANSITION ARROW
+========================================== */
+
+.cyber-transition {
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+
+  z-index: 10;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: clamp(55px, 5vw, 82px);
+  height: clamp(55px, 5vw, 82px);
+
+  transform: translate(-50%, -50%);
+
+  color: #ffffff;
+
+  background: linear-gradient(
+    135deg,
+    #c67fb0,
+    #9475df 48%,
+    #5266be
+  );
+
+  border: 3px solid #eee0ff;
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 22px rgba(213, 177, 255, 0.65),
+    0 7px 20px rgba(40, 29, 90, 0.3);
+
+  pointer-events: none;
+}
+
+.cyber-transition svg {
+  animation:
+    cyberArrowMove 2s ease-in-out infinite;
+}
+
+/* ==========================================
+   BENEFITS GRID
+========================================== */
+
+.cyber-benefits-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: clamp(12px, 1.5vw, 24px);
+
+  margin-top: 30px;
+}
+
+/* ==========================================
+   BENEFIT CARD
+========================================== */
+
+.cyber-benefit-card {
+  --benefit-accent: #3455b5;
+  --benefit-start: #d9e2fa;
+  --benefit-end: #c7cef0;
+
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  gap: 13px;
+
+  min-width: 0;
+
+  padding: clamp(14px, 1.5vw, 22px);
+
+  border: 1px solid transparent;
+  border-radius: 17px;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--benefit-start),
+      var(--benefit-end)
+    ) padding-box,
+    linear-gradient(
+      120deg,
+      #9bb3ef,
+      #af91db,
+      #d5a0bd
+    ) border-box;
+
+  box-shadow:
+    0 8px 24px rgba(64, 40, 110, 0.1);
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* COLOUR VARIATIONS */
+
+.cyber-benefit-card.purple {
+  --benefit-accent: #7143b5;
+  --benefit-start: #e4d9f7;
+  --benefit-end: #d2c0ed;
+}
+
+.cyber-benefit-card.coral {
+  --benefit-accent: #a34f75;
+  --benefit-start: #f1dce7;
+  --benefit-end: #dfc1d7;
+}
+
+.cyber-benefit-card.green {
+  --benefit-accent: #257960;
+  --benefit-start: #dbece5;
+  --benefit-end: #c0ddd5;
+}
+
+/* BENEFIT ICON */
+
+.cyber-benefit-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 55px;
+  height: 55px;
+
+  flex-shrink: 0;
+
+  color: var(--benefit-accent);
+
+  background: rgba(255, 255, 255, 0.25);
+
+  border: 1px solid rgba(100, 69, 160, 0.15);
+  border-radius: 50%;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+/* BENEFIT CONTENT */
+
+.cyber-benefit-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.cyber-section .cyber-benefit-content h4 {
+  color: #292039;
+
+  font-size: clamp(13px, 1.15vw, 18px);
+  font-weight: 800;
+
+  line-height: 1.45;
+}
+
+.cyber-section .cyber-benefit-content p {
+  margin-top: 5px;
+
+  color: #4e455e;
+
+  font-size: clamp(11px, 0.9vw, 13px);
+
+  line-height: 1.6;
+}
+
+/* BENEFIT ARROW */
+
+.cyber-benefit-arrow {
+  position: absolute;
+
+  top: 8px;
+  right: 8px;
+
+  color: var(--benefit-accent);
+
+  opacity: 0;
+
+  transform: translate(-4px, 4px);
+
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+/* ==========================================
+   BENEFIT CARD HOVER
+========================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .cyber-benefit-card:hover {
+    transform: translateY(-5px);
+
+    border-color: var(--benefit-accent);
+
+    box-shadow:
+      0 14px 30px rgba(64, 40, 110, 0.18);
+  }
+
+  .cyber-benefit-card:hover .cyber-benefit-icon {
+    color: #ffffff;
+
+    background: var(--benefit-accent);
+
+    transform: rotate(-6deg);
+  }
+
+  .cyber-benefit-card:hover .cyber-benefit-arrow {
+    opacity: 1;
+
+    transform: translate(0, 0);
+  }
+
+}
+
+/* SCENARIO NOTE */
+
+.cyber-section .cyber-scenario-note {
+  margin-top: 22px;
+
+  color: #483c61;
+
+  font-size: 11px;
+
+  line-height: 1.7;
+
+  text-align: center;
+}
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes cyberFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes cyberPulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.45;
+  }
+}
+
+@keyframes cyberMoneyDrain {
+  0%,
+  100% {
+    width: 75%;
+  }
+
+  50% {
+    width: 28%;
+  }
+}
+
+@keyframes cyberShieldFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes cyberArrowMove {
+  0%,
+  100% {
+    transform: translateX(-3px);
+  }
+
+  50% {
+    transform: translateX(4px);
+  }
+}
+
+/* ==========================================
+   LARGE DESKTOP / 2K / 4K
+========================================== */
+
+@media (min-width: 1920px) {
+
+  .cyber-container {
+    max-width: 1950px;
+  }
+
+  .cyber-card {
+    min-height: 590px;
+
+    padding: 40px;
+  }
+
+  .cyber-section .cyber-card h3 {
+    font-size: 40px;
+  }
+
+  .cyber-alert {
+    padding: 17px 15px;
+  }
+
+  .cyber-alert-text strong {
+    font-size: 15px;
+  }
+
+  .cyber-alert-text small {
+    font-size: 12px;
+  }
+
+  .cyber-feature-list li {
+    font-size: 16px;
+  }
+
+  .cyber-benefit-card {
+    padding: 24px;
+  }
+}
+
+/* ==========================================
+   COMPACT LAPTOP
+========================================== */
+
+@media (min-width: 1024px)
+and (max-width: 1279px) {
+
+  .cyber-container {
+    padding-inline: 3%;
+  }
+
+  .cyber-card {
+    min-height: 480px;
+
+    padding: 19px;
+
+    column-gap: 11px;
+
+    grid-template-columns:
+      minmax(0, 1.25fr)
+      minmax(0, 0.85fr);
+  }
+
+  .cyber-comparison-grid {
+    gap: 22px;
+  }
+
+  .cyber-section .cyber-card h3 {
+    font-size: 24px;
+  }
+
+  .cyber-alert {
+    padding: 10px 8px;
+
+    gap: 6px;
+  }
+
+  .cyber-alert-icon {
+    width: 26px;
+    height: 26px;
+  }
+
+  .cyber-alert-icon svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .cyber-alert-text strong {
+    font-size: 10px;
+  }
+
+  .cyber-alert-text small {
+    font-size: 10px;
+  }
+
+  .cyber-benefits-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1023px) {
+
+  .cyber-container {
+    max-width: 900px;
+
+    padding-inline: 5%;
+  }
+
+  .cyber-comparison-grid {
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 0;
+  }
+
+  .cyber-card {
+    min-height: 520px;
+
+    padding: 28px;
+
+    grid-template-columns:
+      minmax(0, 1.4fr)
+      minmax(0, 0.8fr);
+  }
+
+  .cyber-section .cyber-card h3 {
+    font-size: clamp(27px, 4vw, 38px);
+  }
+
+  .cyber-feature-list li {
+    font-size: 14px;
+  }
+
+  .cyber-alert-stack {
+    gap: 15px;
+  }
+
+  .cyber-alert-text strong {
+    font-size: 12px;
+  }
+
+  .cyber-alert-text small {
+    font-size: 11px;
+  }
+
+  /* ARROW BETWEEN BOTH CARDS */
+
+  .cyber-transition {
+    position: relative;
+
+    top: auto;
+    left: auto;
+
+    width: 64px;
+    height: 64px;
+
+    justify-self: center;
+
+    margin: -9px auto;
+
+    transform: rotate(90deg);
+  }
+
+  .cyber-shield-visual {
+    width: 165px;
+  }
+
+  .cyber-benefits-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .cyber-section .cyber-benefit-content h4 {
+    font-size: 16px;
+  }
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 767px) {
+
+  .cyber-section {
+    padding: 42px 0;
+  }
+
+  .cyber-header {
+    margin-bottom: 28px;
+  }
+
+  .cyber-brand-label {
+    gap: 12px;
+
+    font-size: 18px;
+  }
+
+  .cyber-badge {
+    gap: 8px;
+
+    padding: 9px 15px;
+
+    font-size: 12px;
+  }
+
+  .cyber-badge svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .cyber-section .cyber-header h2 {
+    font-size: clamp(27px, 6.7vw, 38px);
+
+    line-height: 1.3;
+  }
+
+  .cyber-header h2 > span {
+    display: block;
+  }
+
+  .cyber-section .cyber-header p {
+    font-size: 13px;
+
+    line-height: 1.8;
+  }
+
+  /* MOBILE CARD LAYOUT */
+
+  .cyber-card {
+    display: flex;
+    flex-direction: column;
+
+    align-items: stretch;
+
+    min-height: 690px;
+
+    padding: 21px;
+
+    gap: 20px;
+
+    border-radius: 18px;
+  }
+
+  /* IMAGE POSITION ON MOBILE */
+
+  .cyber-customer-image {
+    object-position: 65% center;
+  }
+
+  .cyber-before .cyber-card-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(37, 18, 30, 0.93) 0%,
+      rgba(37, 18, 30, 0.7) 28%,
+      rgba(37, 18, 30, 0.18) 58%,
+      rgba(37, 18, 30, 0.9) 100%
+    );
+  }
+
+  .cyber-after .cyber-card-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(13, 24, 51, 0.93) 0%,
+      rgba(19, 34, 65, 0.7) 28%,
+      rgba(24, 47, 88, 0.18) 58%,
+      rgba(19, 34, 65, 0.9) 100%
+    );
+  }
+
+  .cyber-card-content {
+    width: 100%;
+  }
+
+  .cyber-status {
+    min-height: 30px;
+
+    margin-bottom: 15px;
+
+    padding: 6px 15px;
+
+    font-size: 12px;
+  }
+
+  .cyber-section .cyber-card h3 {
+    font-size: clamp(24px, 6.2vw, 31px);
+  }
+
+  .cyber-card h3 br {
+    display: none;
+  }
+
+  .cyber-section .cyber-feature-list {
+    gap: 11px;
+
+    margin-top: 17px;
+  }
+
+  .cyber-feature-list li {
+    font-size: 13px;
+  }
+
+  .cyber-feature-list li svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  /* MOBILE ALERTS */
+
+  .cyber-alert-stack {
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+
+    width: 100%;
+
+    margin: 10px 0;
+  }
+
+  .cyber-alert {
+    width: min(100%, 215px);
+
+    align-self: flex-end;
+
+    padding: 10px 12px;
+  }
+
+  .cyber-alert:nth-child(2) {
+    align-self: flex-start;
+  }
+
+  .cyber-alert-text strong {
+    font-size: 12px;
+  }
+
+  .cyber-alert-text small {
+    font-size: 10px;
+  }
+
+  /* MOBILE WIDGETS */
+
+  .cyber-money-widget,
+  .cyber-success-widget {
+    width: 100%;
+
+    margin-top: auto;
+
+    padding: 14px;
+
+    gap: 10px;
+  }
+
+  .cyber-money-icon,
+  .cyber-success-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .cyber-money-icon svg,
+  .cyber-success-icon svg {
+    width: 25px;
+    height: 25px;
+  }
+
+  .cyber-money-amount {
+    font-size: 16px;
+  }
+
+  .cyber-shield-visual {
+    top: 44%;
+    left: 35%;
+
+    width: 140px;
+
+    opacity: 0.65;
+  }
+
+  .cyber-transition {
+    width: 56px;
+    height: 56px;
+
+    border-width: 2px;
+  }
+
+  .cyber-transition svg {
+    width: 29px;
+    height: 29px;
+  }
+
+  /* MOBILE BENEFITS */
+
+  .cyber-benefits-grid {
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 13px;
+
+    margin-top: 24px;
+  }
+
+  .cyber-benefit-card {
+    padding: 16px;
+
+    border-radius: 14px;
+  }
+
+  .cyber-benefit-icon {
+    width: 47px;
+    height: 47px;
+  }
+
+  .cyber-benefit-icon svg {
+    width: 25px;
+    height: 25px;
+  }
+
+  .cyber-section .cyber-benefit-content h4 {
+    font-size: 15px;
+  }
+
+}
+
+/* ==========================================
+   SMALL MOBILE — 320px TO 375px
+========================================== */
+
+@media (max-width: 375px) {
+
+  .cyber-container {
+    padding-inline: 4%;
+  }
+
+  .cyber-card {
+    min-height: 680px;
+
+    padding: 16px;
+  }
+
+  .cyber-section .cyber-card h3 {
+    font-size: 23px;
+  }
+
+  .cyber-feature-list li {
+    font-size: 12px;
+  }
+
+  .cyber-money-widget,
+  .cyber-success-widget {
+    padding: 11px;
+
+    gap: 9px;
+  }
+
+  .cyber-money-content strong {
+    font-size: 11px;
+  }
+
+  .cyber-success-text strong {
+    font-size: 12px;
+  }
+
+  .cyber-success-text small {
+    font-size: 10px;
+  }
+
+  .cyber-success-shield {
+    display: none;
+  }
+
+}
+
+/* ==========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .cyber-section *,
+  .cyber-section *::before,
+  .cyber-section *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .cyber-card:hover .cyber-customer-image,
+  .cyber-benefit-card:hover,
+  .cyber-benefit-card:hover .cyber-benefit-icon {
+    transform: none;
+  }
+
+}
+/* ==========================================
+   EXPLORE MORE SERVICES — PREMIUM CTA
+========================================== */
+
+.cyber-explore-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+
+  margin-top: 35px;
+}
+
+/* PREMIUM GRADIENT BUTTON */
+
+.cyber-explore-btn {
+  position: relative;
+  isolation: isolate;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 24px;
+
+  min-height: 60px;
+
+  padding: 10px 13px 10px 28px;
+
+  overflow: hidden;
+
+  color: #ffffff;
+
+  background: linear-gradient(
+    120deg,
+    #1746e8 0%,
+    #7045b5 50%,
+    #ad578d 100%
+  );
+
+  background-size: 200% 200%;
+  background-position: 0% 50%;
+
+  border: 1.5px solid #ad96e0;
+  border-radius: 50px;
+
+  font-family: "Plus Jakarta Sans", sans-serif;
+
+  font-size: clamp(14px, 1.2vw, 17px);
+  font-weight: 700;
+
+  line-height: 1.5;
+  text-decoration: none;
+
+  box-shadow:
+    0 10px 25px rgba(87, 55, 160, 0.25),
+    inset 0 1px 1px rgba(255, 255, 255, 0.2);
+
+  transition:
+    background-position 0.5s ease,
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+/* ARROW ICON */
+
+.cyber-explore-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 39px;
+  height: 39px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  color: #ffffff;
+
+  background: rgba(255, 255, 255, 0.15);
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease,
+    transform 0.35s ease;
+}
+
+/* PREMIUM SHINE EFFECT */
+
+.cyber-explore-btn::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: -100%;
+
+  width: 60%;
+  height: 100%;
+
+  z-index: -1;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.2),
+    transparent
+  );
+
+  transform: skewX(-25deg);
+
+  transition: left 0.7s ease;
+}
+
+/* HOVER EFFECT */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .cyber-explore-btn:hover {
+    color: #ffffff;
+
+    background-position: 100% 50%;
+
+    transform: translateY(-5px);
+
+    border-color: #d2b5f4;
+
+    box-shadow:
+      0 15px 35px rgba(87, 55, 160, 0.35),
+      0 0 20px rgba(112, 69, 232, 0.2);
+  }
+
+  .cyber-explore-btn:hover::before {
+    left: 150%;
+  }
+
+  .cyber-explore-btn:hover .cyber-explore-icon {
+    background: #e8dcff;
+
+    color: #6245b5;
+
+    transform: rotate(10deg);
+  }
+
+}
+
+/* CLICK EFFECT */
+
+.cyber-explore-btn:active {
+  transform: scale(0.97);
+}
+
+.cyber-explore-btn:focus-visible {
+  outline: 3px solid #46319c;
+  outline-offset: 4px;
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 1023px) {
+
+  .cyber-explore-wrapper {
+    margin-top: 30px;
+  }
+
+  .cyber-explore-btn {
+    min-height: 56px;
+
+    font-size: 15px;
+  }
+
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 767px) {
+
+  .cyber-explore-wrapper {
+    margin-top: 25px;
+  }
+
+  .cyber-explore-btn {
+    min-height: 53px;
+
+    max-width: 100%;
+
+    padding: 9px 10px 9px 20px;
+
+    gap: 16px;
+
+    font-size: 13px;
+  }
+
+  .cyber-explore-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .cyber-explore-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 375px) {
+
+  .cyber-explore-btn {
+    gap: 12px;
+
+    font-size: 12px;
+  }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .cyber-explore-btn,
+  .cyber-explore-btn::before,
+  .cyber-explore-icon {
+    transition: none;
+  }
+
+  .cyber-explore-btn:hover,
+  .cyber-explore-btn:active,
+  .cyber-explore-btn:hover .cyber-explore-icon {
+    transform: none;
+  }
+
+}

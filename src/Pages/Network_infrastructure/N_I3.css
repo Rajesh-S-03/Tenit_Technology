@@ -1,0 +1,1480 @@
+/* ==========================================
+   TENIT TECHNOLOGY
+   NETWORK & INFRASTRUCTURE — FINAL SECTION
+========================================== */
+
+.ni3-section {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  padding: clamp(35px, 4.5vw, 70px) 0;
+  overflow: hidden;
+  font-family: "Plus Jakarta Sans", sans-serif;
+
+  background:
+    radial-gradient(
+      ellipse at 0% 10%,
+      rgba(130, 151, 222, 0.18),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 100% 90%,
+      rgba(192, 139, 196, 0.2),
+      transparent 50%
+    ),
+    linear-gradient(
+      135deg,
+      #dce2ef,
+      #e9e3f0 50%,
+      #ddd3e9
+    );
+}
+
+/* ==========================================
+   SCOPED RESET & CONTAINER
+========================================== */
+
+.ni3-section,
+.ni3-section *,
+.ni3-section *::before,
+.ni3-section *::after {
+  box-sizing: border-box;
+}
+
+.ni3-section h2,
+.ni3-section h3,
+.ni3-section p,
+.ni3-section ul {
+  margin: 0;
+}
+
+.ni3-container {
+  width: 90%;
+  max-width: 1180px;
+  min-width: 0;
+  margin: 0 auto;
+}
+
+/* ==========================================
+   COMMON SECTION SPACING
+========================================== */
+
+.ni3-benefits-section,
+.ni3-brands-section,
+.ni3-partners-section {
+  margin-bottom: clamp(40px, 5vw, 65px);
+}
+
+/* ==========================================
+   COMMON SECTION HEADER
+========================================== */
+
+.ni3-header {
+  max-width: 850px;
+  margin: 0 auto 28px;
+  text-align: center;
+}
+
+.ni3-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 13px;
+
+  color: #7045b5;
+
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1.6;
+  letter-spacing: 1.4px;
+}
+
+.ni3-eyebrow > span {
+  width: 25px;
+  height: 2px;
+  flex-shrink: 0;
+  border-radius: 5px;
+
+  background: linear-gradient(
+    90deg,
+    #3457b5,
+    #7045b5,
+    #b26391
+  );
+}
+
+.ni3-section .ni3-header h2 {
+  color: #252238;
+  font-size: clamp(28px, 3.2vw, 45px);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+  overflow-wrap: break-word;
+}
+
+.ni3-header h2 > span {
+  display: block;
+  margin-top: 4px;
+  color: #7045b5;
+
+  background: linear-gradient(
+    100deg,
+    #3457b5,
+    #7045b5 55%,
+    #ad5688
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.ni3-section .ni3-header p {
+  max-width: 720px;
+  margin: 12px auto 0;
+
+  color: #5b536a;
+  font-size: clamp(13px, 1.1vw, 15px);
+  line-height: 1.8;
+}
+
+/* ==========================================
+   PART 01 — BUSINESS BENEFITS GRID
+========================================== */
+
+.ni3-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: minmax(155px, auto);
+  gap: 14px;
+}
+
+/* ==========================================
+   COMPACT BUSINESS BENEFIT CARDS
+========================================== */
+
+.ni3-benefit-card {
+  --accent: #3457b5;
+  --card-start: #dce6fa;
+  --card-end: #c4d4ee;
+  --card-border: #a8bbe3;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+  padding: 18px;
+
+  border: 1px solid transparent;
+  border-radius: 15px;
+
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--card-start),
+      var(--card-end)
+    ) padding-box,
+
+    linear-gradient(
+      135deg,
+      var(--card-border),
+      var(--accent)
+    ) border-box;
+
+  box-shadow: 0 6px 18px rgba(54, 38, 91, 0.08);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* ==========================================
+   BENEFIT CARD COLOUR THEMES
+========================================== */
+
+.ni3-benefit-card.ni3-blue {
+  --accent: #3457b5;
+  --card-start: #dce6fa;
+  --card-end: #c4d4ee;
+  --card-border: #a8bbe3;
+}
+
+.ni3-benefit-card.ni3-purple {
+  --accent: #7045a5;
+  --card-start: #e9dff3;
+  --card-end: #d4bfe8;
+  --card-border: #bea5db;
+}
+
+.ni3-benefit-card.ni3-coral {
+  --accent: #a05278;
+  --card-start: #f1dfe8;
+  --card-end: #e5c5d6;
+  --card-border: #d5acc3;
+}
+
+.ni3-benefit-card.ni3-teal {
+  --accent: #327684;
+  --card-start: #deedef;
+  --card-end: #c4dce0;
+  --card-border: #a4c5cc;
+}
+
+.ni3-benefit-card.ni3-lavender {
+  --accent: #6445a6;
+  --card-start: #e4def2;
+  --card-end: #cec3e8;
+  --card-border: #b3a0d8;
+}
+
+.ni3-benefit-card.ni3-gold {
+  --accent: #927049;
+  --card-start: #f1e8dc;
+  --card-end: #e6d6bd;
+  --card-border: #ceb89a;
+}
+
+/* ==========================================
+   BENEFIT ICON & NUMBER
+========================================== */
+
+.ni3-benefit-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.ni3-benefit-icon {
+  display: grid;
+  place-items: center;
+
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+
+  color: var(--accent);
+  background: rgba(255, 255, 255, 0.23);
+
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+
+  transition:
+    color 0.3s ease,
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.ni3-benefit-number {
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* ==========================================
+   BENEFIT CARD CONTENT
+========================================== */
+
+.ni3-section .ni3-benefit-card h3 {
+  color: #30273f;
+  font-size: clamp(16px, 1.4vw, 20px);
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.ni3-section .ni3-benefit-card p {
+  flex: 1;
+  margin-top: 8px;
+
+  color: #51485f;
+
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.ni3-benefit-line {
+  width: 30px;
+  height: 2px;
+  margin-top: 13px;
+  border-radius: 5px;
+  background: var(--accent);
+
+  transition: width 0.4s ease;
+}
+
+/* ==========================================
+   PART 02 — TECHNOLOGY BRANDS GRID
+========================================== */
+
+.ni3-brands-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.ni3-brands-grid.three-columns {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* ==========================================
+   TECHNOLOGY BRAND CARDS
+========================================== */
+
+.ni3-brand-card {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+
+  overflow: hidden;
+
+  border: 1px solid #b3a5d2;
+  border-radius: 17px;
+
+  background: linear-gradient(
+    145deg,
+    #eeebf5,
+    #dcd4ea
+  );
+
+  box-shadow: 0 8px 23px rgba(54, 38, 91, 0.09);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* BRAND LOGO AREA */
+
+.ni3-brand-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 110px;
+  padding: 23px;
+
+  background: linear-gradient(
+    135deg,
+    #faf9fc,
+    #ebe7f3
+  );
+
+  border-bottom: 1px solid #cfc5e2;
+}
+
+.ni3-brand-logo img {
+  display: block;
+  width: 100%;
+  max-width: 210px;
+  height: 58px;
+  object-fit: contain;
+
+  transition: transform 0.4s ease;
+}
+
+/* ==========================================
+   BRAND DESCRIPTION
+========================================== */
+
+.ni3-brand-content {
+  flex: 1;
+  padding: 20px;
+}
+
+.ni3-brand-category {
+  display: inline-flex;
+  max-width: 100%;
+
+  margin-bottom: 11px;
+  padding: 6px 10px;
+
+  color: #7045a5;
+
+  background: #dfd2ef;
+
+  border: 1px solid #c7b3df;
+  border-radius: 20px;
+
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.ni3-section .ni3-brand-content h3 {
+  color: #30263e;
+
+  font-size: clamp(19px, 1.8vw, 24px);
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.ni3-section .ni3-brand-content p {
+  margin-top: 9px;
+  color: #574d67;
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+/* ==========================================
+   BRAND CAPABILITIES
+========================================== */
+
+.ni3-section .ni3-brand-features {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  margin-top: 18px;
+  padding: 14px 0 0;
+
+  border-top: 1px solid #c7badb;
+
+  list-style: none;
+}
+
+.ni3-brand-features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+
+  color: #4c405e;
+
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.ni3-brand-features svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+  color: #7045b5;
+}
+
+/* ==========================================
+   PART 03 — BUSINESS PARTNERS
+========================================== */
+
+.ni3-partners-section {
+  padding: clamp(20px, 3vw, 35px);
+
+  border: 1px solid #c5b7db;
+  border-radius: 20px;
+
+  background:
+    radial-gradient(
+      ellipse at 0% 0%,
+      rgba(149, 174, 234, 0.2),
+      transparent 55%
+    ),
+    linear-gradient(
+      135deg,
+      #e7e8f4,
+      #e0d5ed
+    );
+}
+
+/* BUSINESS CATEGORIES */
+
+.ni3-partner-categories {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+
+  gap: 9px;
+  margin: 0 auto 20px;
+}
+
+.ni3-partner-categories > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  padding: 7px 11px;
+
+  color: #65469b;
+
+  background: rgba(255, 255, 255, 0.25);
+
+  border: 1px solid #c0b0d8;
+  border-radius: 25px;
+
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.ni3-partner-categories svg {
+  flex-shrink: 0;
+}
+
+/* ==========================================
+   INFINITE LOGO CAROUSEL
+========================================== */
+
+.ni3-partners-carousel {
+  --ni3-visible: 5;
+  --ni3-gap: 13px;
+
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+.ni3-partners-viewport {
+  width: 100%;
+  padding: 9px 0 16px;
+  overflow: hidden;
+
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 2%,
+    #000 98%,
+    transparent
+  );
+
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 2%,
+    #000 98%,
+    transparent
+  );
+}
+
+/* HORIZONTAL MOVING TRACK */
+
+.ni3-partners-track {
+  display: flex;
+  align-items: stretch;
+
+  width: 100%;
+  gap: var(--ni3-gap);
+
+  transform: translate3d(
+    calc(
+      -1 * var(--ni3-position) *
+      (
+        (100% + var(--ni3-gap))
+        / var(--ni3-visible)
+      )
+    ),
+    0,
+    0
+  );
+
+  will-change: transform;
+}
+
+.ni3-partners-track.is-animated {
+  transition:
+    transform 600ms cubic-bezier(0.45, 0, 0.25, 1);
+}
+
+/* ==========================================
+   PARTNER LOGO CARDS
+========================================== */
+
+.ni3-partner-card {
+  position: relative;
+
+  flex: 0 0 calc(
+    (
+      100% -
+      (var(--ni3-visible) - 1) * var(--ni3-gap)
+    ) / var(--ni3-visible)
+  );
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 90px;
+  min-width: 0;
+
+  padding: 15px;
+
+  border: 1px solid transparent;
+  border-radius: 12px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f7f5fb,
+      #ede8f5
+    ) padding-box,
+
+    linear-gradient(
+      120deg,
+      #aebde5,
+      #c5afe0,
+      #d8b6d0
+    ) border-box;
+
+  box-shadow: 0 5px 15px rgba(54, 38, 91, 0.07);
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.ni3-partner-card img {
+  display: block;
+
+  width: 100%;
+  max-width: 160px;
+  height: 45px;
+
+  object-fit: contain;
+  object-position: center;
+
+  user-select: none;
+
+  transition: transform 0.35s ease;
+}
+
+/* ==========================================
+   CAROUSEL CONTROLS
+========================================== */
+
+.ni3-carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.ni3-control {
+  display: grid;
+  place-items: center;
+
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  padding: 0;
+
+  color: #7045b5;
+
+  background: linear-gradient(
+    135deg,
+    #e5dff3,
+    #d4c6eb
+  );
+
+  border: 1px solid #bcabda;
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  transition:
+    color 0.3s ease,
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.ni3-control:hover {
+  color: #ffffff;
+  background: #7045b5;
+}
+
+.ni3-control:active {
+  transform: scale(0.95);
+}
+
+.ni3-control:focus-visible {
+  outline: 2px solid #7045b5;
+  outline-offset: 3px;
+}
+
+.ni3-play-control {
+  width: 29px;
+  height: 29px;
+}
+
+/* ACTIVE SLIDE INDICATORS */
+
+.ni3-indicators {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.ni3-indicators > span {
+  display: block;
+  width: 6px;
+  height: 6px;
+
+  border-radius: 10px;
+  background: #b5a3d2;
+
+  transition:
+    width 0.3s ease,
+    background 0.3s ease;
+}
+
+.ni3-indicators > span.active {
+  width: 21px;
+
+  background: linear-gradient(
+    90deg,
+    #3457b5,
+    #7045b5,
+    #ad5688
+  );
+}
+
+/* ==========================================
+   PREMIUM HOVER EFFECTS
+========================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .ni3-benefit-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+
+    box-shadow:
+      0 12px 24px rgba(54, 38, 91, 0.15);
+  }
+
+  .ni3-benefit-card:hover .ni3-benefit-icon {
+    color: #ffffff;
+    background: var(--accent);
+    transform: rotate(-5deg) scale(1.05);
+  }
+
+  .ni3-benefit-card:hover .ni3-benefit-line {
+    width: 100%;
+  }
+
+  .ni3-brand-card:hover {
+    transform: translateY(-4px);
+    border-color: #9274c5;
+
+    box-shadow:
+      0 14px 28px rgba(54, 38, 91, 0.16);
+  }
+
+  .ni3-brand-card:hover img {
+    transform: scale(1.07);
+  }
+
+  .ni3-partner-card:hover {
+    transform: translateY(-3px);
+    border-color: #a18acb;
+
+    box-shadow:
+      0 9px 20px rgba(54, 38, 91, 0.14);
+  }
+
+  .ni3-partner-card:hover img {
+    transform: scale(1.07);
+  }
+}
+
+/* ==========================================
+   PART 04 — PREMIUM CONTACT CTA
+========================================== */
+
+.ni3-contact-section {
+  position: relative;
+  isolation: isolate;
+
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.6fr)
+    minmax(0, 1fr);
+
+  align-items: center;
+  gap: 25px;
+
+  padding: clamp(25px, 3.5vw, 45px);
+
+  overflow: hidden;
+
+  border: 1px solid #9d8bc9;
+  border-radius: 21px;
+
+  background:
+    radial-gradient(
+      ellipse at 100% 100%,
+      rgba(152, 95, 174, 0.35),
+      transparent 65%
+    ),
+    linear-gradient(
+      125deg,
+      #18243d,
+      #2c305a 50%,
+      #49325e
+    );
+
+  box-shadow: 0 14px 30px rgba(45, 30, 81, 0.2);
+}
+
+/* CTA BACKGROUND DECORATION */
+
+.ni3-cta-decoration {
+  position: absolute;
+  top: -170px;
+  right: -170px;
+
+  z-index: -1;
+
+  width: 500px;
+  height: 500px;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  background: repeating-radial-gradient(
+    circle,
+    transparent 0,
+    transparent 20px,
+    rgba(202, 183, 242, 0.07) 21px,
+    transparent 22px
+  );
+}
+
+/* ==========================================
+   CTA CONTENT
+========================================== */
+
+.ni3-cta-content {
+  min-width: 0;
+}
+
+.ni3-cta-label {
+  margin-bottom: 14px;
+
+  color: #c5b4f3;
+
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1.6;
+  letter-spacing: 1.5px;
+}
+
+.ni3-section .ni3-cta-content h2 {
+  color: #f8f5ff;
+
+  font-size: clamp(27px, 3vw, 42px);
+  font-weight: 800;
+
+  line-height: 1.3;
+  letter-spacing: -0.035em;
+}
+
+.ni3-section .ni3-cta-content p {
+  max-width: 580px;
+  margin-top: 14px;
+
+  color: #d4cee4;
+
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   CTA CONTACT BUTTON
+========================================== */
+
+.ni3-cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+
+  min-height: 51px;
+  max-width: 100%;
+
+  margin-top: 23px;
+  padding: 8px 10px 8px 21px;
+
+  color: #ffffff;
+
+  background: linear-gradient(
+    120deg,
+    #4161c6,
+    #7954b5,
+    #ac658f
+  );
+
+  border: 1px solid #aa99d7;
+  border-radius: 40px;
+
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-decoration: none;
+
+  box-shadow: 0 8px 20px rgba(20, 15, 45, 0.25);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.ni3-cta-arrow {
+  display: grid;
+  place-items: center;
+
+  width: 33px;
+  height: 33px;
+  flex-shrink: 0;
+
+  background: rgba(255, 255, 255, 0.17);
+  border-radius: 50%;
+
+  transition: transform 0.3s ease;
+}
+
+.ni3-cta-button:hover {
+  color: #ffffff;
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 13px 28px rgba(20, 15, 45, 0.35);
+}
+
+.ni3-cta-button:hover .ni3-cta-arrow {
+  transform: rotate(10deg);
+}
+
+.ni3-cta-button:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 4px;
+}
+
+/* ==========================================
+   CTA TECHNOLOGY VISUAL
+========================================== */
+
+.ni3-cta-visual {
+  position: relative;
+
+  width: min(100%, 260px);
+  aspect-ratio: 1;
+
+  margin: 0 auto;
+}
+
+/* ORBITAL RINGS */
+
+.ni3-cta-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  border: 1px solid rgba(188, 178, 239, 0.26);
+  border-radius: 50%;
+}
+
+.ni3-cta-ring.ring-one {
+  width: 98%;
+  height: 98%;
+}
+
+.ni3-cta-ring.ring-two {
+  width: 74%;
+  height: 74%;
+
+  border-style: dashed;
+}
+
+.ni3-cta-ring.ring-three {
+  width: 50%;
+  height: 50%;
+}
+
+/* CENTER TECHNOLOGY CORE */
+
+.ni3-cta-core {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  display: grid;
+  place-items: center;
+
+  width: 40%;
+  aspect-ratio: 1;
+
+  transform: translate(-50%, -50%);
+
+  color: #d7d3ff;
+
+  background: linear-gradient(
+    135deg,
+    #405d9c,
+    #7751a1
+  );
+
+  border: 1.5px solid #b8a6eb;
+  border-radius: 24px;
+
+  box-shadow:
+    0 0 30px rgba(146, 118, 223, 0.3),
+    0 10px 22px rgba(16, 13, 40, 0.3);
+}
+
+/* FLOATING ORBIT ICONS */
+
+.ni3-orbit-icon {
+  position: absolute;
+
+  display: grid;
+  place-items: center;
+
+  width: 19%;
+  aspect-ratio: 1;
+
+  color: #c9d7ff;
+
+  background: linear-gradient(
+    135deg,
+    #405478,
+    #594371
+  );
+
+  border: 1px solid #9c90c6;
+  border-radius: 12px;
+
+  box-shadow: 0 6px 16px rgba(16, 13, 40, 0.2);
+
+  animation: ni3Float 5s ease-in-out infinite;
+}
+
+.ni3-orbit-icon.orbit-top {
+  top: 0;
+  left: 40.5%;
+}
+
+.ni3-orbit-icon.orbit-right {
+  right: 0;
+  top: 40.5%;
+
+  animation-delay: 0.7s;
+}
+
+.ni3-orbit-icon.orbit-bottom {
+  bottom: 0;
+  left: 40.5%;
+
+  animation-delay: 1.4s;
+}
+
+.ni3-orbit-icon.orbit-left {
+  top: 40.5%;
+  left: 0;
+
+  animation-delay: 2.1s;
+}
+
+/* ==========================================
+   FLOATING ANIMATION
+========================================== */
+
+@keyframes ni3Float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+/* ==========================================
+   LARGE DESKTOP — FULL HD / 2K / 4K
+========================================== */
+
+@media (min-width: 1920px) {
+  .ni3-container {
+    max-width: 1400px;
+  }
+
+  .ni3-benefits-grid {
+    gap: 18px;
+  }
+
+  .ni3-benefit-card {
+    padding: 22px;
+  }
+
+  .ni3-section .ni3-benefit-card p {
+    font-size: 14px;
+  }
+
+  .ni3-partners-carousel {
+    --ni3-visible: 6;
+    --ni3-gap: 16px;
+  }
+
+  .ni3-partner-card {
+    height: 100px;
+  }
+
+  .ni3-cta-visual {
+    width: min(100%, 290px);
+  }
+}
+
+/* ==========================================
+   COMPACT LAPTOP
+========================================== */
+
+@media (min-width: 1024px)
+and (max-width: 1279px) {
+
+  .ni3-container {
+    width: 92%;
+    max-width: 1050px;
+  }
+
+  .ni3-benefits-grid {
+    gap: 12px;
+  }
+
+  .ni3-benefit-card {
+    padding: 16px;
+  }
+
+  .ni3-partners-carousel {
+    --ni3-visible: 4;
+    --ni3-gap: 12px;
+  }
+}
+
+/* ==========================================
+   TABLET — 768px TO 1023px
+========================================== */
+
+@media (max-width: 1023px) {
+
+  .ni3-container {
+    width: 90%;
+    max-width: 850px;
+  }
+
+  .ni3-benefits-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 13px;
+  }
+
+  .ni3-brands-grid.three-columns {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .ni3-brands-grid.three-columns
+  .ni3-brand-card:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .ni3-partners-carousel {
+    --ni3-visible: 3;
+    --ni3-gap: 11px;
+  }
+
+  .ni3-partner-card {
+    height: 85px;
+  }
+
+  .ni3-contact-section {
+    gap: 18px;
+    padding: 27px;
+  }
+
+  .ni3-cta-visual {
+    width: min(100%, 220px);
+  }
+}
+
+/* ==========================================
+   MOBILE — BELOW 768px
+========================================== */
+
+@media (max-width: 767px) {
+
+  .ni3-section {
+    padding: 30px 0;
+  }
+
+  .ni3-container {
+    width: 92%;
+    max-width: 550px;
+  }
+
+  .ni3-header {
+    margin-bottom: 21px;
+  }
+
+  .ni3-eyebrow {
+    gap: 7px;
+    margin-bottom: 10px;
+    font-size: 9px;
+    letter-spacing: 0.7px;
+  }
+
+  .ni3-eyebrow > span {
+    width: 18px;
+  }
+
+  .ni3-section .ni3-header h2 {
+    font-size: clamp(25px, 6.5vw, 34px);
+  }
+
+  .ni3-section .ni3-header p {
+    font-size: 13px;
+    line-height: 1.75;
+  }
+
+  /* BUSINESS BENEFITS */
+
+  .ni3-benefits-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: auto;
+    gap: 10px;
+  }
+
+  .ni3-benefit-card {
+    padding: 15px;
+    border-radius: 13px;
+  }
+
+  .ni3-benefit-top {
+    margin-bottom: 9px;
+  }
+
+  .ni3-benefit-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .ni3-benefit-icon svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .ni3-section .ni3-benefit-card h3 {
+    font-size: 17px;
+  }
+
+  .ni3-benefit-line {
+    margin-top: 10px;
+  }
+
+  /* TECHNOLOGY BRANDS */
+
+  .ni3-brands-grid,
+  .ni3-brands-grid.three-columns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 13px;
+  }
+
+  .ni3-brand-logo {
+    height: 90px;
+    padding: 18px;
+  }
+
+  .ni3-brand-logo img {
+    max-width: 175px;
+    height: 45px;
+  }
+
+  .ni3-brand-content {
+    padding: 17px;
+  }
+
+  .ni3-section .ni3-brand-content h3 {
+    font-size: 20px;
+  }
+
+  /* BUSINESS PARTNERS */
+
+  .ni3-partners-section {
+    padding: 16px 12px;
+    border-radius: 15px;
+  }
+
+  .ni3-partner-categories {
+    gap: 6px;
+    margin-bottom: 15px;
+  }
+
+  .ni3-partner-categories > span {
+    gap: 5px;
+    padding: 6px 8px;
+    font-size: 9px;
+  }
+
+  .ni3-partner-categories svg {
+    width: 13px;
+    height: 13px;
+  }
+
+  .ni3-partners-carousel {
+    --ni3-visible: 2;
+    --ni3-gap: 9px;
+  }
+
+  .ni3-partner-card {
+    height: 72px;
+    padding: 10px;
+  }
+
+  .ni3-partner-card img {
+    height: 36px;
+    max-width: 135px;
+  }
+
+  .ni3-carousel-controls {
+    gap: 8px;
+  }
+
+  .ni3-control {
+    width: 30px;
+    height: 30px;
+  }
+
+  .ni3-play-control {
+    width: 27px;
+    height: 27px;
+  }
+
+  /* CONTACT CTA */
+
+  .ni3-contact-section {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 23px;
+    padding: 23px 19px;
+    border-radius: 16px;
+  }
+
+  .ni3-cta-content {
+    text-align: center;
+  }
+
+  .ni3-section .ni3-cta-content h2 {
+    font-size: clamp(24px, 6vw, 32px);
+  }
+
+  .ni3-section .ni3-cta-content p {
+    font-size: 13px;
+  }
+
+  .ni3-cta-button {
+    margin-top: 18px;
+    font-size: 12px;
+  }
+
+  .ni3-cta-visual {
+    width: min(100%, 180px);
+  }
+
+  .ni3-cta-core {
+    border-radius: 17px;
+  }
+
+  .ni3-cta-core svg {
+    width: 38px;
+    height: 38px;
+  }
+
+  .ni3-orbit-icon {
+    border-radius: 9px;
+  }
+
+  .ni3-orbit-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE — 320px TO 375px
+========================================== */
+
+@media (max-width: 375px) {
+
+  .ni3-container {
+    width: 94%;
+  }
+
+  .ni3-section .ni3-header h2 {
+    font-size: 24px;
+  }
+
+  .ni3-benefit-card {
+    padding: 13px;
+  }
+
+  .ni3-partners-section {
+    padding: 15px 9px;
+  }
+
+  .ni3-partners-carousel {
+    --ni3-gap: 7px;
+  }
+
+  .ni3-partner-card {
+    height: 65px;
+    padding: 8px;
+  }
+
+  .ni3-partner-card img {
+    height: 32px;
+  }
+
+  .ni3-indicators {
+    gap: 4px;
+  }
+
+  .ni3-contact-section {
+    padding: 20px 16px;
+  }
+}
+
+/* ==========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .ni3-section *,
+  .ni3-section *::before,
+  .ni3-section *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .ni3-benefit-card:hover,
+  .ni3-benefit-card:hover .ni3-benefit-icon,
+  .ni3-brand-card:hover,
+  .ni3-brand-card:hover img,
+  .ni3-partner-card:hover,
+  .ni3-partner-card:hover img,
+  .ni3-cta-button:hover,
+  .ni3-cta-button:hover .ni3-cta-arrow {
+    transform: none;
+  }
+}

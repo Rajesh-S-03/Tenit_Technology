@@ -1,0 +1,1126 @@
+/* ==========================================
+   TENIT TECHNOLOGY
+   NETWORK & INFRASTRUCTURE SHOWCASE
+========================================== */
+
+.ni2-section {
+  position: relative;
+  isolation: isolate;
+
+  width: 100%;
+  padding: clamp(40px, 5vw, 75px) 0;
+
+  overflow: hidden;
+
+  font-family: "Plus Jakarta Sans", sans-serif;
+
+  background:
+    radial-gradient(
+      ellipse at 0% 0%,
+      rgba(133, 154, 220, 0.2),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 100% 100%,
+      rgba(193, 143, 203, 0.2),
+      transparent 50%
+    ),
+    linear-gradient(
+      130deg,
+      #dce2ef,
+      #e8e2ef 50%,
+      #ddd3e9
+    );
+}
+
+/* ==========================================
+   SCOPED RESET
+========================================== */
+
+.ni2-section,
+.ni2-section *,
+.ni2-section *::before,
+.ni2-section *::after {
+  box-sizing: border-box;
+}
+
+.ni2-section h2,
+.ni2-section h3,
+.ni2-section h4,
+.ni2-section p,
+.ni2-section ul {
+  margin: 0;
+}
+
+/* MAIN CONTAINER */
+
+.ni2-container {
+  position: relative;
+
+  width: 90%;
+  max-width: 1200px;
+  min-width: 0;
+
+  margin: 0 auto;
+}
+
+/* ==========================================
+   BACKGROUND DECORATION
+========================================== */
+
+.ni2-decoration {
+  position: absolute;
+
+  top: -380px;
+  right: -300px;
+
+  z-index: -1;
+
+  width: 750px;
+  height: 750px;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  background: repeating-radial-gradient(
+    circle,
+    transparent 0,
+    transparent 26px,
+    rgba(112, 69, 181, 0.07) 27px,
+    transparent 28px
+  );
+}
+
+/* ==========================================
+   SECTION HEADER
+========================================== */
+
+.ni2-header {
+  max-width: 900px;
+
+  margin: 0 auto 35px;
+
+  text-align: center;
+}
+
+.ni2-eyebrow {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  margin-bottom: 15px;
+
+  color: #6843a5;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  letter-spacing: 1.4px;
+  line-height: 1.6;
+}
+
+.ni2-eyebrow > span {
+  width: 28px;
+  height: 2px;
+
+  flex-shrink: 0;
+
+  border-radius: 5px;
+
+  background: linear-gradient(
+    90deg,
+    #3457b5,
+    #7045b5,
+    #b26391
+  );
+}
+
+/* MAIN HEADING */
+
+.ni2-section .ni2-header h2 {
+  color: #252238;
+
+  font-size: clamp(30px, 3.5vw, 48px);
+  font-weight: 800;
+
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+}
+
+.ni2-header h2 > span {
+  display: block;
+
+  margin-top: 4px;
+
+  color: #7045b5;
+
+  background: linear-gradient(
+    100deg,
+    #3457b5,
+    #7045b5 55%,
+    #ad5688
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.ni2-section .ni2-header p {
+  max-width: 750px;
+
+  margin: 15px auto 0;
+
+  color: #5b536a;
+
+  font-size: clamp(13px, 1.15vw, 16px);
+
+  line-height: 1.8;
+}
+
+/* ==========================================
+   MAIN SHOWCASE GRID
+========================================== */
+
+.ni2-showcase {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 0.85fr)
+    minmax(0, 1.65fr);
+
+  align-items: start;
+
+  gap: 22px;
+}
+
+/* ==========================================
+   LEFT SIDE NAVIGATION PANEL
+========================================== */
+
+.ni2-navigation {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+
+  padding: 18px;
+
+  border: 1px solid #c0b4d8;
+  border-radius: 18px;
+
+  background: linear-gradient(
+    145deg,
+    #ece8f3,
+    #d8cfe6
+  );
+
+  box-shadow:
+    0 10px 25px rgba(54, 36, 95, 0.08);
+}
+
+/* NAVIGATION HEADING */
+
+.ni2-navigation-heading {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  flex-wrap: wrap;
+
+  gap: 8px;
+
+  margin-bottom: 17px;
+  padding: 3px 2px 13px;
+
+  border-bottom: 1px solid #c8bddb;
+}
+
+.ni2-navigation-heading > span {
+  color: #493866;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 1px;
+}
+
+.ni2-navigation-heading small {
+  color: #75648d;
+
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* ==========================================
+   NAVIGATION ITEMS
+========================================== */
+
+.ni2-navigation-list {
+  display: flex;
+  flex-direction: column;
+
+  gap: 10px;
+}
+
+.ni2-nav-item {
+  --nav-accent: #3457b5;
+  --nav-bg: #e0e7f5;
+  --nav-border: #b1c1e4;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 77px;
+
+  padding: 11px;
+
+  color: #322a42;
+
+  background: var(--nav-bg);
+
+  border: 1px solid var(--nav-border);
+  border-radius: 12px;
+
+  font-family: inherit;
+  text-align: left;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* ==========================================
+   INDIVIDUAL CATEGORY COLOURS
+========================================== */
+
+.ni2-nav-item.ni2-blue {
+  --nav-accent: #3457b5;
+  --nav-bg: #dce6f7;
+  --nav-border: #a9bce1;
+}
+
+.ni2-nav-item.ni2-purple {
+  --nav-accent: #7045a5;
+  --nav-bg: #e5d9f0;
+  --nav-border: #c5adda;
+}
+
+.ni2-nav-item.ni2-teal {
+  --nav-accent: #327684;
+  --nav-bg: #d5e5e9;
+  --nav-border: #aacbd0;
+}
+
+.ni2-nav-item.ni2-coral {
+  --nav-accent: #a05278;
+  --nav-bg: #eddce6;
+  --nav-border: #d4b1c5;
+}
+
+.ni2-nav-item.ni2-lavender {
+  --nav-accent: #6445a6;
+  --nav-bg: #e0d8ef;
+  --nav-border: #bba9da;
+}
+
+/* ==========================================
+   NAVIGATION ICON
+========================================== */
+
+.ni2-nav-icon {
+  display: grid;
+
+  place-items: center;
+
+  width: 43px;
+  height: 43px;
+
+  flex-shrink: 0;
+
+  color: var(--nav-accent);
+
+  background: rgba(255, 255, 255, 0.25);
+
+  border: 1px solid var(--nav-border);
+  border-radius: 10px;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+/* NAVIGATION TEXT */
+
+.ni2-nav-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.ni2-nav-text small {
+  display: block;
+
+  margin-bottom: 4px;
+
+  color: var(--nav-accent);
+
+  font-size: 8px;
+  font-weight: 700;
+
+  letter-spacing: 0.7px;
+}
+
+.ni2-nav-text strong {
+  display: block;
+
+  color: inherit;
+
+  font-size: clamp(12px, 1.05vw, 15px);
+  font-weight: 700;
+
+  line-height: 1.5;
+
+  overflow-wrap: break-word;
+}
+
+.ni2-nav-arrow {
+  flex-shrink: 0;
+
+  color: var(--nav-accent);
+
+  transition: transform 0.3s ease;
+}
+
+/* ==========================================
+   ACTIVE NAVIGATION ITEM
+========================================== */
+
+.ni2-nav-item.active {
+  color: #ffffff;
+
+  background: linear-gradient(
+    125deg,
+    #2f416f,
+    #55407e
+  );
+
+  border-color: #9b87ce;
+
+  box-shadow:
+    0 8px 18px rgba(58, 40, 105, 0.18);
+}
+
+.ni2-nav-item.active .ni2-nav-icon {
+  color: #e0d8ff;
+
+  background: rgba(198, 183, 255, 0.15);
+
+  border-color: rgba(205, 193, 255, 0.3);
+}
+
+.ni2-nav-item.active .ni2-nav-text small {
+  color: #c5b7eb;
+}
+
+.ni2-nav-item.active .ni2-nav-arrow {
+  color: #e3d7ff;
+
+  transform: translateX(2px);
+}
+
+/* ==========================================
+   NAVIGATION HOVER
+========================================== */
+
+@media (hover: hover) and (pointer: fine) {
+  .ni2-nav-item:hover {
+    border-color: var(--nav-accent);
+
+    transform: translateY(-2px);
+
+    box-shadow:
+      0 6px 15px rgba(54, 36, 95, 0.12);
+  }
+
+  .ni2-nav-item:hover .ni2-nav-arrow {
+    transform: translateX(3px);
+  }
+
+  .ni2-nav-item:not(.active):hover .ni2-nav-icon {
+    color: #ffffff;
+
+    background: var(--nav-accent);
+  }
+}
+
+.ni2-nav-item:focus-visible {
+  outline: 3px solid #7045b5;
+  outline-offset: 3px;
+}
+
+/* ==========================================
+   NAVIGATION FOOTER
+========================================== */
+
+.ni2-nav-footer {
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  margin-top: 17px;
+  padding-top: 14px;
+
+  color: #70569b;
+
+  border-top: 1px solid #c8bddb;
+}
+
+.ni2-nav-footer svg {
+  flex-shrink: 0;
+}
+
+.ni2-section .ni2-nav-footer p {
+  color: #685a7e;
+
+  font-size: 11px;
+  font-weight: 600;
+
+  line-height: 1.6;
+}
+
+/* ==========================================
+   RIGHT SIDE DETAIL CARD
+========================================== */
+
+.ni2-detail-card {
+  --detail-accent: #b1c5ff;
+
+  min-width: 0;
+
+  overflow: hidden;
+
+  border: 1.5px solid #9e91c7;
+  border-radius: 20px;
+
+  background: linear-gradient(
+    145deg,
+    #1c2946,
+    #292c52 45%,
+    #453359
+  );
+
+  box-shadow:
+    0 15px 35px rgba(42, 28, 81, 0.2);
+}
+
+.ni2-detail-purple {
+  --detail-accent: #d3b7ff;
+}
+
+.ni2-detail-teal {
+  --detail-accent: #a5e1e7;
+}
+
+.ni2-detail-coral {
+  --detail-accent: #efbbd4;
+}
+
+.ni2-detail-lavender {
+  --detail-accent: #c9bbff;
+}
+
+/* CONTENT CHANGE ANIMATION */
+
+.ni2-detail-inner {
+  animation: ni2ContentReveal 0.45s ease both;
+}
+
+/* ==========================================
+   SERVICE IMAGE
+========================================== */
+
+.ni2-image-wrapper {
+  position: relative;
+
+  width: 100%;
+
+  aspect-ratio: 2.3;
+
+  overflow: hidden;
+
+  background: #293854;
+}
+
+.ni2-service-image {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.65s ease;
+}
+
+.ni2-image-wrapper:hover .ni2-service-image {
+  transform: scale(1.045);
+}
+
+/* IMAGE OVERLAY */
+
+.ni2-image-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background: linear-gradient(
+    0deg,
+    rgba(18, 25, 48, 0.85),
+    transparent 65%
+  );
+
+  pointer-events: none;
+}
+
+/* FLOATING IMAGE CATEGORY LABEL */
+
+.ni2-image-label {
+  position: absolute;
+
+  left: 20px;
+  bottom: 18px;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  max-width: calc(100% - 85px);
+
+  padding: 9px 13px;
+
+  color: #e5e1ff;
+
+  background: rgba(39, 42, 77, 0.82);
+
+  border: 1px solid rgba(205, 193, 255, 0.4);
+  border-radius: 8px;
+
+  backdrop-filter: blur(10px);
+
+  font-size: 10px;
+  font-weight: 700;
+
+  letter-spacing: 0.8px;
+  line-height: 1.5;
+}
+
+.ni2-image-label svg {
+  flex-shrink: 0;
+}
+
+.ni2-image-number {
+  position: absolute;
+
+  right: 20px;
+  bottom: 14px;
+
+  color: rgba(255, 255, 255, 0.7);
+
+  font-size: 35px;
+  font-weight: 800;
+}
+
+/* ==========================================
+   DETAILED CONTENT
+========================================== */
+
+.ni2-detail-content {
+  padding: clamp(20px, 2.4vw, 30px);
+}
+
+.ni2-detail-heading {
+  display: flex;
+
+  align-items: center;
+
+  gap: 13px;
+
+  margin-bottom: 15px;
+}
+
+.ni2-detail-icon {
+  display: grid;
+
+  place-items: center;
+
+  width: 48px;
+  height: 48px;
+
+  flex-shrink: 0;
+
+  color: var(--detail-accent);
+
+  background: rgba(190, 179, 241, 0.12);
+
+  border: 1px solid rgba(190, 179, 241, 0.3);
+  border-radius: 11px;
+}
+
+.ni2-section .ni2-detail-heading h3 {
+  color: #f7f5ff;
+
+  font-size: clamp(22px, 2.2vw, 31px);
+  font-weight: 800;
+
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+}
+
+.ni2-section .ni2-detail-content > p {
+  color: #d4d1e6;
+
+  font-size: clamp(13px, 1vw, 15px);
+
+  line-height: 1.85;
+}
+
+/* ==========================================
+   KEY CAPABILITIES
+========================================== */
+
+.ni2-features {
+  margin-top: 23px;
+  padding-top: 18px;
+
+  border-top: 1px solid rgba(192, 179, 234, 0.2);
+}
+
+.ni2-section .ni2-features h4 {
+  margin-bottom: 14px;
+
+  color: var(--detail-accent);
+
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.ni2-features ul {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 12px 18px;
+
+  padding: 0;
+
+  list-style: none;
+}
+
+.ni2-features li {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 8px;
+
+  color: #e1ddef;
+
+  font-size: 12px;
+  font-weight: 500;
+
+  line-height: 1.65;
+}
+
+.ni2-features li svg {
+  flex-shrink: 0;
+
+  margin-top: 1px;
+
+  color: var(--detail-accent);
+}
+
+/* ==========================================
+   CONTENT REVEAL ANIMATION
+========================================== */
+
+@keyframes ni2ContentReveal {
+  from {
+    opacity: 0;
+    transform: translateY(7px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================
+   LARGE DESKTOP — FULL HD / 2K / 4K
+========================================== */
+
+@media (min-width: 1920px) {
+  .ni2-container {
+    max-width: 1450px;
+  }
+
+  .ni2-showcase {
+    gap: 28px;
+  }
+
+  .ni2-navigation {
+    padding: 23px;
+  }
+
+  .ni2-nav-item {
+    min-height: 88px;
+    padding: 14px;
+  }
+
+  .ni2-detail-content {
+    padding: 35px;
+  }
+
+  .ni2-features li {
+    font-size: 14px;
+  }
+
+  .ni2-section .ni2-detail-content > p {
+    font-size: 16px;
+  }
+}
+
+/* ==========================================
+   COMPACT LAPTOP
+========================================== */
+
+@media (min-width: 1024px)
+and (max-width: 1279px) {
+  .ni2-container {
+    width: 92%;
+  }
+
+  .ni2-showcase {
+    gap: 16px;
+  }
+
+  .ni2-navigation {
+    padding: 14px;
+  }
+
+  .ni2-nav-item {
+    gap: 9px;
+
+    padding: 9px;
+
+    min-height: 70px;
+  }
+
+  .ni2-nav-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .ni2-nav-icon svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .ni2-detail-content {
+    padding: 22px;
+  }
+}
+
+/* ==========================================
+   TABLET — 768px TO 1023px
+========================================== */
+
+@media (max-width: 1023px) {
+  .ni2-container {
+    width: 90%;
+    max-width: 850px;
+  }
+
+  .ni2-showcase {
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 18px;
+  }
+
+  .ni2-navigation {
+    padding: 16px;
+  }
+
+  .ni2-navigation-list {
+    display: grid;
+
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 10px;
+  }
+
+  .ni2-nav-item {
+    min-height: 70px;
+  }
+
+  .ni2-nav-text strong {
+    font-size: 13px;
+  }
+
+  .ni2-image-wrapper {
+    aspect-ratio: 2.3;
+  }
+
+  .ni2-detail-content {
+    padding: 25px;
+  }
+}
+
+/* ==========================================
+   MOBILE — BELOW 768px
+========================================== */
+
+@media (max-width: 767px) {
+  .ni2-section {
+    padding: 35px 0;
+  }
+
+  .ni2-container {
+    width: 92%;
+    max-width: 550px;
+  }
+
+  .ni2-header {
+    margin-bottom: 23px;
+  }
+
+  .ni2-eyebrow {
+    gap: 7px;
+
+    margin-bottom: 12px;
+
+    font-size: 9px;
+    letter-spacing: 0.6px;
+  }
+
+  .ni2-eyebrow > span {
+    width: 17px;
+  }
+
+  .ni2-section .ni2-header h2 {
+    font-size: clamp(25px, 6.6vw, 36px);
+  }
+
+  .ni2-section .ni2-header p {
+    margin-top: 12px;
+
+    font-size: 13px;
+  }
+
+  /* COMPACT MOBILE NAVIGATION */
+
+  .ni2-navigation {
+    padding: 12px;
+
+    border-radius: 14px;
+  }
+
+  .ni2-navigation-heading {
+    margin-bottom: 12px;
+  }
+
+  .ni2-navigation-list {
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 7px;
+  }
+
+  .ni2-nav-item {
+    min-height: 56px;
+
+    gap: 10px;
+
+    padding: 9px;
+
+    border-radius: 9px;
+  }
+
+  .ni2-nav-icon {
+    width: 35px;
+    height: 35px;
+
+    border-radius: 8px;
+  }
+
+  .ni2-nav-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .ni2-nav-text small {
+    font-size: 8px;
+  }
+
+  .ni2-nav-text strong {
+    font-size: 12px;
+  }
+
+  .ni2-nav-arrow {
+    width: 16px;
+  }
+
+  .ni2-nav-footer {
+    margin-top: 12px;
+    padding-top: 10px;
+  }
+
+  /* MOBILE DETAIL CARD */
+
+  .ni2-detail-card {
+    border-radius: 15px;
+  }
+
+  .ni2-image-wrapper {
+    aspect-ratio: 1.65;
+  }
+
+  .ni2-image-label {
+    left: 12px;
+    bottom: 12px;
+
+    padding: 7px 9px;
+
+    font-size: 8px;
+    letter-spacing: 0.3px;
+  }
+
+  .ni2-image-label svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  .ni2-image-number {
+    right: 13px;
+    bottom: 10px;
+
+    font-size: 27px;
+  }
+
+  .ni2-detail-content {
+    padding: 18px;
+  }
+
+  .ni2-detail-heading {
+    gap: 10px;
+
+    margin-bottom: 12px;
+  }
+
+  .ni2-detail-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .ni2-detail-icon svg {
+    width: 23px;
+    height: 23px;
+  }
+
+  .ni2-section .ni2-detail-heading h3 {
+    font-size: 22px;
+  }
+
+  .ni2-section .ni2-detail-content > p {
+    font-size: 13px;
+
+    line-height: 1.8;
+  }
+
+  /* MOBILE FEATURE LIST */
+
+  .ni2-features {
+    margin-top: 18px;
+    padding-top: 14px;
+  }
+
+  .ni2-features ul {
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 10px;
+  }
+
+  .ni2-features li {
+    font-size: 12px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE — 320px TO 375px
+========================================== */
+
+@media (max-width: 375px) {
+  .ni2-container {
+    width: 94%;
+  }
+
+  .ni2-section .ni2-header h2 {
+    font-size: 24px;
+  }
+
+  .ni2-navigation {
+    padding: 10px;
+  }
+
+  .ni2-detail-content {
+    padding: 15px;
+  }
+
+  .ni2-section .ni2-detail-heading h3 {
+    font-size: 19px;
+  }
+
+  .ni2-image-label {
+    font-size: 7px;
+  }
+}
+
+/* ==========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .ni2-section *,
+  .ni2-section *::before,
+  .ni2-section *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .ni2-nav-item:hover,
+  .ni2-nav-item:hover .ni2-nav-arrow,
+  .ni2-image-wrapper:hover .ni2-service-image {
+    transform: none;
+  }
+}

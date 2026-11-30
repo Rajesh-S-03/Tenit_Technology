@@ -1,0 +1,1154 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
+/* ==========================================
+   TENIT TECHNOLOGY — PREMIUM FOOTER
+
+   Charcoal + Indigo + Purple + Muted Rose
+========================================== */
+
+.tenit-footer {
+  --footer-bg: #171722;
+  --footer-heading: #f5f2fa;
+  --footer-text: #b3b1c3;
+  --footer-muted: #a19bb0;
+
+  --footer-blue: #89aaff;
+  --footer-purple: #c5b6ea;
+  --footer-coral: #e8a9bf;
+
+  --footer-border: rgba(197, 182, 234, 0.15);
+
+  --footer-gradient: linear-gradient(
+    120deg,
+    #89aaff,
+    #c5b6ea 50%,
+    #e8a9bf
+  );
+
+  position: relative;
+
+  width: 100%;
+
+  color: var(--footer-text);
+
+  font-family: "Plus Jakarta Sans", sans-serif;
+
+  background: var(--footer-bg);
+}
+
+/* ==========================================
+   SCOPED RESET
+========================================== */
+
+.tenit-footer,
+.tenit-footer *,
+.tenit-footer *::before,
+.tenit-footer *::after {
+  box-sizing: border-box;
+}
+
+.tenit-footer h2,
+.tenit-footer h3,
+.tenit-footer h4,
+.tenit-footer p,
+.tenit-footer ul {
+  margin: 0;
+}
+
+.tenit-footer a {
+  text-decoration: none;
+}
+
+.tenit-footer button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.tenit-footer a:focus-visible,
+.tenit-footer button:focus-visible {
+  outline: 2px solid #c5b6ea;
+  outline-offset: 5px;
+}
+
+/* ==========================================
+   SHARED CONTAINER
+========================================== */
+
+.tenit-footer .tenit-footer-container {
+  width: 100%;
+  max-width: 1500px;
+
+  min-width: 0;
+
+  margin: 0 auto;
+  padding-inline: 5%;
+}
+
+/* ==========================================
+   SECTION 01 — PREMIUM CTA
+========================================== */
+
+.tenit-footer .tenit-footer-cta-section {
+  position: relative;
+
+  padding: 38px 0 0;
+
+  background: #171722;
+}
+
+.tenit-footer .tenit-footer-cta {
+  position: relative;
+  isolation: isolate;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 32px;
+
+  width: 100%;
+
+  padding: clamp(32px, 4vw, 65px);
+
+  overflow: hidden;
+
+  border: 1px solid transparent;
+  border-radius: 22px;
+
+  background:
+    linear-gradient(
+      115deg,
+      #202c60 0%,
+      #45316b 52%,
+      #75465f 100%
+    ) padding-box,
+    linear-gradient(
+      120deg,
+      #6388d9,
+      #8c69c7,
+      #bf809a
+    ) border-box;
+
+  box-shadow:
+    0 18px 45px rgba(0, 0, 0, 0.16);
+}
+
+/* DECORATIVE CURVES */
+
+.tenit-footer .tenit-footer-cta-decoration {
+  position: absolute;
+
+  right: -180px;
+  bottom: -390px;
+
+  width: 780px;
+  height: 780px;
+
+  z-index: -1;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  background: repeating-radial-gradient(
+    circle,
+    transparent 0,
+    transparent 38px,
+    rgba(255, 255, 255, 0.08) 39px,
+    transparent 40px
+  );
+}
+
+.tenit-footer .tenit-footer-cta-content {
+  width: 100%;
+  max-width: 850px;
+
+  min-width: 0;
+}
+
+/* CTA EYEBROW */
+
+.tenit-footer .tenit-footer-eyebrow {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 16px;
+
+  color: #ded0f2;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  line-height: 1.5;
+  letter-spacing: 1.8px;
+}
+
+.tenit-footer .tenit-footer-eyebrow > span {
+  width: 27px;
+  height: 2px;
+
+  flex-shrink: 0;
+
+  border-radius: 5px;
+
+  background: var(--footer-gradient);
+}
+
+/* CTA HEADING */
+
+.tenit-footer .tenit-footer-cta-content h2 {
+  color: #ffffff;
+
+  font-size: clamp(28px, 3vw, 46px);
+  font-weight: 700;
+
+  line-height: 1.22;
+
+  letter-spacing: -0.035em;
+
+  overflow-wrap: break-word;
+}
+
+.tenit-footer .tenit-footer-cta-content h2 > span {
+  display: block;
+
+  margin-top: 5px;
+
+  color: #dfc8f1;
+}
+
+.tenit-footer .tenit-footer-cta-content p {
+  max-width: 650px;
+
+  margin-top: 16px;
+
+  color: #e2dbea;
+
+  font-size: clamp(14px, 1.1vw, 16px);
+
+  line-height: 1.8;
+}
+
+/* ==========================================
+   CTA BUTTON
+========================================== */
+
+.tenit-footer .tenit-footer-cta-button {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 24px;
+
+  flex-shrink: 0;
+
+  min-height: 55px;
+  max-width: 100%;
+
+  padding: 15px 27px;
+
+  color: #302442;
+
+  background: linear-gradient(
+    120deg,
+    #d5e0fc,
+    #dfcfee,
+    #edceda
+  );
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 10px;
+
+  font-size: 15px;
+  font-weight: 800;
+
+  line-height: 1.5;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+.tenit-footer .tenit-footer-cta-button:hover {
+  transform: translateY(-3px);
+
+  background: linear-gradient(
+    120deg,
+    #b9ceff,
+    #d8bff0,
+    #efb6cc
+  );
+
+  box-shadow:
+    0 10px 25px rgba(18, 15, 35, 0.22);
+}
+
+.tenit-footer .tenit-footer-cta-button svg {
+  flex-shrink: 0;
+
+  transition: transform 0.3s ease;
+}
+
+.tenit-footer .tenit-footer-cta-button:hover svg {
+  transform: translate(3px, -3px);
+}
+
+/* ==========================================
+   SECTION 02 — MAIN FOOTER
+========================================== */
+
+.tenit-footer .tenit-footer-main {
+  padding-top: clamp(48px, 5vw, 75px);
+
+  background:
+    radial-gradient(
+      ellipse at 0% 100%,
+      rgba(49, 65, 115, 0.14),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 100% 20%,
+      rgba(112, 69, 132, 0.12),
+      transparent 45%
+    ),
+    linear-gradient(
+      125deg,
+      #171722,
+      #1b1928 55%,
+      #211c2c
+    );
+}
+
+/* ==========================================
+   FOUR COLUMN GRID
+========================================== */
+
+.tenit-footer .tenit-footer-grid {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.15fr)
+    minmax(0, 0.75fr)
+    minmax(0, 1fr)
+    minmax(0, 1.2fr);
+
+  align-items: start;
+
+  gap: clamp(24px, 3vw, 48px);
+
+  padding-bottom: 50px;
+}
+
+/* ==========================================
+   COMPANY LOGO
+========================================== */
+
+.tenit-footer .tenit-footer-brand {
+  width: 100%;
+  min-width: 0;
+}
+
+.tenit-footer .tenit-footer-logo {
+  display: inline-flex;
+
+  align-items: center;
+
+  max-width: 100%;
+
+  margin-bottom: 20px;
+}
+
+.tenit-footer .tenit-footer-logo img {
+  display: block;
+
+  width: clamp(165px, 16vw, 225px);
+
+  max-width: 100%;
+  height: auto;
+
+  object-fit: contain;
+
+  transition: transform 0.3s ease;
+}
+
+.tenit-footer .tenit-footer-logo:hover img {
+  transform: scale(1.025);
+}
+
+/* COMPANY DESCRIPTION */
+
+.tenit-footer .tenit-footer-description {
+  max-width: 360px;
+
+  color: var(--footer-text);
+
+  font-size: 14px;
+  font-weight: 400;
+
+  line-height: 1.9;
+
+  overflow-wrap: break-word;
+}
+
+/* COMPANY TAGLINE */
+
+.tenit-footer .tenit-footer-tagline {
+  margin-top: 18px;
+
+  color: var(--footer-purple);
+
+  font-size: 13px;
+  font-weight: 600;
+
+  line-height: 1.7;
+}
+
+/* ==========================================
+   COLOURFUL CONTACT ICON BUTTONS
+========================================== */
+
+.tenit-footer .tenit-footer-socials {
+  display: flex;
+  flex-wrap: wrap;
+
+  align-items: center;
+
+  gap: 11px;
+
+  margin-top: 24px;
+}
+
+.tenit-footer .tenit-footer-social {
+  --social-color: #a7bfff;
+  --social-hover: #304eaa;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 43px;
+  height: 43px;
+
+  flex-shrink: 0;
+
+  color: var(--social-color);
+
+  background: #292838;
+
+  border: 1px solid #454058;
+  border-radius: 11px;
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* EMAIL — BLUE */
+
+.tenit-footer .tenit-footer-social.email {
+  --social-color: #a7bfff;
+  --social-hover: #304eaa;
+}
+
+/* PHONE — PURPLE */
+
+.tenit-footer .tenit-footer-social.phone {
+  --social-color: #c5b6ea;
+  --social-hover: #7045b5;
+}
+
+/* WHATSAPP — GREEN */
+
+.tenit-footer .tenit-footer-social.whatsapp {
+  --social-color: #90d9b2;
+  --social-hover: #18784b;
+}
+
+/* LOCATION — CORAL */
+
+.tenit-footer .tenit-footer-social.location {
+  --social-color: #e8a9bf;
+  --social-hover: #a34c72;
+}
+
+.tenit-footer .tenit-footer-social:hover {
+  color: #ffffff;
+
+  background: var(--social-hover);
+
+  border-color: var(--social-color);
+
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* ==========================================
+   FOOTER COLUMN HEADINGS
+========================================== */
+
+.tenit-footer .tenit-footer-column {
+  width: 100%;
+  min-width: 0;
+}
+
+.tenit-footer .tenit-footer-column > h3 {
+  color: var(--footer-heading);
+
+  font-size: 16px;
+  font-weight: 700;
+
+  line-height: 1.5;
+
+  margin-bottom: 24px;
+
+  overflow-wrap: break-word;
+}
+
+/* GRADIENT HEADING UNDERLINE */
+
+.tenit-footer .tenit-footer-column > h3::after {
+  content: "";
+
+  display: block;
+
+  width: 30px;
+  height: 2px;
+
+  margin-top: 10px;
+
+  border-radius: 8px;
+
+  background: var(--footer-gradient);
+}
+
+/* ==========================================
+   QUICK LINKS & SERVICE LINKS
+========================================== */
+
+.tenit-footer .tenit-footer-links {
+  display: flex;
+  flex-direction: column;
+
+  gap: 14px;
+
+  padding: 0;
+
+  list-style: none;
+}
+
+.tenit-footer .tenit-footer-links li {
+  min-width: 0;
+}
+
+.tenit-footer .tenit-footer-links a {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 7px;
+
+  width: fit-content;
+  max-width: 100%;
+
+  color: var(--footer-text);
+
+  font-size: 13px;
+  font-weight: 500;
+
+  line-height: 1.7;
+
+  transition: color 0.25s ease;
+}
+
+.tenit-footer .tenit-footer-links a svg {
+  flex-shrink: 0;
+
+  margin-top: 4px;
+
+  color: #a092c7;
+
+  transition:
+    transform 0.25s ease,
+    color 0.25s ease;
+}
+
+.tenit-footer .tenit-footer-links a span {
+  min-width: 0;
+
+  overflow-wrap: break-word;
+}
+
+.tenit-footer .tenit-footer-links a:hover {
+  color: #d7c5ff;
+}
+
+.tenit-footer .tenit-footer-links a:hover svg {
+  color: #e8a9bf;
+
+  transform: translateX(3px);
+}
+
+/* ==========================================
+   CONTACT INFORMATION
+========================================== */
+
+.tenit-footer .tenit-footer-contact-list {
+  display: flex;
+  flex-direction: column;
+
+  gap: 23px;
+}
+
+.tenit-footer .tenit-footer-contact-item {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 12px;
+
+  min-width: 0;
+}
+
+.tenit-footer .tenit-footer-contact-item > div:last-child {
+  flex: 1;
+
+  min-width: 0;
+}
+
+/* CONTACT ICON */
+
+.tenit-footer .tenit-footer-contact-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 38px;
+  height: 38px;
+
+  flex-shrink: 0;
+
+  color: #c5b6ea;
+
+  background: rgba(112, 69, 181, 0.12);
+
+  border: 1px solid rgba(197, 182, 234, 0.15);
+  border-radius: 10px;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.tenit-footer
+.tenit-footer-contact-item:nth-child(1)
+.tenit-footer-contact-icon {
+  color: #e8a9bf;
+}
+
+.tenit-footer
+.tenit-footer-contact-item:nth-child(2)
+.tenit-footer-contact-icon {
+  color: #a7bfff;
+}
+
+.tenit-footer
+.tenit-footer-contact-item:nth-child(3)
+.tenit-footer-contact-icon {
+  color: #c5b6ea;
+}
+
+.tenit-footer
+.tenit-footer-contact-item:hover
+.tenit-footer-contact-icon {
+  background: rgba(112, 69, 181, 0.28);
+}
+
+/* CONTACT TEXT */
+
+.tenit-footer .tenit-footer-contact-item h4 {
+  margin-bottom: 6px;
+
+  color: #eae5f3;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  line-height: 1.5;
+}
+
+.tenit-footer .tenit-footer-contact-item p,
+.tenit-footer .tenit-footer-contact-item a {
+  display: block;
+
+  color: var(--footer-text);
+
+  font-size: 13px;
+
+  line-height: 1.8;
+
+  overflow-wrap: anywhere;
+
+  transition: color 0.25s ease;
+}
+
+.tenit-footer .tenit-footer-contact-item a:hover {
+  color: #d5baff;
+}
+
+/* GET DIRECTIONS LINK */
+
+.tenit-footer .tenit-footer-contact-item
+.tenit-footer-directions {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  margin-top: 10px;
+
+  color: #c9b5ed;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.tenit-footer .tenit-footer-directions svg {
+  flex-shrink: 0;
+
+  transition: transform 0.25s ease;
+}
+
+.tenit-footer .tenit-footer-directions:hover svg {
+  transform: translate(2px, -2px);
+}
+
+/* ==========================================
+   SECTION 03 — COPYRIGHT BAR
+========================================== */
+
+.tenit-footer .tenit-footer-bottom {
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  flex-wrap: wrap;
+
+  gap: 20px;
+
+  padding: 24px 0;
+
+  border-top: 1px solid var(--footer-border);
+}
+
+/* SUBTLE GRADIENT LINE */
+
+.tenit-footer .tenit-footer-bottom::before {
+  content: "";
+
+  position: absolute;
+
+  top: -1px;
+  left: 0;
+
+  width: 35%;
+  height: 1px;
+
+  background: linear-gradient(
+    90deg,
+    #6e87d6,
+    #a17aca,
+    transparent
+  );
+}
+
+.tenit-footer .tenit-footer-copyright {
+  color: var(--footer-muted);
+
+  font-size: 12px;
+  font-weight: 400;
+
+  line-height: 1.8;
+}
+
+.tenit-footer .tenit-footer-copyright span {
+  color: #d7cbe9;
+
+  font-weight: 600;
+}
+
+.tenit-footer .tenit-footer-bottom-right {
+  display: flex;
+
+  align-items: center;
+
+  gap: 22px;
+}
+
+.tenit-footer .tenit-footer-country {
+  color: #b6a9cc;
+
+  font-size: 12px;
+  font-weight: 500;
+
+  letter-spacing: 0.5px;
+}
+
+/* ==========================================
+   BACK TO TOP BUTTON
+========================================== */
+
+.tenit-footer .tenit-footer-back-top {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  flex-shrink: 0;
+
+  color: #d9c7f1;
+
+  background: linear-gradient(
+    135deg,
+    #2b2d49,
+    #453354
+  );
+
+  border: 1px solid #504268;
+  border-radius: 11px;
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.tenit-footer .tenit-footer-back-top:hover {
+  background: linear-gradient(
+    135deg,
+    #304eaa,
+    #7045b5,
+    #a34c72
+  );
+
+  border-color: #bc9cde;
+
+  transform: translateY(-3px);
+
+  color: #ffffff;
+}
+
+/* ==========================================
+   FULL HD / 2K / 4K DISPLAYS
+========================================== */
+
+@media (min-width: 1920px) {
+
+  .tenit-footer .tenit-footer-container {
+    max-width: 1700px;
+  }
+
+  .tenit-footer .tenit-footer-grid {
+    gap: 60px;
+    padding-bottom: 65px;
+  }
+
+  .tenit-footer .tenit-footer-logo img {
+    width: 250px;
+  }
+
+  .tenit-footer .tenit-footer-column > h3 {
+    font-size: 18px;
+  }
+
+  .tenit-footer .tenit-footer-description,
+  .tenit-footer .tenit-footer-links a,
+  .tenit-footer .tenit-footer-contact-item p,
+  .tenit-footer .tenit-footer-contact-item a {
+    font-size: 15px;
+  }
+
+  .tenit-footer .tenit-footer-cta-content h2 {
+    font-size: 52px;
+  }
+}
+
+/* ==========================================
+   COMPACT LAPTOP
+========================================== */
+
+@media (min-width: 1024px)
+and (max-width: 1279px) {
+
+  .tenit-footer .tenit-footer-container {
+    padding-inline: 4%;
+  }
+
+  .tenit-footer .tenit-footer-grid {
+    gap: 22px;
+
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(0, 0.7fr)
+      minmax(0, 1fr)
+      minmax(0, 1.25fr);
+  }
+
+  .tenit-footer .tenit-footer-column > h3 {
+    font-size: 15px;
+  }
+
+  .tenit-footer .tenit-footer-links a,
+  .tenit-footer .tenit-footer-contact-item a,
+  .tenit-footer .tenit-footer-contact-item p {
+    font-size: 12px;
+  }
+
+  .tenit-footer .tenit-footer-socials {
+    gap: 8px;
+  }
+
+  .tenit-footer .tenit-footer-social {
+    width: 37px;
+    height: 37px;
+  }
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1023px) {
+
+  .tenit-footer .tenit-footer-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 40px 35px;
+  }
+
+  .tenit-footer .tenit-footer-logo img {
+    width: 205px;
+  }
+
+  .tenit-footer .tenit-footer-cta {
+    padding: 35px;
+  }
+
+  .tenit-footer .tenit-footer-cta-content h2 {
+    font-size: clamp(28px, 4vw, 38px);
+  }
+
+  .tenit-footer .tenit-footer-cta-button {
+    gap: 15px;
+
+    padding: 13px 22px;
+
+    font-size: 14px;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 767px) {
+
+  .tenit-footer .tenit-footer-container {
+    padding-inline: 5%;
+  }
+
+  .tenit-footer .tenit-footer-cta-section {
+    padding-top: 24px;
+  }
+
+  .tenit-footer .tenit-footer-cta {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 22px;
+
+    padding: 27px 23px;
+
+    border-radius: 17px;
+  }
+
+  .tenit-footer .tenit-footer-eyebrow {
+    font-size: 10px;
+
+    margin-bottom: 14px;
+  }
+
+  .tenit-footer .tenit-footer-cta-content h2 {
+    font-size: clamp(26px, 7vw, 35px);
+
+    line-height: 1.3;
+  }
+
+  .tenit-footer .tenit-footer-cta-content p {
+    font-size: 13px;
+
+    margin-top: 13px;
+  }
+
+  .tenit-footer .tenit-footer-cta-button {
+    min-height: 48px;
+
+    padding: 12px 20px;
+
+    font-size: 13px;
+  }
+
+  .tenit-footer .tenit-footer-main {
+    padding-top: 38px;
+  }
+
+  .tenit-footer .tenit-footer-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 30px 16px;
+
+    padding-bottom: 32px;
+  }
+
+  /* BRAND OCCUPIES FULL WIDTH */
+
+  .tenit-footer .tenit-footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .tenit-footer .tenit-footer-logo img {
+    width: 190px;
+  }
+
+  .tenit-footer .tenit-footer-logo {
+    margin-bottom: 15px;
+  }
+
+  .tenit-footer .tenit-footer-description {
+    max-width: 500px;
+
+    font-size: 13px;
+  }
+
+  .tenit-footer .tenit-footer-socials {
+    margin-top: 20px;
+  }
+
+  .tenit-footer .tenit-footer-column > h3 {
+    font-size: 14px;
+
+    margin-bottom: 18px;
+  }
+
+  .tenit-footer .tenit-footer-links {
+    gap: 11px;
+  }
+
+  .tenit-footer .tenit-footer-links a {
+    font-size: 12px;
+  }
+
+  /* CONTACT OCCUPIES FULL WIDTH */
+
+  .tenit-footer .tenit-footer-contact {
+    grid-column: 1 / -1;
+  }
+
+  .tenit-footer .tenit-footer-contact-list {
+    gap: 20px;
+  }
+
+  .tenit-footer .tenit-footer-contact-item p,
+  .tenit-footer .tenit-footer-contact-item a {
+    font-size: 13px;
+  }
+
+  .tenit-footer .tenit-footer-bottom {
+    gap: 14px;
+
+    padding: 20px 0;
+  }
+
+  .tenit-footer .tenit-footer-copyright {
+    font-size: 11px;
+  }
+
+  .tenit-footer .tenit-footer-bottom-right {
+    width: 100%;
+
+    justify-content: space-between;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE — 320px
+========================================== */
+
+@media (max-width: 380px) {
+
+  .tenit-footer .tenit-footer-container {
+    padding-inline: 4%;
+  }
+
+  .tenit-footer .tenit-footer-cta {
+    padding: 23px 17px;
+  }
+
+  .tenit-footer .tenit-footer-cta-content h2 {
+    font-size: 25px;
+  }
+
+  .tenit-footer .tenit-footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 27px;
+  }
+
+  .tenit-footer .tenit-footer-column > h3 {
+    font-size: 15px;
+  }
+
+  .tenit-footer .tenit-footer-links a {
+    font-size: 13px;
+  }
+}
+
+/* ==========================================
+   ACCESSIBILITY — REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .tenit-footer *,
+  .tenit-footer *::before,
+  .tenit-footer *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .tenit-footer *:hover {
+    transform: none !important;
+  }
+}

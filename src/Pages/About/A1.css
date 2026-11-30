@@ -1,0 +1,1728 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
+/* ==========================================
+   TENIT TECHNOLOGY — ABOUT PAGE
+
+   Premium Corporate Editorial Design
+   Indigo + Purple + Coral + Charcoal
+========================================== */
+
+.tenit-about-page {
+  --about-nav-height: 86px;
+
+  --about-heading: #211c32;
+  --about-text: #41394f;
+  --about-muted: #60596d;
+
+  --about-blue: #1746e8;
+  --about-purple: #7045b5;
+  --about-coral: #b65e85;
+
+  --about-gradient: linear-gradient(
+    120deg,
+    #1746e8,
+    #7045b5,
+    #b65e85
+  );
+
+  width: 100%;
+  min-height: 100vh;
+
+  color: var(--about-text);
+
+  background: #e8e4ef;
+
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+/* ==========================================
+   SCOPED RESET
+========================================== */
+
+.tenit-about-page,
+.tenit-about-page *,
+.tenit-about-page *::before,
+.tenit-about-page *::after {
+  box-sizing: border-box;
+}
+
+.tenit-about-page h1,
+.tenit-about-page h2,
+.tenit-about-page h3,
+.tenit-about-page h4,
+.tenit-about-page p {
+  margin: 0;
+}
+
+.tenit-about-page a {
+  text-decoration: none;
+}
+
+.tenit-about-page a:focus-visible {
+  outline: 3px solid #7045e8;
+  outline-offset: 5px;
+}
+
+/* ==========================================
+   SHARED CONTAINER
+========================================== */
+
+.tenit-about-page .tenit-about-container {
+  width: 100%;
+  max-width: 1500px;
+  min-width: 0;
+
+  margin: 0 auto;
+
+  padding-inline: 5%;
+}
+
+/* ==========================================
+   SECTION 01 — ABOUT HERO BANNER
+========================================== */
+
+.tenit-about-page .tenit-about-banner {
+  position: relative;
+
+  isolation: isolate;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+
+  min-height: 600px;
+
+  padding:
+    calc(var(--about-nav-height) + 75px)
+    5%
+    85px;
+
+  overflow: hidden;
+
+  text-align: center;
+
+  background:
+    radial-gradient(
+      ellipse at 5% 10%,
+      rgba(44, 85, 217, 0.32),
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at 100% 100%,
+      rgba(218, 130, 160, 0.30),
+      transparent 55%
+    ),
+    linear-gradient(
+      125deg,
+      #10182e 0%,
+      #202957 30%,
+      #42316d 60%,
+      #80506d 100%
+    );
+}
+
+/* ==========================================
+   DECORATIVE CURVES
+========================================== */
+
+.tenit-about-banner-decoration {
+  position: absolute;
+
+  right: -300px;
+  bottom: -550px;
+
+  width: 1100px;
+  height: 1100px;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  z-index: -1;
+
+  background: repeating-radial-gradient(
+    circle,
+    transparent 0,
+    transparent 45px,
+    rgba(224, 208, 247, 0.09) 46px,
+    transparent 47px
+  );
+}
+
+.tenit-about-banner::before {
+  content: "";
+
+  position: absolute;
+
+  top: -220px;
+  left: -220px;
+
+  width: 600px;
+  height: 600px;
+
+  border: 1px solid rgba(160, 185, 255, 0.12);
+  border-radius: 50%;
+
+  z-index: -1;
+}
+
+/* ==========================================
+   BANNER CONTENT
+========================================== */
+
+.tenit-about-banner-content {
+  position: relative;
+
+  width: 100%;
+
+  max-width: 1350px;
+  min-width: 0;
+
+  margin: 0 auto;
+}
+
+.tenit-about-banner-badge {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  margin-bottom: 30px;
+
+  padding: 12px 26px;
+
+  color: #f4edff;
+
+  background: rgba(211, 191, 247, 0.10);
+
+  border: 1px solid rgba(218, 204, 255, 0.35);
+  border-radius: 50px;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  line-height: 1.5;
+  letter-spacing: 2px;
+}
+
+.tenit-about-banner-badge > span {
+  width: 8px;
+  height: 8px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: #d1b2ef;
+
+  box-shadow: 0 0 12px rgba(209, 178, 239, 0.5);
+}
+
+/* HERO HEADING */
+
+.tenit-about-page .tenit-about-banner-content h1 {
+  color: #f9f7ff;
+
+  font-size: clamp(38px, 4.7vw, 72px);
+  font-weight: 700;
+
+  line-height: 1.2;
+  letter-spacing: -0.045em;
+
+  overflow-wrap: break-word;
+}
+
+.tenit-about-banner-content h1 > span {
+  display: block;
+
+  margin-top: 8px;
+
+  color: #c5b2ff;
+
+  background: linear-gradient(
+    105deg,
+    #9bcaff,
+    #c5b2ff 50%,
+    #ffc1ce
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+}
+
+.tenit-about-page .tenit-about-banner-content p {
+  max-width: 950px;
+
+  margin: 26px auto 0;
+
+  color: #e1dbe9;
+
+  font-size: clamp(15px, 1.3vw, 19px);
+
+  line-height: 1.85;
+}
+
+.tenit-about-banner-content p > span {
+  display: block;
+
+  margin-top: 5px;
+}
+
+/* ==========================================
+   SHARED SECTION TYPOGRAPHY
+========================================== */
+
+.tenit-about-eyebrow {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 18px;
+
+  color: #65439e;
+
+  font-size: 12px;
+  font-weight: 800;
+
+  line-height: 1.5;
+  letter-spacing: 1.7px;
+}
+
+.tenit-about-eyebrow > span {
+  width: 30px;
+  height: 2px;
+
+  flex-shrink: 0;
+
+  border-radius: 5px;
+
+  background: var(--about-gradient);
+}
+
+.tenit-about-page .tenit-about-section-title {
+  color: var(--about-heading);
+
+  font-size: clamp(30px, 3.4vw, 50px);
+  font-weight: 800;
+
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+
+  overflow-wrap: break-word;
+}
+
+.tenit-about-section-title > span {
+  color: #7045b5;
+}
+
+.tenit-about-page .tenit-about-lead {
+  margin-top: 24px;
+
+  color: #403255;
+
+  font-size: clamp(16px, 1.3vw, 19px);
+  font-weight: 600;
+
+  line-height: 1.75;
+}
+
+.tenit-about-page .tenit-about-description {
+  margin-top: 16px;
+
+  color: var(--about-muted);
+
+  font-size: 15px;
+
+  line-height: 1.85;
+
+  overflow-wrap: break-word;
+}
+
+/* ==========================================
+   SECTION 02 — COMPANY OVERVIEW
+========================================== */
+
+.tenit-about-overview {
+  padding: clamp(60px, 7vw, 105px) 0;
+
+  background:
+    radial-gradient(
+      ellipse at 0% 0%,
+      rgba(112, 69, 181, 0.10),
+      transparent 50%
+    ),
+    linear-gradient(
+      125deg,
+      #dfdbe8,
+      #f0edf5 55%,
+      #e5dfee
+    );
+}
+
+.tenit-about-overview-grid {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 0.95fr)
+    minmax(0, 1.05fr);
+
+  align-items: center;
+
+  gap: clamp(30px, 5vw, 80px);
+}
+
+.tenit-about-overview-content {
+  width: 100%;
+  min-width: 0;
+}
+
+/* ==========================================
+   COMPANY OVERVIEW VISUAL
+========================================== */
+
+.tenit-about-visual {
+  position: relative;
+
+  isolation: isolate;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: space-between;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 510px;
+
+  padding: clamp(25px, 3vw, 40px);
+
+  overflow: hidden;
+
+  border: 1px solid transparent;
+  border-radius: 24px;
+
+  background:
+    linear-gradient(
+      145deg,
+      #202743,
+      #30264d 65%,
+      #54374e
+    ) padding-box,
+    linear-gradient(
+      135deg,
+      #6888d3,
+      #a087cf,
+      #c58aa9
+    ) border-box;
+
+  box-shadow:
+    0 20px 45px rgba(45, 35, 65, 0.16);
+}
+
+.tenit-about-visual-pattern {
+  position: absolute;
+
+  inset: 0;
+
+  z-index: -1;
+
+  pointer-events: none;
+
+  background-image:
+    linear-gradient(
+      rgba(255, 255, 255, 0.04) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.04) 1px,
+      transparent 1px
+    );
+
+  background-size: 40px 40px;
+}
+
+.tenit-about-visual-top {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 12px;
+
+  color: #d0c0eb;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  line-height: 1.6;
+  letter-spacing: 1.4px;
+}
+
+/* ==========================================
+   TECHNOLOGY SYSTEM VISUAL
+========================================== */
+
+.tenit-about-system {
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: min(100%, 360px);
+
+  aspect-ratio: 1;
+
+  margin: 25px auto;
+}
+
+.tenit-about-system-ring {
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  border: 1px solid rgba(180, 171, 236, 0.24);
+  border-radius: 50%;
+}
+
+.tenit-about-system-ring.ring-one {
+  width: 70%;
+  aspect-ratio: 1;
+
+  border-style: dashed;
+}
+
+.tenit-about-system-ring.ring-two {
+  width: 92%;
+  aspect-ratio: 1;
+}
+
+.tenit-about-system-core {
+  position: relative;
+
+  z-index: 2;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 35%;
+  aspect-ratio: 1;
+
+  border: 1px solid rgba(196, 177, 238, 0.45);
+  border-radius: 25%;
+
+  color: #d4c7f5;
+
+  background: linear-gradient(
+    145deg,
+    #354982,
+    #5c3a78
+  );
+
+  box-shadow:
+    0 12px 35px rgba(15, 12, 40, 0.28);
+}
+
+.tenit-about-system-core svg {
+  width: 58%;
+  height: 58%;
+}
+
+/* SYSTEM NODES */
+
+.tenit-about-system-node {
+  position: absolute;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 18%;
+  aspect-ratio: 1;
+
+  color: #dce5ff;
+
+  background: #38365b;
+
+  border: 1px solid rgba(192, 181, 239, 0.30);
+  border-radius: 22%;
+
+  z-index: 3;
+
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.tenit-about-system-node svg {
+  width: 43%;
+  height: 43%;
+}
+
+.tenit-about-system-node.node-top {
+  top: 0;
+  left: 41%;
+
+  color: #afccff;
+}
+
+.tenit-about-system-node.node-right {
+  top: 41%;
+  right: 0;
+
+  color: #d6b8ff;
+}
+
+.tenit-about-system-node.node-bottom {
+  bottom: 0;
+  left: 41%;
+
+  color: #b6b8f7;
+}
+
+.tenit-about-system-node.node-left {
+  top: 41%;
+  left: 0;
+
+  color: #ecc0d4;
+}
+
+.tenit-about-visual:hover .tenit-about-system-node {
+  background: #514575;
+
+  border-color: #ba9de6;
+
+  box-shadow:
+    0 8px 24px rgba(16, 12, 35, 0.18);
+}
+
+.tenit-about-page .tenit-about-visual-bottom h3 {
+  color: #f4f0fa;
+
+  font-size: clamp(20px, 2vw, 29px);
+  font-weight: 700;
+
+  line-height: 1.4;
+}
+
+.tenit-about-page .tenit-about-visual-bottom p {
+  margin-top: 8px;
+
+  color: #d3bedf;
+
+  font-size: 15px;
+
+  line-height: 1.6;
+}
+
+/* ==========================================
+   COMPANY CHECKLIST
+========================================== */
+
+.tenit-about-checklist {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 14px 18px;
+
+  margin-top: 26px;
+
+  padding-top: 24px;
+
+  border-top: 1px solid rgba(98, 69, 160, 0.18);
+}
+
+.tenit-about-check-item {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 10px;
+
+  color: #40354e;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  line-height: 1.65;
+}
+
+.tenit-about-check-item svg {
+  flex-shrink: 0;
+
+  margin-top: 2px;
+
+  color: #7045b5;
+}
+
+/* ==========================================
+   SECTION 03 — MISSION & VISION
+========================================== */
+
+.tenit-about-purpose {
+  padding: clamp(50px, 6vw, 90px) 0;
+
+  background: linear-gradient(
+    135deg,
+    #d9d4e5,
+    #e4dfed 55%,
+    #e4d8e6
+  );
+}
+
+.tenit-about-centered-header {
+  max-width: 900px;
+
+  margin: 0 auto 35px;
+
+  text-align: center;
+}
+
+.tenit-about-page .tenit-about-centered-header p {
+  margin-top: 16px;
+
+  color: var(--about-muted);
+
+  font-size: 15px;
+
+  line-height: 1.8;
+}
+
+.tenit-about-purpose-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  align-items: stretch;
+
+  gap: 24px;
+}
+
+/* ==========================================
+   PURPOSE CARD
+========================================== */
+
+.tenit-about-purpose-card {
+  --purpose-accent: #2448b0;
+  --purpose-border: #91a8d9;
+
+  display: flex;
+  flex-direction: column;
+
+  width: 100%;
+  min-width: 0;
+
+  padding: clamp(25px, 3vw, 42px);
+
+  border: 1px solid var(--purpose-border);
+  border-radius: 22px;
+
+  background: linear-gradient(
+    135deg,
+    #e0e8f8,
+    #c7d5f0
+  );
+
+  box-shadow:
+    0 12px 30px rgba(45, 35, 65, 0.07);
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* VISION COLOUR */
+
+.tenit-about-purpose-card.vision {
+  --purpose-accent: #984568;
+  --purpose-border: #c995af;
+
+  background: linear-gradient(
+    135deg,
+    #f0dfe7,
+    #e5c5d7
+  );
+}
+
+.tenit-about-purpose-top {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 15px;
+
+  margin-bottom: 26px;
+}
+
+.tenit-about-purpose-top > span {
+  color: var(--purpose-accent);
+
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 1.2px;
+}
+
+.tenit-about-purpose-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 66px;
+  height: 66px;
+
+  flex-shrink: 0;
+
+  color: var(--purpose-accent);
+
+  background: rgba(255, 255, 255, 0.25);
+
+  border: 1px solid var(--purpose-border);
+  border-radius: 17px;
+
+  transition:
+    color 0.3s ease,
+    background 0.3s ease;
+}
+
+.tenit-about-page .tenit-about-purpose-card h3 {
+  color: var(--purpose-accent);
+
+  font-size: clamp(25px, 2.4vw, 34px);
+  font-weight: 800;
+
+  line-height: 1.3;
+}
+
+.tenit-about-page .tenit-about-purpose-card h4 {
+  margin-top: 14px;
+
+  color: #30263d;
+
+  font-size: clamp(16px, 1.3vw, 20px);
+  font-weight: 700;
+
+  line-height: 1.6;
+}
+
+.tenit-about-page .tenit-about-purpose-card p {
+  margin-top: 15px;
+
+  color: #50475d;
+
+  font-size: 15px;
+
+  line-height: 1.85;
+}
+
+.tenit-about-purpose-card:hover {
+  transform: translateY(-4px);
+
+  border-color: var(--purpose-accent);
+
+  box-shadow:
+    0 18px 35px rgba(45, 35, 65, 0.13);
+}
+
+.tenit-about-purpose-card:hover .tenit-about-purpose-icon {
+  color: #ffffff;
+
+  background: var(--purpose-accent);
+}
+
+/* ==========================================
+   SECTION 04 — COMPANY VALUES
+========================================== */
+
+.tenit-about-values {
+  padding: clamp(55px, 7vw, 100px) 0;
+
+  background: linear-gradient(
+    135deg,
+    #e5e1eb,
+    #ece9f2 50%,
+    #ded8e8
+  );
+}
+
+.tenit-about-values-header {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.1fr)
+    minmax(0, 0.8fr);
+
+  align-items: end;
+
+  gap: 30px;
+
+  margin-bottom: 35px;
+}
+
+.tenit-about-page .tenit-about-values-header p {
+  color: var(--about-muted);
+
+  font-size: 15px;
+
+  line-height: 1.85;
+}
+
+.tenit-about-values-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  align-items: stretch;
+
+  gap: 18px;
+}
+
+/* ==========================================
+   VALUE CARDS
+========================================== */
+
+.tenit-about-value-card {
+  --value-accent: #2448b0;
+  --value-border: #a2b4d9;
+
+  width: 100%;
+  min-width: 0;
+
+  padding: clamp(20px, 2.2vw, 30px);
+
+  border: 1px solid var(--value-border);
+  border-radius: 17px;
+
+  background: linear-gradient(
+    145deg,
+    #dfe7f6,
+    #ccd9ef
+  );
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.tenit-about-value-card.purple {
+  --value-accent: #6840a3;
+  --value-border: #baa4d6;
+
+  background: linear-gradient(
+    145deg,
+    #e8ddf2,
+    #d5c5e9
+  );
+}
+
+.tenit-about-value-card.coral {
+  --value-accent: #984568;
+  --value-border: #cca4b9;
+
+  background: linear-gradient(
+    145deg,
+    #f0dfe7,
+    #e5cad8
+  );
+}
+
+.tenit-about-value-card.slate {
+  --value-accent: #485275;
+  --value-border: #acafc6;
+
+  background: linear-gradient(
+    145deg,
+    #e5e5ef,
+    #d2d4e2
+  );
+}
+
+.tenit-about-value-top {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 12px;
+
+  margin-bottom: 24px;
+}
+
+.tenit-about-value-top > span {
+  color: var(--value-accent);
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.tenit-about-value-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 55px;
+  height: 55px;
+
+  flex-shrink: 0;
+
+  color: var(--value-accent);
+
+  background: rgba(255, 255, 255, 0.20);
+
+  border: 1px solid var(--value-border);
+  border-radius: 13px;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.tenit-about-page .tenit-about-value-card h3 {
+  color: #29243a;
+
+  font-size: clamp(17px, 1.5vw, 21px);
+  font-weight: 800;
+
+  line-height: 1.4;
+
+  overflow-wrap: break-word;
+}
+
+.tenit-about-page .tenit-about-value-card p {
+  margin-top: 12px;
+
+  color: #51495f;
+
+  font-size: 14px;
+
+  line-height: 1.8;
+}
+
+.tenit-about-value-card:hover {
+  transform: translateY(-5px);
+
+  border-color: var(--value-accent);
+
+  box-shadow:
+    0 15px 30px rgba(45, 35, 65, 0.12);
+}
+
+.tenit-about-value-card:hover .tenit-about-value-icon {
+  background: var(--value-accent);
+
+  color: #ffffff;
+}
+
+/* ==========================================
+   SECTION 05 — DARK TECHNOLOGY EXPERTISE
+========================================== */
+
+.tenit-about-expertise {
+  padding: clamp(55px, 7vw, 100px) 0;
+
+  background:
+    radial-gradient(
+      ellipse at 95% 0%,
+      rgba(124, 75, 141, 0.17),
+      transparent 50%
+    ),
+    linear-gradient(
+      125deg,
+      #191b29,
+      #232235 65%,
+      #302339
+    );
+}
+
+.tenit-about-expertise-header {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 0.7fr);
+
+  align-items: end;
+
+  gap: 30px;
+
+  margin-bottom: 35px;
+}
+
+.tenit-about-expertise .tenit-about-eyebrow {
+  color: #c5b6ea;
+}
+
+.tenit-about-page .tenit-about-expertise-header h2 {
+  color: #f8f5fc;
+
+  font-size: clamp(30px, 3.5vw, 50px);
+  font-weight: 700;
+
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+
+.tenit-about-expertise-header h2 > span {
+  display: block;
+
+  color: #c9b2e6;
+}
+
+.tenit-about-page .tenit-about-expertise-header p {
+  color: #c5bfd2;
+
+  font-size: 15px;
+
+  line-height: 1.85;
+}
+
+.tenit-about-expertise-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  align-items: stretch;
+
+  gap: 18px;
+}
+
+/* ==========================================
+   EXPERTISE CARD
+========================================== */
+
+.tenit-about-expertise-card {
+  --expertise-accent: #a7bfff;
+
+  width: 100%;
+  min-width: 0;
+
+  padding: clamp(24px, 2.5vw, 34px);
+
+  border: 1px solid #48435b;
+  border-radius: 16px;
+
+  background: linear-gradient(
+    135deg,
+    #292b40,
+    #32293f
+  );
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.tenit-about-expertise-card:nth-child(3n + 2) {
+  --expertise-accent: #cbb3f3;
+}
+
+.tenit-about-expertise-card:nth-child(3n + 3) {
+  --expertise-accent: #e5aac8;
+}
+
+.tenit-about-expertise-top {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 14px;
+
+  margin-bottom: 25px;
+
+  color: var(--expertise-accent);
+}
+
+.tenit-about-expertise-top > span {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.tenit-about-page .tenit-about-expertise-card h3 {
+  color: #f1edf7;
+
+  font-size: clamp(18px, 1.6vw, 23px);
+  font-weight: 700;
+
+  line-height: 1.4;
+
+  overflow-wrap: break-word;
+}
+
+.tenit-about-page .tenit-about-expertise-card p {
+  margin-top: 12px;
+
+  color: #c0b9cf;
+
+  font-size: 14px;
+
+  line-height: 1.8;
+}
+
+.tenit-about-expertise-card:hover {
+  transform: translateY(-4px);
+
+  border-color: var(--expertise-accent);
+
+  background: linear-gradient(
+    135deg,
+    #353b59,
+    #49334f
+  );
+
+  box-shadow:
+    0 12px 30px rgba(10, 8, 20, 0.18);
+}
+
+/* ==========================================
+   SECTION 06 — CUSTOMER COMMITMENT
+========================================== */
+
+.tenit-about-commitment {
+  padding: clamp(45px, 6vw, 85px) 0;
+
+  background: linear-gradient(
+    130deg,
+    #ded9e9,
+    #e9e2ef,
+    #e9d6e2
+  );
+}
+
+.tenit-about-commitment-panel {
+  display: flex;
+
+  align-items: center;
+
+  gap: clamp(24px, 4vw, 55px);
+
+  padding: clamp(25px, 4vw, 55px);
+
+  border: 1px solid transparent;
+  border-radius: 24px;
+
+  background:
+    linear-gradient(
+      130deg,
+      #d5def1,
+      #ded2ec 55%,
+      #ebd4e0
+    ) padding-box,
+    linear-gradient(
+      120deg,
+      #8199d3,
+      #a58bcf,
+      #c38aa8
+    ) border-box;
+}
+
+.tenit-about-commitment-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: clamp(110px, 12vw, 180px);
+  aspect-ratio: 1;
+
+  flex-shrink: 0;
+
+  color: #e9ddfa;
+
+  border-radius: 25%;
+
+  background: linear-gradient(
+    145deg,
+    #354982,
+    #6d468c
+  );
+
+  box-shadow:
+    0 12px 35px rgba(70, 45, 110, 0.16);
+}
+
+.tenit-about-commitment-content {
+  min-width: 0;
+
+  max-width: 850px;
+}
+
+.tenit-about-page .tenit-about-commitment-content h2 {
+  color: #282238;
+
+  font-size: clamp(28px, 3.2vw, 44px);
+  font-weight: 800;
+
+  line-height: 1.3;
+  letter-spacing: -0.03em;
+}
+
+.tenit-about-commitment-content h2 > span {
+  color: #7045a6;
+}
+
+.tenit-about-page .tenit-about-commitment-content p {
+  margin-top: 15px;
+
+  color: #584d67;
+
+  font-size: 15px;
+
+  line-height: 1.85;
+}
+
+/* ==========================================
+   CONTACT BUTTON
+========================================== */
+
+.tenit-about-contact-button {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  max-width: 100%;
+  min-height: 52px;
+
+  margin-top: 25px;
+
+  padding: 14px 24px;
+
+  color: #ffffff;
+
+  background: linear-gradient(
+    120deg,
+    #273b86,
+    #6845a6,
+    #985178
+  );
+
+  border: 1px solid rgba(98, 69, 160, 0.25);
+  border-radius: 11px;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  line-height: 1.5;
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.tenit-about-contact-button svg {
+  flex-shrink: 0;
+
+  transition: transform 0.3s ease;
+}
+
+.tenit-about-contact-button:hover {
+  transform: translateY(-3px);
+
+  background: linear-gradient(
+    120deg,
+    #1746e8,
+    #7045b5,
+    #b65e85
+  );
+
+  box-shadow:
+    0 10px 25px rgba(98, 69, 160, 0.20);
+}
+
+.tenit-about-contact-button:hover svg {
+  transform: translate(3px, -3px);
+}
+
+/* ==========================================
+   RESPONSIVE — FULL HD / 2K / 4K
+========================================== */
+
+@media (min-width: 1920px) {
+
+  .tenit-about-page .tenit-about-container {
+    max-width: 1700px;
+  }
+
+  .tenit-about-page .tenit-about-banner {
+    min-height: 700px;
+  }
+
+  .tenit-about-page .tenit-about-banner-content h1 {
+    font-size: 80px;
+  }
+
+  .tenit-about-visual {
+    min-height: 570px;
+  }
+
+  .tenit-about-page .tenit-about-description,
+  .tenit-about-page .tenit-about-purpose-card p,
+  .tenit-about-page .tenit-about-value-card p,
+  .tenit-about-page .tenit-about-expertise-card p {
+    font-size: 17px;
+  }
+
+}
+
+/* ==========================================
+   RESPONSIVE — COMPACT LAPTOP
+========================================== */
+
+@media (min-width: 1024px)
+and (max-width: 1279px) {
+
+  .tenit-about-page .tenit-about-container {
+    padding-inline: 4%;
+  }
+
+  .tenit-about-overview-grid {
+    gap: 35px;
+  }
+
+  .tenit-about-visual {
+    min-height: 470px;
+  }
+
+  .tenit-about-checklist {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .tenit-about-values-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+/* SHORT HEIGHT LAPTOP */
+
+@media (min-width: 1024px)
+and (max-height: 800px) {
+
+  .tenit-about-page .tenit-about-banner {
+    min-height: 520px;
+
+    padding:
+      calc(var(--about-nav-height) + 50px)
+      5%
+      60px;
+  }
+
+  .tenit-about-page .tenit-about-banner-content h1 {
+    font-size: clamp(36px, 4.3vw, 62px);
+  }
+
+}
+
+/* ==========================================
+   RESPONSIVE — TABLET
+========================================== */
+
+@media (max-width: 1023px) {
+
+  .tenit-about-page {
+    --about-nav-height: 82px;
+  }
+
+  .tenit-about-page .tenit-about-banner {
+    min-height: 510px;
+
+    padding:
+      calc(var(--about-nav-height) + 50px)
+      5%
+      65px;
+  }
+
+  .tenit-about-page .tenit-about-banner-content h1 {
+    font-size: clamp(34px, 5.7vw, 54px);
+  }
+
+  .tenit-about-overview-grid {
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 36px;
+  }
+
+  .tenit-about-overview-content {
+    grid-row: 1;
+  }
+
+  .tenit-about-visual {
+    min-height: 460px;
+
+    max-width: 680px;
+
+    margin: 0 auto;
+  }
+
+  .tenit-about-values-header,
+  .tenit-about-expertise-header {
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 18px;
+  }
+
+  .tenit-about-values-grid,
+  .tenit-about-expertise-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+/* ==========================================
+   RESPONSIVE — MOBILE
+========================================== */
+
+@media (max-width: 767px) {
+
+  .tenit-about-page .tenit-about-banner {
+    min-height: 440px;
+
+    padding:
+      calc(var(--about-nav-height) + 40px)
+      5%
+      45px;
+  }
+
+  .tenit-about-banner-badge {
+    margin-bottom: 22px;
+
+    padding: 10px 20px;
+
+    font-size: 10px;
+  }
+
+  .tenit-about-page .tenit-about-banner-content h1 {
+    font-size: clamp(29px, 7.5vw, 40px);
+
+    line-height: 1.25;
+  }
+
+  .tenit-about-page .tenit-about-banner-content p {
+    margin-top: 20px;
+
+    font-size: 14px;
+  }
+
+  .tenit-about-overview,
+  .tenit-about-purpose,
+  .tenit-about-values,
+  .tenit-about-expertise {
+    padding-block: 42px;
+  }
+
+  .tenit-about-page .tenit-about-section-title {
+    font-size: clamp(28px, 7vw, 36px);
+  }
+
+  .tenit-about-eyebrow {
+    margin-bottom: 14px;
+
+    font-size: 10px;
+  }
+
+  .tenit-about-page .tenit-about-lead {
+    margin-top: 18px;
+
+    font-size: 16px;
+  }
+
+  .tenit-about-page .tenit-about-description {
+    font-size: 14px;
+  }
+
+  .tenit-about-checklist {
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 12px;
+  }
+
+  .tenit-about-visual {
+    min-height: 370px;
+
+    padding: 23px;
+
+    border-radius: 19px;
+  }
+
+  .tenit-about-system {
+    width: min(100%, 270px);
+  }
+
+  .tenit-about-visual-top {
+    font-size: 10px;
+  }
+
+  .tenit-about-purpose-grid,
+  .tenit-about-values-grid,
+  .tenit-about-expertise-grid {
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 15px;
+  }
+
+  .tenit-about-purpose-card,
+  .tenit-about-value-card,
+  .tenit-about-expertise-card {
+    padding: 24px 21px;
+
+    border-radius: 16px;
+  }
+
+  .tenit-about-purpose-top,
+  .tenit-about-value-top,
+  .tenit-about-expertise-top {
+    margin-bottom: 19px;
+  }
+
+  .tenit-about-page .tenit-about-purpose-card p {
+    font-size: 14px;
+  }
+
+  .tenit-about-centered-header {
+    margin-bottom: 25px;
+  }
+
+  .tenit-about-values-header,
+  .tenit-about-expertise-header {
+    margin-bottom: 25px;
+  }
+
+  .tenit-about-commitment {
+    padding-block: 35px;
+  }
+
+  .tenit-about-commitment-panel {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    padding: 25px 20px;
+
+    border-radius: 18px;
+  }
+
+  .tenit-about-commitment-icon {
+    width: 90px;
+  }
+
+  .tenit-about-commitment-icon svg {
+    width: 48px;
+    height: 48px;
+  }
+
+  .tenit-about-page .tenit-about-commitment-content h2 {
+    font-size: 29px;
+  }
+
+  .tenit-about-contact-button {
+    width: 100%;
+
+    font-size: 13px;
+
+    padding: 13px 15px;
+  }
+
+}
+
+/* ==========================================
+   RESPONSIVE — SMALL MOBILE
+========================================== */
+
+@media (max-width: 375px) {
+
+  .tenit-about-page .tenit-about-container {
+    padding-inline: 4%;
+  }
+
+  .tenit-about-page .tenit-about-banner {
+    min-height: 420px;
+  }
+
+  .tenit-about-page .tenit-about-banner-content h1 {
+    font-size: 28px;
+  }
+
+  .tenit-about-page .tenit-about-banner-content p {
+    font-size: 13px;
+  }
+
+  .tenit-about-visual {
+    padding: 18px;
+
+    min-height: 330px;
+  }
+
+  .tenit-about-system {
+    max-width: 235px;
+  }
+
+  .tenit-about-purpose-card,
+  .tenit-about-value-card,
+  .tenit-about-expertise-card {
+    padding: 20px 17px;
+  }
+
+  .tenit-about-page .tenit-about-section-title {
+    font-size: 27px;
+  }
+
+}
+
+/* ==========================================
+   ACCESSIBILITY — REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .tenit-about-page *,
+  .tenit-about-page *::before,
+  .tenit-about-page *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .tenit-about-purpose-card:hover,
+  .tenit-about-value-card:hover,
+  .tenit-about-expertise-card:hover,
+  .tenit-about-contact-button:hover,
+  .tenit-about-contact-button:hover svg {
+    transform: none;
+  }
+
+}

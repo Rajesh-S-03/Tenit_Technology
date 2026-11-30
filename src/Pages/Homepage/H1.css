@@ -1,0 +1,1133 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
+/* ==========================================
+   TENIT TECHNOLOGY
+   COMPANY INTRODUCTION SECTION
+   Premium Blue + Violet Corporate Theme
+========================================== */
+
+.tenit-intro {
+  --intro-primary: #1746e8;
+  --intro-electric: #008cff;
+  --intro-violet: #7045e8;
+  --intro-accent: #79b9ff;
+
+  --intro-text: #f4f8ff;
+  --intro-muted: #a9b4d8;
+
+  --intro-border: rgba(140, 157, 255, 0.18);
+
+  --intro-gradient: linear-gradient(
+    120deg,
+    #005db8,
+    #1746e8 48%,
+    #7045e8
+  );
+
+  --intro-text-gradient: linear-gradient(
+    110deg,
+    #a7d8ff,
+    #8bb5ff 48%,
+    #c4aaff
+  );
+
+  position: relative;
+  isolation: isolate;
+
+  width: 100%;
+
+  padding: clamp(65px, 7vw, 110px) 5%;
+
+  overflow: hidden;
+
+  font-family: "Plus Jakarta Sans", sans-serif;
+
+  color: var(--intro-text);
+
+  background:
+    radial-gradient(
+      ellipse at 85% 35%,
+      rgba(112, 69, 232, 0.12),
+      transparent 48%
+    ),
+    radial-gradient(
+      ellipse at 5% 90%,
+      rgba(23, 70, 232, 0.10),
+      transparent 45%
+    ),
+    linear-gradient(
+      125deg,
+      #05091d,
+      #0b1028 55%,
+      #15143b
+    );
+
+  border-top: 1px solid var(--intro-border);
+}
+
+/* ==========================================
+   SCOPED RESET
+========================================== */
+
+.tenit-intro,
+.tenit-intro *,
+.tenit-intro *::before,
+.tenit-intro *::after {
+  box-sizing: border-box;
+}
+
+.tenit-intro h2,
+.tenit-intro h3,
+.tenit-intro p {
+  margin: 0;
+}
+
+.tenit-intro a {
+  text-decoration: none;
+}
+
+/* ==========================================
+   DECORATIVE BACKGROUND GRID
+========================================== */
+
+.tenit-intro::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  z-index: -1;
+
+  pointer-events: none;
+
+  background-image:
+    linear-gradient(
+      rgba(121, 185, 255, 0.035) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(121, 185, 255, 0.035) 1px,
+      transparent 1px
+    );
+
+  background-size: 55px 55px;
+
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000
+  );
+}
+
+/* ==========================================
+   MAIN CONTAINER
+========================================== */
+
+.tenit-intro-container {
+  position: relative;
+
+  width: 100%;
+  max-width: 1440px;
+
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.08fr)
+    minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: clamp(35px, 5vw, 85px);
+}
+
+/* ==========================================
+   LEFT SIDE CONTENT
+========================================== */
+
+.tenit-intro-content {
+  position: relative;
+
+  width: 100%;
+  min-width: 0;
+
+  max-width: 690px;
+}
+
+/* SECTION EYEBROW */
+
+.tenit-intro-eyebrow {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  margin-bottom: 22px;
+
+  color: var(--intro-accent);
+
+  font-size: 12px;
+  font-weight: 700;
+
+  line-height: 1.5;
+  letter-spacing: 2px;
+}
+
+.tenit-intro-line {
+  display: inline-block;
+
+  width: 34px;
+  height: 2px;
+
+  flex-shrink: 0;
+
+  border-radius: 10px;
+
+  background: var(--intro-gradient);
+
+  box-shadow:
+    0 0 12px rgba(112, 69, 232, 0.45);
+}
+
+/* ==========================================
+   MAIN SECTION HEADING
+========================================== */
+
+.tenit-intro-title {
+  color: var(--intro-text);
+
+  font-size: clamp(30px, 3.1vw, 48px);
+
+  font-weight: 800;
+  line-height: 1.2;
+
+  letter-spacing: -1.5px;
+
+  overflow-wrap: break-word;
+}
+
+.tenit-intro-title span {
+  display: block;
+
+  margin-top: 6px;
+
+  color: var(--intro-accent);
+
+  background: var(--intro-text-gradient);
+
+  background-clip: text;
+  -webkit-background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+}
+
+/* ==========================================
+   COMPANY DESCRIPTION
+========================================== */
+
+.tenit-intro .tenit-intro-lead {
+  margin-top: 24px;
+
+  color: #dce5ff;
+
+  font-size: clamp(16px, 1.3vw, 19px);
+  font-weight: 600;
+
+  line-height: 1.65;
+}
+
+.tenit-intro .tenit-intro-description {
+  margin-top: 16px;
+
+  color: var(--intro-muted);
+
+  font-size: clamp(14px, 1.1vw, 16px);
+  font-weight: 400;
+
+  line-height: 1.85;
+
+  overflow-wrap: break-word;
+}
+
+/* ==========================================
+   COMPANY VALUES
+========================================== */
+
+.tenit-intro-values {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 12px 20px;
+
+  margin-top: 26px;
+  margin-bottom: 30px;
+}
+
+.tenit-intro-value {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  color: #cbd7f5;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  line-height: 1.5;
+}
+
+.tenit-intro-value svg {
+  flex-shrink: 0;
+
+  color: #9baaff;
+
+  filter: drop-shadow(
+    0 0 5px rgba(112, 69, 232, 0.25)
+  );
+}
+
+/* ==========================================
+   MORE ABOUT US BUTTON
+========================================== */
+
+.tenit-intro-button {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 22px;
+
+  width: fit-content;
+  max-width: 100%;
+
+  min-height: 50px;
+
+  padding: 15px 25px;
+
+  background: var(--intro-gradient);
+
+  border: 1px solid rgba(167, 183, 255, 0.25);
+  border-radius: 10px;
+
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  line-height: 1.4;
+
+  box-shadow:
+    0 8px 25px rgba(23, 70, 232, 0.25);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease;
+}
+
+.tenit-intro-button:hover {
+  transform: translateY(-3px);
+
+  background: linear-gradient(
+    120deg,
+    #086bce,
+    #3454e8,
+    #7948db
+  );
+
+  border-color: rgba(167, 183, 255, 0.6);
+
+  box-shadow:
+    0 12px 32px rgba(112, 69, 232, 0.32);
+}
+
+.tenit-intro-button:focus-visible {
+  outline: 2px solid var(--intro-accent);
+  outline-offset: 5px;
+}
+
+.tenit-intro-arrow {
+  flex-shrink: 0;
+
+  transition: transform 0.3s ease;
+}
+
+.tenit-intro-button:hover .tenit-intro-arrow {
+  transform: translate(3px, -3px);
+}
+
+/* ==========================================
+   RIGHT SIDE VISUAL PANEL
+========================================== */
+
+.tenit-intro-visual {
+  position: relative;
+
+  width: 100%;
+  min-width: 0;
+}
+
+.tenit-intro-panel {
+  position: relative;
+
+  width: 100%;
+
+  padding: clamp(18px, 2.5vw, 34px);
+
+  overflow: hidden;
+
+  border: 1px solid rgba(140, 157, 255, 0.22);
+  border-radius: 24px;
+
+  background: linear-gradient(
+    145deg,
+    rgba(16, 24, 55, 0.95),
+    rgba(20, 18, 50, 0.92)
+  );
+
+  box-shadow:
+    0 25px 65px rgba(0, 0, 0, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+
+  backdrop-filter: blur(18px);
+}
+
+.tenit-intro-panel::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 15%;
+  right: 15%;
+
+  height: 1px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #79b9ff,
+    #a68aff,
+    transparent
+  );
+}
+
+/* ==========================================
+   VISUAL PANEL HEADER
+========================================== */
+
+.tenit-panel-header {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  flex-wrap: wrap;
+
+  gap: 10px;
+}
+
+.tenit-panel-indicator {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  color: #a7baff;
+
+  font-size: 10px;
+  font-weight: 700;
+
+  letter-spacing: 1.2px;
+}
+
+.tenit-panel-indicator > span {
+  width: 7px;
+  height: 7px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: #79b9ff;
+
+  box-shadow:
+    0 0 12px rgba(121, 185, 255, 0.7);
+}
+
+.tenit-panel-number {
+  color: #a1acd0;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  letter-spacing: 1px;
+}
+
+/* ==========================================
+   CENTRAL SECURITY SHIELD
+========================================== */
+
+.tenit-shield-stage {
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+
+  height: clamp(210px, 22vw, 310px);
+
+  overflow: hidden;
+
+  isolation: isolate;
+}
+
+.tenit-shield-glow {
+  position: absolute;
+
+  width: 75%;
+  height: 75%;
+
+  border-radius: 50%;
+
+  background: radial-gradient(
+    ellipse,
+    rgba(23, 70, 232, 0.23),
+    rgba(112, 69, 232, 0.12) 45%,
+    transparent 75%
+  );
+
+  pointer-events: none;
+}
+
+/* ORBITAL RINGS */
+
+.tenit-shield-ring {
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  border: 1px solid rgba(140, 157, 255, 0.22);
+
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+.tenit-shield-ring.ring-one {
+  width: 46%;
+  aspect-ratio: 1.5;
+}
+
+.tenit-shield-ring.ring-two {
+  width: 67%;
+  aspect-ratio: 1.6;
+
+  border-style: dashed;
+
+  opacity: 0.8;
+}
+
+.tenit-shield-ring.ring-three {
+  width: 90%;
+  aspect-ratio: 1.8;
+
+  opacity: 0.65;
+}
+
+/* CENTRAL ICON */
+
+.tenit-shield-center {
+  position: relative;
+
+  z-index: 2;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: clamp(100px, 11vw, 155px);
+  aspect-ratio: 1;
+
+  border: 1px solid rgba(140, 157, 255, 0.35);
+  border-radius: 30%;
+
+  background: linear-gradient(
+    145deg,
+    rgba(23, 70, 232, 0.28),
+    rgba(112, 69, 232, 0.17)
+  );
+
+  box-shadow:
+    0 0 45px rgba(23, 70, 232, 0.22),
+    inset 0 0 25px rgba(112, 69, 232, 0.12);
+
+  animation: tenitShieldFloat 5s ease-in-out infinite;
+}
+
+.tenit-shield-center svg {
+  width: 62%;
+  height: 62%;
+
+  color: #c4c9ff;
+
+  filter: drop-shadow(
+    0 0 12px rgba(121, 185, 255, 0.45)
+  );
+}
+
+/* DECORATIVE TECHNOLOGY DOTS */
+
+.tenit-shield-dot {
+  position: absolute;
+
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+
+  background: #9babff;
+
+  box-shadow:
+    0 0 14px rgba(121, 185, 255, 0.8);
+
+  animation: tenitDotPulse 3s ease-in-out infinite;
+}
+
+.tenit-shield-dot.dot-one {
+  top: 50%;
+  left: 5%;
+}
+
+.tenit-shield-dot.dot-two {
+  top: 50%;
+  right: 5%;
+
+  animation-delay: 0.5s;
+}
+
+.tenit-shield-dot.dot-three {
+  top: 20%;
+  left: 35%;
+
+  animation-delay: 1s;
+}
+
+.tenit-shield-dot.dot-four {
+  bottom: 20%;
+  right: 35%;
+
+  animation-delay: 1.5s;
+}
+
+/* ==========================================
+   VISUAL CAPTION
+========================================== */
+
+.tenit-panel-caption {
+  margin-bottom: 24px;
+
+  text-align: center;
+
+  color: #c7d2f5;
+
+  font-size: clamp(13px, 1.2vw, 16px);
+  font-weight: 700;
+
+  line-height: 1.5;
+  letter-spacing: 0.5px;
+}
+
+/* ==========================================
+   CAPABILITIES GRID
+========================================== */
+
+.tenit-capabilities-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 12px;
+}
+
+.tenit-capability-card {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 12px;
+
+  min-width: 0;
+
+  padding: 16px 13px;
+
+  border: 1px solid rgba(140, 157, 255, 0.13);
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(23, 70, 232, 0.08),
+    rgba(112, 69, 232, 0.07)
+  );
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.tenit-capability-card:hover {
+  transform: translateY(-3px);
+
+  border-color: rgba(140, 157, 255, 0.4);
+
+  background: linear-gradient(
+    135deg,
+    rgba(23, 70, 232, 0.16),
+    rgba(112, 69, 232, 0.15)
+  );
+
+  box-shadow:
+    0 8px 20px rgba(23, 70, 232, 0.12);
+}
+
+/* CAPABILITY ICON */
+
+.tenit-capability-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 40px;
+  height: 40px;
+
+  flex-shrink: 0;
+
+  border: 1px solid rgba(140, 157, 255, 0.18);
+  border-radius: 10px;
+
+  color: #aab6ff;
+
+  background: linear-gradient(
+    145deg,
+    rgba(23, 70, 232, 0.18),
+    rgba(112, 69, 232, 0.16)
+  );
+}
+
+.tenit-capability-content {
+  flex: 1;
+
+  min-width: 0;
+}
+
+.tenit-capability-content h3 {
+  color: #e5ebff;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  line-height: 1.5;
+
+  overflow-wrap: break-word;
+}
+
+.tenit-capability-content p {
+  margin-top: 5px;
+
+  color: var(--intro-muted);
+
+  font-size: 11px;
+  font-weight: 400;
+
+  line-height: 1.6;
+
+  overflow-wrap: break-word;
+}
+
+/* ==========================================
+   PANEL FOOTER
+========================================== */
+
+.tenit-panel-footer {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  margin-top: 24px;
+
+  color: #aab6dc;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  line-height: 1.5;
+  letter-spacing: 1px;
+
+  text-align: center;
+}
+
+.tenit-panel-footer > span {
+  flex: 1;
+
+  max-width: 45px;
+  height: 1px;
+
+  background: rgba(140, 157, 255, 0.25);
+}
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes tenitShieldFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes tenitDotPulse {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+/* ==========================================
+   FULL HD / 2K / 4K
+========================================== */
+
+@media (min-width: 1920px) {
+
+  .tenit-intro {
+    padding-block: 120px;
+  }
+
+  .tenit-intro-container {
+    max-width: 1600px;
+    gap: 90px;
+  }
+
+  .tenit-intro-title {
+    font-size: 54px;
+  }
+
+  .tenit-intro .tenit-intro-description {
+    font-size: 17px;
+  }
+
+  .tenit-shield-stage {
+    height: 320px;
+  }
+
+  .tenit-capability-content h3 {
+    font-size: 15px;
+  }
+
+  .tenit-capability-content p {
+    font-size: 13px;
+  }
+}
+
+/* ==========================================
+   COMPACT LAPTOP
+========================================== */
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+
+  .tenit-intro {
+    padding: 70px 4%;
+  }
+
+  .tenit-intro-container {
+    gap: 30px;
+  }
+
+  .tenit-intro-title {
+    font-size: 34px;
+  }
+
+  .tenit-capability-card {
+    flex-direction: column;
+
+    gap: 9px;
+
+    padding: 13px;
+  }
+
+  .tenit-intro-panel {
+    padding: 22px;
+  }
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1023px) {
+
+  .tenit-intro {
+    padding: 70px 6%;
+  }
+
+  .tenit-intro-container {
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 40px;
+  }
+
+  .tenit-intro-content {
+    max-width: 720px;
+
+    margin: 0 auto;
+  }
+
+  .tenit-intro-title {
+    font-size: clamp(32px, 4.8vw, 46px);
+  }
+
+  .tenit-intro-visual {
+    max-width: 720px;
+
+    margin: 0 auto;
+  }
+
+  .tenit-intro-panel {
+    padding: 28px;
+  }
+
+  .tenit-shield-stage {
+    height: 280px;
+  }
+
+  .tenit-shield-center {
+    width: 145px;
+  }
+
+  .tenit-capability-content h3 {
+    font-size: 14px;
+  }
+
+  .tenit-capability-content p {
+    font-size: 12px;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 767px) {
+
+  .tenit-intro {
+    padding: 55px 5%;
+  }
+
+  .tenit-intro-container {
+    gap: 32px;
+  }
+
+  .tenit-intro-eyebrow {
+    font-size: 10px;
+
+    margin-bottom: 16px;
+  }
+
+  .tenit-intro-title {
+    font-size: clamp(28px, 7.5vw, 38px);
+
+    letter-spacing: -0.9px;
+
+    line-height: 1.25;
+  }
+
+  .tenit-intro .tenit-intro-lead {
+    margin-top: 20px;
+
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .tenit-intro .tenit-intro-description {
+    margin-top: 14px;
+
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .tenit-intro-values {
+    flex-direction: column;
+
+    gap: 12px;
+
+    margin-top: 22px;
+    margin-bottom: 24px;
+  }
+
+  .tenit-intro-value {
+    font-size: 12px;
+  }
+
+  .tenit-intro-button {
+    min-height: 46px;
+
+    padding: 13px 20px;
+
+    font-size: 13px;
+  }
+
+  .tenit-intro-panel {
+    padding: 18px;
+
+    border-radius: 18px;
+  }
+
+  .tenit-panel-indicator {
+    font-size: 9px;
+
+    letter-spacing: 0.8px;
+  }
+
+  .tenit-panel-number {
+    font-size: 9px;
+  }
+
+  .tenit-shield-stage {
+    height: 220px;
+  }
+
+  .tenit-shield-center {
+    width: 115px;
+  }
+
+  .tenit-capabilities-grid {
+    gap: 10px;
+  }
+
+  .tenit-capability-card {
+    flex-direction: column;
+
+    padding: 13px 10px;
+
+    gap: 10px;
+  }
+
+  .tenit-capability-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .tenit-capability-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .tenit-capability-content h3 {
+    font-size: 12px;
+  }
+
+  .tenit-capability-content p {
+    font-size: 11px;
+  }
+
+  .tenit-panel-caption {
+    margin-bottom: 18px;
+  }
+
+  .tenit-panel-footer {
+    margin-top: 20px;
+
+    font-size: 9px;
+
+    letter-spacing: 0.4px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE - 320px to 375px
+========================================== */
+
+@media (max-width: 375px) {
+
+  .tenit-intro {
+    padding: 45px 4%;
+  }
+
+  .tenit-intro-title {
+    font-size: 27px;
+  }
+
+  .tenit-intro-panel {
+    padding: 14px;
+  }
+
+  .tenit-shield-stage {
+    height: 190px;
+  }
+
+  .tenit-shield-center {
+    width: 100px;
+  }
+
+  .tenit-capabilities-grid {
+    gap: 8px;
+  }
+
+  .tenit-capability-card {
+    padding: 11px 9px;
+  }
+
+  .tenit-capability-content h3 {
+    font-size: 11px;
+  }
+
+  .tenit-capability-content p {
+    font-size: 10px;
+  }
+
+  .tenit-panel-indicator {
+    font-size: 8px;
+  }
+}
+
+/* ==========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .tenit-intro *,
+  .tenit-intro *::before,
+  .tenit-intro *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

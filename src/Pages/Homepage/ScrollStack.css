@@ -1,0 +1,1015 @@
+/* ==========================================
+   01. MAIN SECTION & BRAND COLOR PALETTE
+========================================== */
+
+.scroll-stack {
+  --stack-bg: #060d20;
+  --stack-blue: #2454f5;
+  --stack-purple: #6550d9;
+  --stack-cyan: #35c5f4;
+  --stack-white: #ffffff;
+  --stack-muted: #a8b5d0;
+
+  /* Adjust according to navbar height */
+  --stack-sticky-top: 100px;
+
+  position: relative;
+
+  width: 100%;
+  min-height: 100vh;
+  padding: clamp(60px, 7vw, 110px) 5%;
+
+  background:
+    radial-gradient(
+      ellipse at 10% 5%,
+      rgba(36, 84, 245, 0.12),
+      transparent 35%
+    ),
+    radial-gradient(
+      ellipse at 90% 60%,
+      rgba(101, 80, 217, 0.1),
+      transparent 40%
+    ),
+    linear-gradient(
+      145deg,
+      #060d20,
+      #0b142d,
+      #060d20
+    );
+
+  color: var(--stack-white);
+
+  font-family: "Inter", sans-serif;
+}
+
+.scroll-stack,
+.scroll-stack * {
+  box-sizing: border-box;
+}
+
+
+/* ==========================================
+   02. SECTION HEADING
+========================================== */
+
+.stack-heading {
+  position: relative;
+
+  max-width: 900px;
+  margin: 0 auto clamp(40px, 5vw, 75px);
+
+  text-align: center;
+}
+
+.stack-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 10px 18px;
+  margin-bottom: 22px;
+
+  border: 1px solid rgba(98, 133, 255, 0.25);
+  border-radius: 50px;
+
+  background: rgba(36, 84, 245, 0.07);
+
+  color: #9cb4ff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.stack-eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: #527aff;
+
+  box-shadow:
+    0 0 12px rgba(82, 122, 255, 0.8);
+}
+
+.stack-heading h2 {
+  margin: 0 0 24px;
+
+  color: #ffffff;
+
+  font-size: clamp(30px, 4vw, 58px);
+  font-weight: 750;
+  line-height: 1.18;
+  letter-spacing: -1.8px;
+}
+
+.stack-heading h2 span {
+  display: block;
+
+  margin-top: 6px;
+
+  background: linear-gradient(
+    100deg,
+    #70baff,
+    #6884ff,
+    #a18aff
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.stack-heading > p {
+  max-width: 690px;
+  margin: 0 auto;
+
+  color: var(--stack-muted);
+
+  font-size: clamp(14px, 1.2vw, 17px);
+  font-weight: 400;
+  line-height: 1.9;
+}
+
+
+/* ==========================================
+   03. SCROLL INDICATOR
+========================================== */
+
+.stack-scroll-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  margin-top: 28px;
+
+  color: #8e9cbd;
+
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+.stack-mouse {
+  position: relative;
+
+  width: 18px;
+  height: 28px;
+
+  border: 1.5px solid #819aff;
+  border-radius: 20px;
+}
+
+.stack-mouse span {
+  position: absolute;
+  top: 5px;
+  left: 50%;
+
+  width: 3px;
+  height: 6px;
+
+  border-radius: 5px;
+  background: #819aff;
+
+  transform: translateX(-50%);
+
+  animation: stackScrollMove 1.8s infinite;
+}
+
+@keyframes stackScrollMove {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(-50%, 9px);
+  }
+}
+
+
+/* ==========================================
+   04. STACK CONTAINER
+========================================== */
+
+.stack-container {
+  position: relative;
+
+  width: 100%;
+  max-width: 1250px;
+
+  margin: 0 auto;
+  padding-bottom: 25px;
+
+  isolation: isolate;
+}
+
+
+/* ==========================================
+   05. STICKY STACK CARD
+========================================== */
+
+.stack-card {
+  position: sticky;
+
+  top: calc(
+    var(--stack-sticky-top) + var(--index) * 14px
+  );
+
+  z-index: calc(var(--index) + 1);
+
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+
+  align-items: stretch;
+
+  width: 100%;
+  min-height: 420px;
+
+  margin-bottom: 40px;
+
+  border: 1px solid rgba(139, 163, 255, 0.25);
+  border-radius: 24px;
+
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      ellipse at top left,
+      rgba(100, 125, 255, 0.08),
+      transparent 60%
+    ),
+    var(--card-color);
+
+  color: #ffffff;
+
+  transform: scale(
+    calc(1 - var(--index) * 0.018)
+  );
+
+  transform-origin: top center;
+
+  box-shadow:
+    0 25px 65px rgba(0, 0, 0, 0.25);
+}
+
+.stack-card:last-child {
+  margin-bottom: 0;
+}
+
+
+/* ==========================================
+   06. LEFT SIDE — CARD CONTENT
+========================================== */
+
+.stack-card-content {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+
+  min-width: 0;
+
+  padding: clamp(28px, 4vw, 52px);
+}
+
+
+/* ==========================================
+   07. CARD HEADER & CATEGORY
+========================================== */
+
+.stack-card-header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  margin-bottom: 20px;
+}
+
+.stack-card-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 40px;
+  height: 40px;
+
+  border: 1px solid var(--card-accent);
+  border-radius: 10px;
+
+  background: rgba(255, 255, 255, 0.035);
+
+  color: var(--card-accent);
+
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.stack-header-line {
+  width: 27px;
+  height: 1px;
+
+  background: var(--card-accent);
+
+  opacity: 0.5;
+}
+
+.stack-card-category {
+  color: var(--card-accent);
+
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+
+/* ==========================================
+   08. CARD TITLE & DESCRIPTION
+========================================== */
+
+.stack-card-content h3 {
+  max-width: 530px;
+  margin: 0 0 18px;
+
+  color: #ffffff;
+
+  font-size: clamp(25px, 3vw, 43px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+.stack-card-description {
+  max-width: 540px;
+
+  margin: 0 0 24px;
+
+  color: #bdc9e0;
+
+  font-size: clamp(13px, 1.1vw, 15px);
+  font-weight: 400;
+  line-height: 1.85;
+}
+
+
+/* ==========================================
+   09. SERVICE FEATURES
+========================================== */
+
+.stack-card-features {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  width: 100%;
+
+  padding: 0;
+  margin: 0 0 28px;
+
+  list-style: none;
+}
+
+.stack-card-features li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: #dce5f7;
+
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.stack-card-features svg {
+  width: 18px;
+  height: 18px;
+
+  flex-shrink: 0;
+
+  color: var(--card-accent);
+}
+
+
+/* ==========================================
+   10. EXPLORE SERVICES BUTTON
+========================================== */
+
+.stack-explore-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+
+  min-width: 185px;
+
+  padding: 14px 22px;
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 9px;
+
+  background: var(--card-button);
+
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+
+  box-shadow:
+    0 8px 24px rgba(0, 0, 0, 0.15);
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.stack-explore-btn svg {
+  width: 19px;
+  height: 19px;
+
+  flex-shrink: 0;
+
+  transition: transform 0.3s ease;
+}
+
+.stack-explore-btn:hover {
+  background: #2446b8;
+  color: #ffffff;
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 12px 28px rgba(36, 84, 245, 0.25);
+}
+
+.stack-explore-btn:hover svg {
+  transform: translateX(4px);
+}
+
+.stack-explore-btn:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 5px;
+}
+
+
+/* ==========================================
+   11. RIGHT SIDE — SERVICE IMAGE
+========================================== */
+
+.stack-card-image {
+  position: relative;
+
+  min-width: 0;
+  min-height: 100%;
+
+  overflow: hidden;
+
+  background: #142849;
+}
+
+.stack-card-image img {
+  position: absolute;
+  inset: 0;
+
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.8s ease;
+
+  user-select: none;
+}
+
+.stack-card:hover .stack-card-image img {
+  transform: scale(1.05);
+}
+
+
+/* ==========================================
+   12. PREMIUM IMAGE OVERLAY
+========================================== */
+
+.stack-image-overlay {
+  position: absolute;
+  inset: 0;
+
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      90deg,
+      var(--card-color) 0%,
+      transparent 24%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(5, 12, 30, 0.08) 30%,
+      rgba(5, 12, 30, 0.65) 100%
+    );
+}
+
+
+/* ==========================================
+   13. IMAGE BRAND LABEL
+========================================== */
+
+.stack-image-label {
+  position: absolute;
+  z-index: 2;
+
+  top: 20px;
+  right: 20px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 9px 13px;
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+
+  background: rgba(6, 13, 32, 0.65);
+
+  backdrop-filter: blur(10px);
+
+  color: #ffffff;
+
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+}
+
+.stack-image-label span {
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background: var(--card-accent);
+}
+
+
+/* ==========================================
+   14. LARGE IMAGE NUMBER
+========================================== */
+
+.stack-image-number {
+  position: absolute;
+
+  bottom: 12px;
+  right: 25px;
+
+  color: rgba(255, 255, 255, 0.22);
+
+  font-size: clamp(70px, 9vw, 130px);
+  font-weight: 800;
+  line-height: 1;
+
+  pointer-events: none;
+}
+
+
+/* ==========================================
+   15. SECTION BOTTOM TEXT
+========================================== */
+
+.stack-bottom-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+
+  margin: 35px auto 0;
+
+  color: #8d9cbb;
+
+  font-size: 12px;
+  font-weight: 500;
+  text-align: center;
+  letter-spacing: 0.8px;
+}
+
+.stack-bottom-text span {
+  width: 45px;
+  height: 1px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #527aff,
+    transparent
+  );
+}
+
+
+/* ==========================================
+   16. LAPTOP — 1024px TO 1439px
+========================================== */
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+
+  .stack-container {
+    max-width: 1120px;
+  }
+
+  .stack-card {
+    min-height: 390px;
+  }
+
+  .stack-card-content {
+    padding: 35px;
+  }
+
+  .stack-card-content h3 {
+    font-size: 35px;
+  }
+
+  .stack-card-description {
+    font-size: 14px;
+  }
+}
+
+
+/* ==========================================
+   17. TABLET — 768px TO 1023px
+========================================== */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+  .scroll-stack {
+    --stack-sticky-top: 90px;
+
+    padding: 65px 4%;
+  }
+
+  .stack-card {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+
+    min-height: 370px;
+
+    margin-bottom: 35px;
+    border-radius: 20px;
+  }
+
+  .stack-card-content {
+    padding: 28px;
+  }
+
+  .stack-card-content h3 {
+    font-size: 28px;
+  }
+
+  .stack-card-description {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .stack-card-features {
+    gap: 9px;
+  }
+
+  .stack-card-features li {
+    font-size: 12px;
+  }
+
+  .stack-card-category {
+    font-size: 9px;
+  }
+
+  .stack-explore-btn {
+    min-width: 165px;
+    padding: 12px 17px;
+    font-size: 12px;
+  }
+}
+
+
+/* ==========================================
+   18. MOBILE — BELOW 768px
+========================================== */
+
+@media (max-width: 767px) {
+
+  .scroll-stack {
+    --stack-sticky-top: 75px;
+
+    padding: 50px 15px;
+  }
+
+  .stack-heading {
+    margin-bottom: 35px;
+  }
+
+  .stack-eyebrow {
+    padding: 8px 12px;
+    font-size: 9px;
+    letter-spacing: 1.2px;
+  }
+
+  .stack-heading h2 {
+    font-size: clamp(27px, 6vw, 38px);
+    letter-spacing: -0.7px;
+  }
+
+  .stack-heading > p {
+    font-size: 13px;
+    line-height: 1.75;
+  }
+
+  .stack-scroll-indicator {
+    margin-top: 20px;
+    font-size: 11px;
+  }
+
+  .stack-card {
+    top: calc(
+      var(--stack-sticky-top) + var(--index) * 8px
+    );
+
+    display: flex;
+    flex-direction: column;
+
+    min-height: 0;
+
+    margin-bottom: 25px;
+    border-radius: 17px;
+
+    transform: scale(
+      calc(1 - var(--index) * 0.008)
+    );
+  }
+
+  /* Image First — Content Below */
+
+  .stack-card-image {
+    order: -1;
+
+    width: 100%;
+    height: clamp(165px, 45vw, 280px);
+
+    min-height: 0;
+  }
+
+  .stack-image-overlay {
+    background: linear-gradient(
+      180deg,
+      transparent 40%,
+      var(--card-color) 100%
+    );
+  }
+
+  .stack-card-content {
+    padding: 22px;
+  }
+
+  .stack-card-header {
+    gap: 9px;
+    margin-bottom: 14px;
+  }
+
+  .stack-card-number {
+    width: 32px;
+    height: 32px;
+    border-radius: 7px;
+    font-size: 12px;
+  }
+
+  .stack-header-line {
+    width: 18px;
+  }
+
+  .stack-card-category {
+    font-size: 9px;
+    letter-spacing: 0.8px;
+  }
+
+  .stack-card-content h3 {
+    font-size: clamp(23px, 5vw, 30px);
+    margin-bottom: 13px;
+    letter-spacing: -0.5px;
+  }
+
+  .stack-card-description {
+    font-size: 12.5px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+  }
+
+  .stack-card-features {
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+
+  .stack-card-features li {
+    font-size: 12px;
+  }
+
+  .stack-card-features svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .stack-explore-btn {
+    min-width: 155px;
+
+    padding: 11px 15px;
+
+    font-size: 12px;
+  }
+
+  .stack-image-label {
+    top: 12px;
+    right: 12px;
+
+    font-size: 8px;
+    padding: 7px 10px;
+  }
+
+  .stack-image-number {
+    font-size: 65px;
+    right: 15px;
+    bottom: 8px;
+  }
+
+  .stack-bottom-text {
+    margin-top: 20px;
+
+    gap: 8px;
+    font-size: 10px;
+  }
+
+  .stack-bottom-text span {
+    width: 20px;
+    flex-shrink: 0;
+  }
+}
+
+
+/* ==========================================
+   19. SMALL MOBILE — 320px TO 375px
+========================================== */
+
+@media (max-width: 375px) {
+
+  .scroll-stack {
+    padding: 40px 10px;
+  }
+
+  .stack-heading h2 {
+    font-size: 25px;
+  }
+
+  .stack-heading > p {
+    font-size: 12px;
+  }
+
+  .stack-card-content {
+    padding: 17px;
+  }
+
+  .stack-card-content h3 {
+    font-size: 22px;
+  }
+
+  .stack-card-description {
+    font-size: 12px;
+  }
+
+  .stack-card-features li {
+    font-size: 11px;
+  }
+
+  .stack-card-image {
+    height: 155px;
+  }
+
+  .stack-card-category {
+    font-size: 8px;
+  }
+}
+
+
+/* ==========================================
+   20. LARGE DESKTOP — 1440px TO 1919px
+========================================== */
+
+@media (min-width: 1440px) and (max-width: 1919px) {
+
+  .stack-card {
+    min-height: 440px;
+  }
+
+  .stack-container {
+    max-width: 1280px;
+  }
+}
+
+
+/* ==========================================
+   21. LARGE SCREEN & PROJECTOR
+========================================== */
+
+@media (min-width: 1920px) {
+
+  .stack-container {
+    max-width: 1550px;
+  }
+
+  .stack-heading {
+    max-width: 1100px;
+  }
+
+  .stack-heading h2 {
+    font-size: 66px;
+  }
+
+  .stack-heading > p {
+    max-width: 850px;
+    font-size: 19px;
+  }
+
+  .stack-card {
+    min-height: 500px;
+    margin-bottom: 50px;
+  }
+
+  .stack-card-content {
+    padding: 60px;
+  }
+
+  .stack-card-content h3 {
+    font-size: 48px;
+  }
+
+  .stack-card-description {
+    font-size: 17px;
+  }
+
+  .stack-card-features li {
+    font-size: 15px;
+  }
+
+  .stack-explore-btn {
+    padding: 16px 25px;
+    font-size: 15px;
+  }
+}
+
+
+/* ==========================================
+   22. SHORT VIEWPORT HEIGHT PROTECTION
+========================================== */
+
+@media (max-height: 700px) and (max-width: 767px),
+       (max-height: 600px) {
+
+  .stack-card {
+    position: relative;
+    top: auto;
+
+    transform: none;
+  }
+}
+
+
+/* ==========================================
+   23. REDUCED MOTION ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .stack-mouse span {
+    animation: none;
+  }
+
+  .stack-card {
+    position: relative;
+    top: auto;
+    transform: none;
+  }
+
+  .stack-card-image img,
+  .stack-explore-btn,
+  .stack-explore-btn svg {
+    transition: none;
+  }
+
+  .stack-card:hover .stack-card-image img,
+  .stack-explore-btn:hover,
+  .stack-explore-btn:hover svg {
+    transform: none;
+  }
+}

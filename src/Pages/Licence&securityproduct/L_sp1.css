@@ -1,0 +1,751 @@
+
+/* ==========================================
+   TENIT TECHNOLOGY
+   SOFTWARE LICENSING & SECURITY
+   L_SP1 — PREMIUM HERO BANNER
+========================================== */
+
+.lsp1 {
+  --lsp1-heading: #f8f7fc;
+  --lsp1-text: #d0ccdc;
+  --lsp1-accent: #c5b4f0;
+  --lsp1-border: rgba(255, 255, 255, 0.12);
+
+  position: relative;
+  isolation: isolate;
+
+  width: 100%;
+  padding: clamp(24px, 3vw, 45px) 5%;
+
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: var(--lsp1-heading);
+
+  background:
+    radial-gradient(
+      ellipse at 85% 15%,
+      rgba(124, 92, 190, 0.23),
+      transparent 48%
+    ),
+    radial-gradient(
+      ellipse at 0% 100%,
+      rgba(70, 90, 155, 0.16),
+      transparent 45%
+    ),
+    linear-gradient(
+      125deg,
+      #1b1d2b 0%,
+      #242236 45%,
+      #353047 100%
+    );
+}
+
+/* ==========================================
+   SCOPED RESET
+========================================== */
+
+.lsp1,
+.lsp1 *,
+.lsp1 *::before,
+.lsp1 *::after {
+  box-sizing: border-box;
+}
+
+.lsp1 :is(h1, h2, h3, p) {
+  margin: 0;
+}
+
+.lsp1 a {
+  text-decoration: none;
+}
+
+.lsp1 svg {
+  flex-shrink: 0;
+}
+
+.lsp1 a:focus-visible {
+  outline: 2px solid var(--lsp1-accent);
+  outline-offset: 5px;
+}
+
+/* ==========================================
+   MAIN CONTAINER
+========================================== */
+
+.lsp1-container {
+  width: 100%;
+  max-width: 1440px;
+  min-width: 0;
+  margin-inline: auto;
+}
+
+/* ==========================================
+   BREADCRUMB
+========================================== */
+
+.lsp1-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 9px;
+
+  margin-bottom: clamp(20px, 3vw, 38px);
+
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.lsp1-breadcrumb a {
+  color: #c2bdcf;
+  transition: color 0.25s ease;
+}
+
+.lsp1-breadcrumb a:hover {
+  color: #ffffff;
+}
+
+.lsp1-breadcrumb svg {
+  color: #9690a8;
+}
+
+.lsp1-breadcrumb > span {
+  color: var(--lsp1-accent);
+}
+
+/* ==========================================
+   HERO LAYOUT
+========================================== */
+
+.lsp1-hero {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.1fr)
+    minmax(0, 1fr);
+
+  align-items: center;
+  gap: clamp(24px, 4vw, 65px);
+
+  padding-block: clamp(12px, 2vw, 30px);
+}
+
+/* ==========================================
+   LEFT SIDE CONTENT
+========================================== */
+
+.lsp1-content {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  min-width: 0;
+  max-width: 680px;
+}
+
+.lsp1-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-bottom: 18px;
+
+  color: var(--lsp1-accent);
+
+  font-size: clamp(10px, 0.85vw, 12px);
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  line-height: 1.6;
+}
+
+.lsp1-eyebrow > span {
+  width: 28px;
+  height: 2px;
+
+  flex-shrink: 0;
+
+  background: #b19bdc;
+  border-radius: 10px;
+}
+
+/* ==========================================
+   MAIN HEADING
+========================================== */
+
+.lsp1 .lsp1-title {
+  color: var(--lsp1-heading);
+
+  font-size: clamp(35px, 4.2vw, 64px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.045em;
+
+  overflow-wrap: break-word;
+}
+
+.lsp1-title > span {
+  display: block;
+
+  margin-top: 5px;
+
+  color: #c5b4f0;
+
+  background: linear-gradient(
+    100deg,
+    #e0d4fa 0%,
+    #b8a1ed 50%,
+    #a3b8ed 100%
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ==========================================
+   SUBTITLE & DESCRIPTION
+========================================== */
+
+.lsp1 .lsp1-subtitle {
+  max-width: 620px;
+
+  margin-top: 22px;
+
+  color: #ebe7f6;
+
+  font-size: clamp(17px, 1.6vw, 23px);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.lsp1 .lsp1-description {
+  max-width: 600px;
+
+  margin-top: 15px;
+
+  color: var(--lsp1-text);
+
+  font-size: clamp(14px, 1.15vw, 16px);
+  font-weight: 400;
+  line-height: 1.85;
+
+  overflow-wrap: break-word;
+}
+
+/* ==========================================
+   HERO BUTTONS
+========================================== */
+
+.lsp1-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 12px;
+
+  margin-top: 28px;
+}
+
+.lsp1-primary-btn,
+.lsp1-secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  min-height: 48px;
+  max-width: 100%;
+
+  padding: 13px 21px;
+
+  border-radius: 10px;
+
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.lsp1-primary-btn {
+  color: #ffffff;
+
+  background: linear-gradient(
+    135deg,
+    #7055a8,
+    #59447f
+  );
+
+  border: 1px solid rgba(213, 194, 255, 0.3);
+
+  box-shadow:
+    0 8px 24px rgba(10, 8, 20, 0.18);
+}
+
+.lsp1-secondary-btn {
+  color: #e5ddf4;
+
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--lsp1-border);
+}
+
+/* ==========================================
+   RIGHT SIDE HERO IMAGE
+========================================== */
+
+.lsp1-visual {
+  position: relative;
+  isolation: isolate;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  min-width: 0;
+
+  min-height: 300px;
+  aspect-ratio: 6 / 5;
+
+  overflow: hidden;
+
+  border-radius: 24px;
+  border: 1px solid rgba(210, 194, 245, 0.14);
+
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(128, 99, 190, 0.23),
+      transparent 70%
+    ),
+    linear-gradient(
+      145deg,
+      #302b45,
+      #1c1e30
+    );
+}
+
+.lsp1-visual-glow {
+  position: absolute;
+  inset: 0;
+
+  z-index: -1;
+  pointer-events: none;
+
+  background: radial-gradient(
+    circle at 50% 45%,
+    rgba(173, 141, 232, 0.20),
+    transparent 65%
+  );
+}
+
+.lsp1-hero-image {
+  position: relative;
+
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  border-radius: inherit;
+}
+
+/* ==========================================
+   QUICK SERVICE NAVIGATION
+========================================== */
+
+.lsp1-service-bar {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 0;
+
+  margin-top: clamp(24px, 3vw, 40px);
+
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0.06),
+    rgba(255, 255, 255, 0.025)
+  );
+
+  border: 1px solid var(--lsp1-border);
+  border-radius: 16px;
+
+  overflow: hidden;
+}
+
+.lsp1-service-item {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  min-width: 0;
+  padding: clamp(16px, 2vw, 25px);
+
+  color: var(--lsp1-heading);
+
+  transition: background 0.25s ease;
+}
+
+.lsp1-service-item + .lsp1-service-item {
+  border-left: 1px solid var(--lsp1-border);
+}
+
+.lsp1-service-icon {
+  display: grid;
+  place-items: center;
+
+  width: 50px;
+  height: 50px;
+
+  flex-shrink: 0;
+
+  color: var(--lsp1-accent);
+
+  background: linear-gradient(
+    145deg,
+    rgba(190, 166, 245, 0.15),
+    rgba(190, 166, 245, 0.04)
+  );
+
+  border: 1px solid rgba(210, 194, 245, 0.16);
+  border-radius: 12px;
+}
+
+.lsp1-service-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.lsp1 .lsp1-service-text > h3 {
+  color: #f4f1fa;
+
+  font-size: clamp(14px, 1.15vw, 17px);
+  font-weight: 700;
+  line-height: 1.5;
+
+  overflow-wrap: break-word;
+}
+
+.lsp1 .lsp1-service-text > p {
+  margin-top: 4px;
+
+  color: #c2b9d1;
+
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.lsp1-service-arrow {
+  color: var(--lsp1-accent);
+
+  transition: transform 0.25s ease;
+}
+
+/* ==========================================
+   DESKTOP HOVER EFFECTS
+========================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .lsp1-primary-btn:hover {
+    transform: translateY(-2px);
+
+    background: linear-gradient(
+      135deg,
+      #8166ba,
+      #6b5198
+    );
+
+    box-shadow:
+      0 10px 25px rgba(10, 8, 20, 0.25);
+  }
+
+  .lsp1-secondary-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: var(--lsp1-accent);
+  }
+
+  .lsp1-service-item:hover {
+    background: rgba(190, 166, 245, 0.09);
+  }
+
+  .lsp1-service-item:hover .lsp1-service-arrow {
+    transform: translate(3px, -3px);
+  }
+
+}
+
+/* ==========================================
+   LARGE DISPLAYS — 1920px / 2K / 4K
+========================================== */
+
+@media (min-width: 1920px) {
+
+  .lsp1 {
+    padding-block: 55px;
+  }
+
+  .lsp1-container {
+    max-width: 1600px;
+  }
+
+  .lsp1 .lsp1-title {
+    font-size: 68px;
+  }
+
+}
+
+/* ==========================================
+   LAPTOP — 1024px TO 1279px
+========================================== */
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+
+  .lsp1 {
+    padding-inline: 4%;
+  }
+
+  .lsp1-hero {
+    gap: 30px;
+  }
+
+  .lsp1-service-item {
+    gap: 10px;
+    padding: 16px;
+  }
+
+  .lsp1-service-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+}
+
+/* ==========================================
+   TABLET — 768px TO 1023px
+========================================== */
+
+@media (max-width: 1023px) {
+
+  .lsp1-hero {
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 28px;
+  }
+
+  .lsp1-content {
+    max-width: 100%;
+  }
+
+  .lsp1 .lsp1-description {
+    max-width: 720px;
+  }
+
+  .lsp1-visual {
+    aspect-ratio: 16 / 9;
+    min-height: 0;
+  }
+
+  .lsp1-service-item {
+    gap: 9px;
+    padding: 14px;
+  }
+
+  .lsp1-service-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .lsp1-service-icon svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .lsp1-service-arrow {
+    display: none;
+  }
+
+  .lsp1 .lsp1-service-text > p {
+    font-size: 11px;
+  }
+
+}
+
+/* ==========================================
+   MOBILE — BELOW 768px
+========================================== */
+
+@media (max-width: 767px) {
+
+  .lsp1 {
+    padding: 22px 5% 30px;
+  }
+
+  .lsp1-breadcrumb {
+    gap: 6px;
+
+    margin-bottom: 24px;
+    font-size: 11px;
+  }
+
+  .lsp1-hero {
+    gap: 25px;
+    padding-block: 0;
+  }
+
+  .lsp1-eyebrow {
+    margin-bottom: 13px;
+
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
+  .lsp1 .lsp1-title {
+    font-size: clamp(31px, 7.8vw, 44px);
+    line-height: 1.15;
+  }
+
+  .lsp1 .lsp1-subtitle {
+    margin-top: 16px;
+    font-size: 17px;
+  }
+
+  .lsp1 .lsp1-description {
+    margin-top: 12px;
+
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .lsp1-actions {
+    gap: 10px;
+    margin-top: 22px;
+  }
+
+  .lsp1-primary-btn,
+  .lsp1-secondary-btn {
+    min-height: 46px;
+
+    padding: 12px 16px;
+
+    font-size: 12px;
+  }
+
+  .lsp1-visual {
+    aspect-ratio: 4 / 3;
+    border-radius: 18px;
+  }
+
+  .lsp1-service-bar {
+    grid-template-columns: minmax(0, 1fr);
+
+    margin-top: 22px;
+
+    border-radius: 14px;
+  }
+
+  .lsp1-service-item {
+    gap: 12px;
+
+    padding: 16px;
+  }
+
+  .lsp1-service-item + .lsp1-service-item {
+    border-left: 0;
+
+    border-top: 1px solid var(--lsp1-border);
+  }
+
+  .lsp1-service-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .lsp1-service-arrow {
+    display: block;
+  }
+
+  .lsp1 .lsp1-service-text > h3 {
+    font-size: 15px;
+  }
+
+  .lsp1 .lsp1-service-text > p {
+    font-size: 12px;
+  }
+
+}
+
+/* ==========================================
+   SMALL MOBILE — 320px TO 480px
+========================================== */
+
+@media (max-width: 480px) {
+
+  .lsp1-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .lsp1-primary-btn,
+  .lsp1-secondary-btn {
+    width: 100%;
+  }
+
+}
+
+@media (max-width: 375px) {
+
+  .lsp1 {
+    padding-inline: 4%;
+  }
+
+  .lsp1 .lsp1-title {
+    font-size: 29px;
+  }
+
+  .lsp1 .lsp1-subtitle {
+    font-size: 16px;
+  }
+
+  .lsp1 .lsp1-description {
+    font-size: 13px;
+  }
+
+  .lsp1-service-item {
+    padding: 13px;
+  }
+
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .lsp1 *,
+  .lsp1 *::before,
+  .lsp1 *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .lsp1-primary-btn:hover,
+  .lsp1-service-item:hover .lsp1-service-arrow {
+    transform: none;
+  }
+
+}

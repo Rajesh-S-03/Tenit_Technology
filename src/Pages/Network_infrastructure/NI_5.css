@@ -1,0 +1,751 @@
+/* ==========================================
+   INFRASTRUCTURE — DETAILED SERVICES
+========================================== */
+
+.ni4-section {
+  width: 100%;
+  padding: clamp(40px, 5vw, 75px) 0;
+
+  overflow: hidden;
+  scroll-margin-top: 95px;
+
+  font-family: "Plus Jakarta Sans", sans-serif;
+
+  background:
+    radial-gradient(
+      ellipse at 0% 0%,
+      rgba(135, 179, 205, 0.2),
+      transparent 50%
+    ),
+    linear-gradient(
+      135deg,
+      #dce6ed,
+      #e5e2ee,
+      #dfd7e9
+    );
+}
+
+.ni4-section,
+.ni4-section * {
+  box-sizing: border-box;
+}
+
+.ni4-section h2,
+.ni4-section h3,
+.ni4-section h4,
+.ni4-section p {
+  margin: 0;
+}
+
+.ni4-container {
+  width: 90%;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+/* ==========================================
+   SECTION HEADER
+========================================== */
+
+.ni4-header {
+  max-width: 800px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.ni4-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+  margin-bottom: 13px;
+
+  color: #496b99;
+
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1.6;
+  letter-spacing: 1.2px;
+}
+
+.ni4-eyebrow > span {
+  width: 25px;
+  height: 2px;
+  flex-shrink: 0;
+
+  background: linear-gradient(
+    90deg,
+    #326b85,
+    #7045b5
+  );
+}
+
+.ni4-section .ni4-header h2 {
+  color: #263247;
+  font-size: clamp(29px, 3.2vw, 46px);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+}
+
+.ni4-header h2 > span {
+  display: block;
+  margin-top: 4px;
+
+  color: #7045a5;
+
+  background: linear-gradient(
+    90deg,
+    #32728e,
+    #6253a8,
+    #a05278
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.ni4-section .ni4-header p {
+  max-width: 700px;
+  margin: 12px auto 0;
+
+  color: #596477;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   SERVICE GROUPS
+========================================== */
+
+.ni4-service-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.ni4-service-group {
+  --accent: #326b85;
+  --surface: #dce8ee;
+  --card-bg: #cddfea;
+  --line: #a6becf;
+
+  padding: clamp(16px, 2.2vw, 27px);
+
+  background: linear-gradient(
+    145deg,
+    var(--surface),
+    var(--card-bg)
+  );
+
+  border: 1px solid var(--line);
+  border-radius: 18px;
+
+  box-shadow:
+    0 8px 22px rgba(44, 54, 85, 0.08);
+}
+
+/* SERVICE GROUP COLOUR THEMES */
+
+.ni4-service-group.ni4-blue {
+  --accent: #326b85;
+  --surface: #e0eaf1;
+  --card-bg: #cbddeb;
+  --line: #a4bfce;
+}
+
+.ni4-service-group.ni4-purple {
+  --accent: #7045a5;
+  --surface: #e8e0f1;
+  --card-bg: #d8cde9;
+  --line: #bca9d7;
+}
+
+.ni4-service-group.ni4-coral {
+  --accent: #985579;
+  --surface: #f0e3eb;
+  --card-bg: #e6d0df;
+  --line: #d1a9c2;
+}
+
+/* ==========================================
+   IMAGE AND CONTENT INTRODUCTION
+========================================== */
+
+.ni4-group-intro {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 0.85fr)
+    minmax(0, 1.15fr);
+
+  align-items: center;
+  gap: clamp(20px, 3vw, 38px);
+
+  margin-bottom: 23px;
+}
+
+/* ALTERNATE IMAGE POSITION */
+
+.ni4-group-intro.ni4-reverse {
+  grid-template-columns:
+    minmax(0, 1.15fr)
+    minmax(0, 0.85fr);
+}
+
+.ni4-reverse .ni4-group-image {
+  order: 2;
+}
+
+.ni4-reverse .ni4-group-content {
+  order: 1;
+}
+
+/* ==========================================
+   GROUP IMAGE
+========================================== */
+
+.ni4-group-image {
+  position: relative;
+
+  width: 100%;
+  aspect-ratio: 1.85;
+
+  overflow: hidden;
+
+  border: 1px solid var(--line);
+  border-radius: 14px;
+
+  background: var(--card-bg);
+}
+
+.ni4-group-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: transform 0.6s ease;
+}
+
+.ni4-group-image:hover img {
+  transform: scale(1.06);
+}
+
+.ni4-image-overlay {
+  position: absolute;
+  inset: 0;
+
+  pointer-events: none;
+
+  background: linear-gradient(
+    0deg,
+    rgba(20, 30, 50, 0.4),
+    transparent 60%
+  );
+}
+
+.ni4-image-number {
+  position: absolute;
+  right: 15px;
+  bottom: 10px;
+
+  color: rgba(255, 255, 255, 0.8);
+
+  font-size: 38px;
+  font-weight: 800;
+}
+
+/* ==========================================
+   GROUP CONTENT
+========================================== */
+
+.ni4-group-content {
+  min-width: 0;
+}
+
+.ni4-group-icon {
+  display: grid;
+  place-items: center;
+
+  width: 48px;
+  height: 48px;
+
+  margin-bottom: 12px;
+
+  color: var(--accent);
+  background: rgba(255, 255, 255, 0.25);
+
+  border: 1px solid var(--line);
+  border-radius: 11px;
+}
+
+.ni4-group-label {
+  display: block;
+  margin-bottom: 8px;
+
+  color: var(--accent);
+
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.ni4-section .ni4-group-content h3 {
+  color: #283346;
+
+  font-size: clamp(24px, 2.4vw, 35px);
+  font-weight: 800;
+
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+}
+
+.ni4-section .ni4-group-content p {
+  margin-top: 12px;
+
+  color: #536075;
+
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   COMPACT CAPABILITY GRID
+========================================== */
+
+.ni4-capabilities-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 11px;
+
+  padding-top: 20px;
+
+  border-top: 1px solid var(--line);
+}
+
+.ni4-capability-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+
+  min-width: 0;
+  padding: 14px;
+
+  background: linear-gradient(
+    145deg,
+    var(--surface),
+    var(--card-bg)
+  );
+
+  border: 1px solid var(--line);
+  border-radius: 10px;
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.ni4-capability-card > svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--accent);
+}
+
+.ni4-capability-card > div {
+  min-width: 0;
+}
+
+.ni4-section .ni4-capability-card h4 {
+  color: #30364a;
+
+  font-size: 13px;
+  font-weight: 800;
+
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.ni4-section .ni4-capability-card p {
+  margin-top: 6px;
+
+  color: #566176;
+
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   BUSINESS BENEFITS SECTION
+========================================== */
+
+.ni4-benefits-section {
+  margin-top: clamp(40px, 5vw, 65px);
+}
+
+.ni4-benefits-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 12px;
+}
+
+/* COMPACT BENEFIT CARDS */
+
+.ni4-benefit-card {
+  --benefit-accent: #426b9e;
+  --benefit-bg: #d0ddef;
+
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+  padding: 17px;
+
+  border: 1px solid transparent;
+  border-radius: 13px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #e8e7f1,
+      var(--benefit-bg)
+    ) padding-box,
+
+    linear-gradient(
+      135deg,
+      #c5c5df,
+      var(--benefit-accent)
+    ) border-box;
+
+  box-shadow:
+    0 5px 15px rgba(45, 40, 80, 0.07);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.ni4-benefit-card:nth-child(2n) {
+  --benefit-accent: #7045a5;
+  --benefit-bg: #dbceec;
+}
+
+.ni4-benefit-card:nth-child(3n) {
+  --benefit-accent: #a05278;
+  --benefit-bg: #e6ccdb;
+}
+
+.ni4-benefit-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 11px;
+}
+
+.ni4-benefit-icon {
+  display: grid;
+  place-items: center;
+
+  width: 41px;
+  height: 41px;
+
+  color: var(--benefit-accent);
+  background: rgba(255, 255, 255, 0.25);
+
+  border: 1px solid var(--benefit-accent);
+  border-radius: 10px;
+
+  transition:
+    color 0.3s ease,
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.ni4-benefit-top > span {
+  color: var(--benefit-accent);
+
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.ni4-section .ni4-benefit-card h3 {
+  color: #303347;
+
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.ni4-section .ni4-benefit-card p {
+  flex: 1;
+  margin-top: 8px;
+
+  color: #5c5a70;
+
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.ni4-benefit-line {
+  width: 30px;
+  height: 2px;
+
+  margin-top: 12px;
+
+  border-radius: 4px;
+  background: var(--benefit-accent);
+
+  transition: width 0.4s ease;
+}
+
+/* ==========================================
+   PREMIUM HOVER EFFECTS
+========================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .ni4-capability-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent);
+
+    box-shadow:
+      0 8px 18px rgba(40, 45, 80, 0.1);
+  }
+
+  .ni4-benefit-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+      0 10px 22px rgba(45, 40, 80, 0.14);
+  }
+
+  .ni4-benefit-card:hover .ni4-benefit-icon {
+    color: #ffffff;
+    background: var(--benefit-accent);
+    transform: rotate(-5deg);
+  }
+
+  .ni4-benefit-card:hover .ni4-benefit-line {
+    width: 100%;
+  }
+}
+
+/* ==========================================
+   LARGE DESKTOP — 2K / 4K
+========================================== */
+
+@media (min-width: 1920px) {
+  .ni4-container {
+    max-width: 1400px;
+  }
+
+  .ni4-service-group {
+    padding: 30px;
+  }
+
+  .ni4-capability-card {
+    padding: 18px;
+  }
+
+  .ni4-section .ni4-capability-card h4 {
+    font-size: 15px;
+  }
+
+  .ni4-section .ni4-capability-card p {
+    font-size: 13px;
+  }
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1023px) {
+  .ni4-container {
+    max-width: 850px;
+  }
+
+  .ni4-capabilities-grid,
+  .ni4-benefits-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .ni4-group-intro,
+  .ni4-group-intro.ni4-reverse {
+    gap: 20px;
+  }
+
+  .ni4-group-image {
+    aspect-ratio: 1.3;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 767px) {
+  .ni4-section {
+    padding: 35px 0;
+    scroll-margin-top: 90px;
+  }
+
+  .ni4-container {
+    width: 92%;
+    max-width: 550px;
+  }
+
+  .ni4-header {
+    margin-bottom: 23px;
+  }
+
+  .ni4-section .ni4-header h2 {
+    font-size: clamp(25px, 6.5vw, 34px);
+  }
+
+  .ni4-eyebrow {
+    gap: 6px;
+    font-size: 9px;
+    letter-spacing: 0.5px;
+  }
+
+  .ni4-eyebrow > span {
+    width: 15px;
+  }
+
+  .ni4-section .ni4-header p {
+    font-size: 13px;
+  }
+
+  .ni4-service-groups {
+    gap: 17px;
+  }
+
+  .ni4-service-group {
+    padding: 13px;
+    border-radius: 14px;
+  }
+
+  .ni4-group-intro,
+  .ni4-group-intro.ni4-reverse {
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 17px;
+    margin-bottom: 18px;
+  }
+
+  /* IMAGE ALWAYS FIRST ON MOBILE */
+
+  .ni4-reverse .ni4-group-image {
+    order: 0;
+  }
+
+  .ni4-reverse .ni4-group-content {
+    order: 1;
+  }
+
+  .ni4-group-image {
+    aspect-ratio: 1.7;
+    border-radius: 11px;
+  }
+
+  .ni4-group-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .ni4-section .ni4-group-content h3 {
+    font-size: 24px;
+  }
+
+  .ni4-section .ni4-group-content p {
+    font-size: 13px;
+  }
+
+  /* MOBILE CAPABILITY CARDS */
+
+  .ni4-capabilities-grid {
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 8px;
+    padding-top: 15px;
+  }
+
+  .ni4-capability-card {
+    padding: 11px;
+  }
+
+  .ni4-section .ni4-capability-card h4 {
+    font-size: 13px;
+  }
+
+  /* MOBILE BUSINESS BENEFITS */
+
+  .ni4-benefits-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .ni4-benefit-card {
+    padding: 14px;
+  }
+
+  .ni4-section .ni4-benefit-card h3 {
+    font-size: 16px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 375px) {
+  .ni4-container {
+    width: 94%;
+  }
+
+  .ni4-service-group {
+    padding: 11px;
+  }
+
+  .ni4-section .ni4-header h2 {
+    font-size: 24px;
+  }
+
+  .ni4-section .ni4-group-content h3 {
+    font-size: 21px;
+  }
+}
+
+/* ==========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .ni4-section *,
+  .ni4-section *::before,
+  .ni4-section *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .ni4-capability-card:hover,
+  .ni4-benefit-card:hover,
+  .ni4-benefit-card:hover .ni4-benefit-icon,
+  .ni4-group-image:hover img {
+    transform: none;
+  }
+}

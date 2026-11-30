@@ -1,0 +1,666 @@
+/* ==========================================
+   INFRASTRUCTURE SERVICES — INTRODUCTION
+========================================== */
+
+.ni3-infrastructure {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  padding: clamp(40px, 5vw, 75px) 0;
+  overflow: hidden;
+  scroll-margin-top: 95px;
+
+  font-family: "Plus Jakarta Sans", sans-serif;
+
+  background:
+    radial-gradient(
+      ellipse at 100% 0%,
+      rgba(75, 133, 170, 0.25),
+      transparent 55%
+    ),
+    linear-gradient(
+      125deg,
+      #142333,
+      #20394d 50%,
+      #34334f
+    );
+}
+
+.ni3-infrastructure,
+.ni3-infrastructure * {
+  box-sizing: border-box;
+}
+
+.ni3-infrastructure h2,
+.ni3-infrastructure h3,
+.ni3-infrastructure p {
+  margin: 0;
+}
+
+/* ==========================================
+   CONTAINER & BACKGROUND DECORATION
+========================================== */
+
+.ni3-infra-container {
+  position: relative;
+  width: 90%;
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+.ni3-infra-decoration {
+  position: absolute;
+  top: -250px;
+  right: -200px;
+  z-index: -1;
+
+  width: 650px;
+  height: 650px;
+
+  border-radius: 50%;
+  pointer-events: none;
+
+  background: repeating-radial-gradient(
+    circle,
+    transparent 0,
+    transparent 25px,
+    rgba(168, 201, 230, 0.07) 26px,
+    transparent 27px
+  );
+}
+
+/* ==========================================
+   SERVICE SECTION IDENTIFICATION
+========================================== */
+
+.ni3-infra-section-label {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  margin-bottom: 30px;
+
+  color: #a5d4e7;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+
+.ni3-infra-section-label > span {
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.ni3-infra-section-label > div {
+  width: 45px;
+  height: 1px;
+
+  background: linear-gradient(
+    90deg,
+    #85c6df,
+    transparent
+  );
+}
+
+/* ==========================================
+   MAIN TWO COLUMN LAYOUT
+========================================== */
+
+.ni3-infra-layout {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr);
+
+  align-items: center;
+  gap: clamp(25px, 4vw, 55px);
+}
+
+.ni3-infra-content {
+  min-width: 0;
+}
+
+.ni3-infra-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-bottom: 18px;
+
+  color: #b0dce9;
+
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* ==========================================
+   MAIN HEADING & DESCRIPTION
+========================================== */
+
+.ni3-infrastructure .ni3-infra-content h2 {
+  color: #f3f6ff;
+
+  font-size: clamp(30px, 3.4vw, 52px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+
+.ni3-infra-content h2 > span {
+  display: block;
+  margin-top: 7px;
+
+  color: #a5d4e7;
+
+  background: linear-gradient(
+    100deg,
+    #93d4e9,
+    #b4c3fa,
+    #d3b4e9
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.ni3-infrastructure .ni3-infra-content > p {
+  max-width: 610px;
+
+  margin-top: 20px;
+
+  color: #c9d5e3;
+
+  font-size: clamp(14px, 1.1vw, 16px);
+  line-height: 1.85;
+}
+
+/* ==========================================
+   INFRASTRUCTURE FEATURE LABELS
+========================================== */
+
+.ni3-infra-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  margin-top: 23px;
+}
+
+.ni3-infra-features > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 9px 12px;
+
+  color: #c7e0eb;
+  background: rgba(166, 200, 230, 0.08);
+
+  border: 1px solid rgba(166, 200, 230, 0.22);
+  border-radius: 8px;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.ni3-infra-features svg {
+  color: #9dd8e9;
+  flex-shrink: 0;
+}
+
+/* ==========================================
+   DISCOVER CAPABILITIES LINK
+========================================== */
+
+.ni3-infra-scroll {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+
+  margin-top: 25px;
+
+  color: #c4dff2;
+
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+
+  transition: color 0.3s ease;
+}
+
+.ni3-infra-scroll > span {
+  display: grid;
+  place-items: center;
+
+  width: 39px;
+  height: 39px;
+
+  border: 1px solid #749cb8;
+  border-radius: 50%;
+
+  background: rgba(149, 199, 228, 0.1);
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+.ni3-infra-scroll:hover {
+  color: #ffffff;
+}
+
+.ni3-infra-scroll:hover > span {
+  transform: translateY(4px);
+  background: #497697;
+}
+
+.ni3-infra-scroll:focus-visible {
+  outline: 2px solid #b7e3fa;
+  outline-offset: 5px;
+}
+
+/* ==========================================
+   INFRASTRUCTURE IMAGE
+========================================== */
+
+.ni3-infra-visual {
+  position: relative;
+  min-width: 0;
+
+  padding-bottom: 25px;
+}
+
+.ni3-infra-image-frame {
+  position: relative;
+
+  width: 100%;
+  aspect-ratio: 1.4;
+
+  overflow: hidden;
+
+  border: 1px solid #7294b1;
+  border-radius: 20px;
+
+  background: #25394f;
+
+  box-shadow:
+    0 15px 35px rgba(10, 20, 38, 0.3);
+}
+
+.ni3-infra-image-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.6s ease;
+}
+
+.ni3-infra-image-frame:hover img {
+  transform: scale(1.05);
+}
+
+.ni3-infra-image-overlay {
+  position: absolute;
+  inset: 0;
+
+  pointer-events: none;
+
+  background: linear-gradient(
+    0deg,
+    rgba(19, 35, 54, 0.4),
+    transparent 60%
+  );
+}
+
+/* ==========================================
+   FLOATING INFORMATION CARD
+========================================== */
+
+.ni3-infra-floating-card {
+  position: absolute;
+  left: -12px;
+  bottom: 0;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  width: min(94%, 320px);
+  padding: 13px;
+
+  color: #ffffff;
+
+  background: linear-gradient(
+    135deg,
+    #314c63,
+    #494364
+  );
+
+  border: 1px solid #8babc8;
+  border-radius: 13px;
+
+  box-shadow:
+    0 10px 22px rgba(10, 20, 38, 0.3);
+
+  animation: ni3InfraFloat 5s ease-in-out infinite;
+}
+
+.ni3-infra-floating-icon {
+  display: grid;
+  place-items: center;
+
+  width: 43px;
+  height: 43px;
+
+  flex-shrink: 0;
+
+  color: #b6e0ef;
+
+  background: rgba(182, 224, 239, 0.12);
+  border-radius: 10px;
+}
+
+.ni3-infra-floating-card strong {
+  display: block;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.ni3-infra-floating-card small {
+  display: block;
+  margin-top: 5px;
+
+  color: #c7d6e7;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   PLAN — DEPLOY — MANAGE CARDS
+========================================== */
+
+.ni3-infra-process {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  gap: 13px;
+
+  margin-top: 38px;
+  padding-top: 25px;
+
+  border-top: 1px solid rgba(170, 197, 225, 0.2);
+}
+
+.ni3-infra-process-card {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  min-width: 0;
+  padding: 17px;
+
+  background: linear-gradient(
+    135deg,
+    #2b4056,
+    #3e3b58
+  );
+
+  border: 1px solid #526d85;
+  border-radius: 13px;
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.ni3-infra-process-icon {
+  display: grid;
+  place-items: center;
+
+  width: 45px;
+  height: 45px;
+
+  flex-shrink: 0;
+
+  color: #b4dfef;
+  background: rgba(159, 202, 230, 0.1);
+
+  border: 1px solid #6c8da8;
+  border-radius: 10px;
+}
+
+.ni3-infra-process-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.ni3-infrastructure .ni3-infra-process-text h3 {
+  color: #f4f6ff;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.ni3-infrastructure .ni3-infra-process-text p {
+  margin-top: 4px;
+
+  color: #bfcfe0;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.ni3-infra-process-number {
+  color: #8da7c5;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* ==========================================
+   HOVER EFFECTS
+========================================== */
+
+@media (hover: hover) and (pointer: fine) {
+  .ni3-infra-process-card:hover {
+    transform: translateY(-4px);
+
+    border-color: #93c6de;
+
+    box-shadow:
+      0 10px 24px rgba(10, 20, 38, 0.25);
+  }
+}
+
+/* FLOATING ANIMATION */
+
+@keyframes ni3InfraFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+/* ==========================================
+   LARGE DESKTOP — 1920px / 2K / 4K
+========================================== */
+
+@media (min-width: 1920px) {
+  .ni3-infra-container {
+    max-width: 1450px;
+  }
+
+  .ni3-infrastructure .ni3-infra-content h2 {
+    font-size: 60px;
+  }
+
+  .ni3-infra-process-card {
+    padding: 21px;
+  }
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1023px) {
+  .ni3-infra-container {
+    max-width: 800px;
+  }
+
+  .ni3-infra-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  .ni3-infra-image-frame {
+    aspect-ratio: 1.8;
+  }
+
+  .ni3-infra-floating-card {
+    left: 0;
+  }
+
+  .ni3-infra-process-card {
+    padding: 12px;
+    gap: 9px;
+  }
+
+  .ni3-infra-process-icon {
+    width: 37px;
+    height: 37px;
+  }
+
+  .ni3-infra-process-number {
+    display: none;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 767px) {
+  .ni3-infrastructure {
+    padding: 35px 0;
+    scroll-margin-top: 90px;
+  }
+
+  .ni3-infra-container {
+    width: 92%;
+    max-width: 550px;
+  }
+
+  .ni3-infra-section-label {
+    gap: 9px;
+    margin-bottom: 22px;
+    font-size: 10px;
+  }
+
+  .ni3-infra-section-label > span {
+    font-size: 22px;
+  }
+
+  .ni3-infra-section-label > div {
+    width: 25px;
+  }
+
+  .ni3-infrastructure .ni3-infra-content h2 {
+    font-size: clamp(27px, 6.5vw, 37px);
+  }
+
+  .ni3-infrastructure .ni3-infra-content > p {
+    margin-top: 14px;
+    font-size: 13px;
+  }
+
+  .ni3-infra-features {
+    margin-top: 17px;
+    gap: 7px;
+  }
+
+  .ni3-infra-features > div {
+    padding: 8px;
+    font-size: 10px;
+  }
+
+  .ni3-infra-scroll {
+    margin-top: 20px;
+    font-size: 12px;
+  }
+
+  .ni3-infra-image-frame {
+    aspect-ratio: 1.5;
+    border-radius: 15px;
+  }
+
+  .ni3-infra-floating-card {
+    padding: 10px;
+    width: min(95%, 280px);
+  }
+
+  .ni3-infra-process {
+    grid-template-columns: minmax(0, 1fr);
+
+    margin-top: 25px;
+    padding-top: 20px;
+    gap: 9px;
+  }
+
+  .ni3-infra-process-card {
+    padding: 13px;
+  }
+
+  .ni3-infra-process-number {
+    display: block;
+  }
+
+  .ni3-infrastructure .ni3-infra-process-text h3 {
+    font-size: 17px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE — 320px TO 375px
+========================================== */
+
+@media (max-width: 375px) {
+  .ni3-infra-container {
+    width: 94%;
+  }
+
+  .ni3-infrastructure .ni3-infra-content h2 {
+    font-size: 25px;
+  }
+
+  .ni3-infra-floating-card strong {
+    font-size: 11px;
+  }
+}
+
+/* ==========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .ni3-infrastructure *,
+  .ni3-infrastructure *::before,
+  .ni3-infrastructure *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .ni3-infra-process-card:hover,
+  .ni3-infra-scroll:hover > span,
+  .ni3-infra-image-frame:hover img {
+    transform: none;
+  }
+}
