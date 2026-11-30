@@ -13,7 +13,7 @@ import {
 
 import heroImage from "../../assets/after.png";
 
-import "./L_Sp1.css";
+import "./L_sp1.css";
 import L_sp2 from "./L_sp2";
 import L_sp3 from "./L_sp3";
 
